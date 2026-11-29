@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 08:03:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:02:12 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,128 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — domingo, 29 de novembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-11-29:entreouvido-por-ai/ep-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+      <description>Palmeiras é tetracampeão da Libertadores; Alckmin aceita a Segurança Pública e Lula explica a escolha de Trabuco; superávit de R$ 52,3 bi em outubro e expectativa de vida recorde de 76,9 anos. No mundo, a Espanha vota com o Vox perto do poder, Netanyahu oferece rodízio a Eisenkot e o DPP avança em Taiwan. No VC, Mubadala lança OPA para chegar a 45% da Kepler Weber e a BlaBlaCar acelera a busca por receita no Brasil. Na IA, quem chegou às lojas por chatbots converteu 68% melhor na Black Friday americana, OpenAI processa a Apple e a Anthropic nega sabotagem do Claude. Na mídia, o balanço da Black Friday brasileira, o PL das big techs na terça e o Bradesco concentrando a verba na AlmapBBDO.
+
+## Bloco 1 — Política, geopolítica e economia
+- Alckmin aceita Ministério da Segurança Pública; Camilo e Moretti confirmados, anúncio na próxima semana (https://cbn.globo.com/politica/noticia/2026/11/28/alckmin-aceita-convite-de-lula-para-assumir-ministerio-da-seguranca-publica.ghtml) (CBN / O Globo / Folha / R7)
+- Lula explica escolha de Trabuco: confiança desde o cartão do PT nos anos 90 (https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml) (g1 / Jornal Nacional)
+- Governo central tem superávit de R$ 52,3 bi em outubro, melhor desde 2016; déficit de R$ 37,9 bi no ano (https://g1.globo.com/economia/noticia/2026/11/27/contas-do-governo-tem-superavit-de-r-52-bilhoes-em-outubro-melhor-saldo-para-o-mes-em-dez-anos.ghtml) (g1 / Tesouro)
+- Expectativa de vida chega a 76,9 anos em 2025; mulheres passam de 80 (https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026) (IBGE / the news)
+- Procura pela primeira CNH cresce 193,3% em 2026 com o programa CNH do Brasil (https://www.metropoles.com/brasil/procura-por-primeira-cnh-tem-aumento-de-1933-em-2026-diz-governo) (Metrópoles / the news)
+- Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores (https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026) (Conmebol)
+- Espanha vota neste domingo; PP à frente e Vox pode entrar no governo (https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century) (Al Jazeera / Reuters / El Periódico)
+- Netanyahu oferece ficar em segundo num rodízio com Eisenkot (https://www.reuters.com/3fec1b0a85a0/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/) (Reuters)
+- Eleições locais em Taiwan: DPP vai de 5 para 10 governos; KMT segura Taipei (https://www.taiwannews.com.tw/news/6482209) (Taiwan News)
+- EUA desativam navio que tentava furar bloqueio ao Irã; FT relata drones em Lakenheath (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters / Financial Times)
+- Senado argentino aprova suspensão das primárias, impulso a Milei (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters)
+- Tribunal do Mar rejeita, por 18 a 3, pedido argentino contra petróleo perto das Malvinas (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters)
+
+## Bloco 2 — VC e startups
+- Mubadala lança OPA para chegar a 45% da Kepler Weber, a R$ 7,50 por ação (https://timesbrasil.com.br/empresas-e-negocios/mubadala-pode-investir-r-4596-milhoes-para-aumentar-participacao-acionaria-na-kepler-weber/) (Brazil Journal / Times Brasil / CVM)
+- BlaBlaCar vira a chave no Brasil, sua maior operação, e acelera busca por receita (https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/) (NeoFeed / Times Brasil)
+- Liblib (Evoken) capta quase US$ 200 mi a US$ 3,2 bi de avaliação (https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101y3yo) (LatePost / Zhitong)
+- Verizon negocia compra da Fidium por cerca de US$ 6 bi (https://www.streetinsider.com/Reuters/Verizon+in+talks+over+$6+billion+deal+for+Fidium,+FT+reports/27407675.html) (Financial Times / Reuters)
+- Trustly capta US$ 60 mi com Nordic Capital (https://www.techmeme.com/261128/p3) (Tech.eu / Techmeme)
+- Ritzey Therapeutics levanta US$ 112,5 mi em série A (https://www.eomag.io/article/biggest-rounds-nov-23-27) (EO Magazine)
+- Semana de 23 a 29/11 fecha com 441 rodadas e US$ 10,8 bi em 45 países (https://justraised.io/all-rounds/week/2026-11-23) (Just Raised)
+
+## Bloco 3 — Inteligência artificial
+- Black Friday nos EUA: US$ 13,1 bi on-line; tráfego vindo de IA converte 68% melhor (https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/) (Adobe Analytics / CMSWire)
+- OpenAI processa a Apple em reconvenção por segredos industriais e pressão a fornecedores (https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/) (Reuters)
+- Anthropic nega que Claude sabote trabalho e fala em 'excesso de cautela' (https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) (TechCrunch)
+- Bloomberg: chips Blackwell em data center de Xangai ligado a Alice Huang (https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang) (Bloomberg)
+
+## Bloco 4 — Mídia, software e plataformas
+- Black Friday: e-commerce fatura R$ 5,45 bi na sexta (+3%); tíquete cai 5,5% (https://oglobo.globo.com/economia/noticia/2026/11/28/black-friday-comercio-eletronico-movimenta-r-545-bi-na-sexta-feira-alta-de-3percent-em-relacao-a-2025.ghtml) (O Globo / Neotrust)
+- PL das big techs vai a voto na terça, 1º/12, após dois adiamentos (https://odiapolitico.com.br/camara-marca-1-dezembro-votacao-pl-big-techs/) (O Dia Político / CNN Brasil)
+- Bradesco centraliza verba na AlmapBBDO; Lovely vira agência de talkability (https://www.meioemensagem.com.br/comunicacao/bradesco-centraliza-verba-publicitaria-na-almapbbdo) (Meio &amp; Mensagem)
+- Estúdios de games no Brasil crescem 61% e chegam a 1.680 (https://www.meioemensagem.com.br/marketing/desenvolvimento-de-games-no-brasil-cresce-61) (Meio &amp; Mensagem / Guve)
+
+Newsletters lidas: Brazil Journal, the news, The New York Times (sem itens usados). Demais fontes: pesquisa na web.</description>
+      <content:encoded>&lt;p&gt;Palmeiras é tetracampeão da Libertadores; Alckmin aceita a Segurança Pública e Lula explica a escolha de Trabuco; superávit de R$ 52,3 bi em outubro e expectativa de vida recorde de 76,9 anos. No mundo, a Espanha vota com o Vox perto do poder, Netanyahu oferece rodízio a Eisenkot e o DPP avança em Taiwan. No VC, Mubadala lança OPA para chegar a 45% da Kepler Weber e a BlaBlaCar acelera a busca por receita no Brasil. Na IA, quem chegou às lojas por chatbots converteu 68% melhor na Black Friday americana, OpenAI processa a Apple e a Anthropic nega sabotagem do Claude. Na mídia, o balanço da Black Friday brasileira, o PL das big techs na terça e o Bradesco concentrando a verba na AlmapBBDO.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://cbn.globo.com/politica/noticia/2026/11/28/alckmin-aceita-convite-de-lula-para-assumir-ministerio-da-seguranca-publica.ghtml"&gt;Alckmin aceita Ministério da Segurança Pública; Camilo e Moretti confirmados, anúncio na próxima semana&lt;/a&gt; (CBN / O Globo / Folha / R7)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml"&gt;Lula explica escolha de Trabuco: confiança desde o cartão do PT nos anos 90&lt;/a&gt; (g1 / Jornal Nacional)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/11/27/contas-do-governo-tem-superavit-de-r-52-bilhoes-em-outubro-melhor-saldo-para-o-mes-em-dez-anos.ghtml"&gt;Governo central tem superávit de R$ 52,3 bi em outubro, melhor desde 2016; déficit de R$ 37,9 bi no ano&lt;/a&gt; (g1 / Tesouro)&lt;br/&gt;
+- &lt;a href="https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026"&gt;Expectativa de vida chega a 76,9 anos em 2025; mulheres passam de 80&lt;/a&gt; (IBGE / the news)&lt;br/&gt;
+- &lt;a href="https://www.metropoles.com/brasil/procura-por-primeira-cnh-tem-aumento-de-1933-em-2026-diz-governo"&gt;Procura pela primeira CNH cresce 193,3% em 2026 com o programa CNH do Brasil&lt;/a&gt; (Metrópoles / the news)&lt;br/&gt;
+- &lt;a href="https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"&gt;Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores&lt;/a&gt; (Conmebol)&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"&gt;Espanha vota neste domingo; PP à frente e Vox pode entrar no governo&lt;/a&gt; (Al Jazeera / Reuters / El Periódico)&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/3fec1b0a85a0/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/"&gt;Netanyahu oferece ficar em segundo num rodízio com Eisenkot&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.taiwannews.com.tw/news/6482209"&gt;Eleições locais em Taiwan: DPP vai de 5 para 10 governos; KMT segura Taipei&lt;/a&gt; (Taiwan News)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary"&gt;EUA desativam navio que tentava furar bloqueio ao Irã; FT relata drones em Lakenheath&lt;/a&gt; (Reuters / Financial Times)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary"&gt;Senado argentino aprova suspensão das primárias, impulso a Milei&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary"&gt;Tribunal do Mar rejeita, por 18 a 3, pedido argentino contra petróleo perto das Malvinas&lt;/a&gt; (Reuters)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://timesbrasil.com.br/empresas-e-negocios/mubadala-pode-investir-r-4596-milhoes-para-aumentar-participacao-acionaria-na-kepler-weber/"&gt;Mubadala lança OPA para chegar a 45% da Kepler Weber, a R$ 7,50 por ação&lt;/a&gt; (Brazil Journal / Times Brasil / CVM)&lt;br/&gt;
+- &lt;a href="https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/"&gt;BlaBlaCar vira a chave no Brasil, sua maior operação, e acelera busca por receita&lt;/a&gt; (NeoFeed / Times Brasil)&lt;br/&gt;
+- &lt;a href="https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101y3yo"&gt;Liblib (Evoken) capta quase US$ 200 mi a US$ 3,2 bi de avaliação&lt;/a&gt; (LatePost / Zhitong)&lt;br/&gt;
+- &lt;a href="https://www.streetinsider.com/Reuters/Verizon+in+talks+over+$6+billion+deal+for+Fidium,+FT+reports/27407675.html"&gt;Verizon negocia compra da Fidium por cerca de US$ 6 bi&lt;/a&gt; (Financial Times / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.techmeme.com/261128/p3"&gt;Trustly capta US$ 60 mi com Nordic Capital&lt;/a&gt; (Tech.eu / Techmeme)&lt;br/&gt;
+- &lt;a href="https://www.eomag.io/article/biggest-rounds-nov-23-27"&gt;Ritzey Therapeutics levanta US$ 112,5 mi em série A&lt;/a&gt; (EO Magazine)&lt;br/&gt;
+- &lt;a href="https://justraised.io/all-rounds/week/2026-11-23"&gt;Semana de 23 a 29/11 fecha com 441 rodadas e US$ 10,8 bi em 45 países&lt;/a&gt; (Just Raised)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"&gt;Black Friday nos EUA: US$ 13,1 bi on-line; tráfego vindo de IA converte 68% melhor&lt;/a&gt; (Adobe Analytics / CMSWire)&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"&gt;OpenAI processa a Apple em reconvenção por segredos industriais e pressão a fornecedores&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"&gt;Anthropic nega que Claude sabote trabalho e fala em &amp;#x27;excesso de cautela&amp;#x27;&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"&gt;Bloomberg: chips Blackwell em data center de Xangai ligado a Alice Huang&lt;/a&gt; (Bloomberg)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/11/28/black-friday-comercio-eletronico-movimenta-r-545-bi-na-sexta-feira-alta-de-3percent-em-relacao-a-2025.ghtml"&gt;Black Friday: e-commerce fatura R$ 5,45 bi na sexta (+3%); tíquete cai 5,5%&lt;/a&gt; (O Globo / Neotrust)&lt;br/&gt;
+- &lt;a href="https://odiapolitico.com.br/camara-marca-1-dezembro-votacao-pl-big-techs/"&gt;PL das big techs vai a voto na terça, 1º/12, após dois adiamentos&lt;/a&gt; (O Dia Político / CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/comunicacao/bradesco-centraliza-verba-publicitaria-na-almapbbdo"&gt;Bradesco centraliza verba na AlmapBBDO; Lovely vira agência de talkability&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/marketing/desenvolvimento-de-games-no-brasil-cresce-61"&gt;Estúdios de games no Brasil crescem 61% e chegam a 1.680&lt;/a&gt; (Meio &amp;amp; Mensagem / Guve)&lt;/p&gt;
+&lt;p&gt;Newsletters lidas: Brazil Journal, the news, The New York Times (sem itens usados). Demais fontes: pesquisa na web.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-11-29/entreouvido-por-ai-2026-11-29.mp3" length="43308973" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — domingo, 29 de novembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Palmeiras é tetracampeão da Libertadores; Alckmin aceita a Segurança Pública e Lula explica a escolha de Trabuco; superávit de R$ 52,3 bi em outubro e expectativa de vida recorde de 76,9 anos. No mundo, a Espanha vota com o Vox perto do poder, Netanyahu oferece rodízio a Eisenkot e o DPP avança em Taiwan. No VC, Mubadala lança OPA para chegar a 45% da Kepler Weber e a BlaBlaCar acelera a busca por receita no Brasil. Na IA, quem chegou às lojas por chatbots converteu 68% melhor na Black Friday americana, OpenAI processa a Apple e a Anthropic nega sabotagem do Claude. Na mídia, o balanço da Black Friday brasileira, o PL das big techs na terça e o Bradesco concentrando a verba na AlmapBBDO.
+
+## Bloco 1 — Política, geopolítica e economia
+- Alckmin aceita Ministério da Segurança Pública; Camilo e Moretti confirmados, anúncio na próxima semana (https://cbn.globo.com/politica/noticia/2026/11/28/alckmin-aceita-convite-de-lula-para-assumir-ministerio-da-seguranca-publica.ghtml) (CBN / O Globo / Folha / R7)
+- Lula explica escolha de Trabuco: confiança desde o cartão do PT nos anos 90 (https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml) (g1 / Jornal Nacional)
+- Governo central tem superávit de R$ 52,3 bi em outubro, melhor desde 2016; déficit de R$ 37,9 bi no ano (https://g1.globo.com/economia/noticia/2026/11/27/contas-do-governo-tem-superavit-de-r-52-bilhoes-em-outubro-melhor-saldo-para-o-mes-em-dez-anos.ghtml) (g1 / Tesouro)
+- Expectativa de vida chega a 76,9 anos em 2025; mulheres passam de 80 (https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026) (IBGE / the news)
+- Procura pela primeira CNH cresce 193,3% em 2026 com o programa CNH do Brasil (https://www.metropoles.com/brasil/procura-por-primeira-cnh-tem-aumento-de-1933-em-2026-diz-governo) (Metrópoles / the news)
+- Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores (https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026) (Conmebol)
+- Espanha vota neste domingo; PP à frente e Vox pode entrar no governo (https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century) (Al Jazeera / Reuters / El Periódico)
+- Netanyahu oferece ficar em segundo num rodízio com Eisenkot (https://www.reuters.com/3fec1b0a85a0/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/) (Reuters)
+- Eleições locais em Taiwan: DPP vai de 5 para 10 governos; KMT segura Taipei (https://www.taiwannews.com.tw/news/6482209) (Taiwan News)
+- EUA desativam navio que tentava furar bloqueio ao Irã; FT relata drones em Lakenheath (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters / Financial Times)
+- Senado argentino aprova suspensão das primárias, impulso a Milei (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters)
+- Tribunal do Mar rejeita, por 18 a 3, pedido argentino contra petróleo perto das Malvinas (https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary) (Reuters)
+
+## Bloco 2 — VC e startups
+- Mubadala lança OPA para chegar a 45% da Kepler Weber, a R$ 7,50 por ação (https://timesbrasil.com.br/empresas-e-negocios/mubadala-pode-investir-r-4596-milhoes-para-aumentar-participacao-acionaria-na-kepler-weber/) (Brazil Journal / Times Brasil / CVM)
+- BlaBlaCar vira a chave no Brasil, sua maior operação, e acelera busca por receita (https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/) (NeoFeed / Times Brasil)
+- Liblib (Evoken) capta quase US$ 200 mi a US$ 3,2 bi de avaliação (https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101y3yo) (LatePost / Zhitong)
+- Verizon negocia compra da Fidium por cerca de US$ 6 bi (https://www.streetinsider.com/Reuters/Verizon+in+talks+over+$6+billion+deal+for+Fidium,+FT+reports/27407675.html) (Financial Times / Reuters)
+- Trustly capta US$ 60 mi com Nordic Capital (https://www.techmeme.com/261128/p3) (Tech.eu / Techmeme)
+- Ritzey Therapeutics levanta US$ 112,5 mi em série A (https://www.eomag.io/article/biggest-rounds-nov-23-27) (EO Magazine)
+- Semana de 23 a 29/11 fecha com 441 rodadas e US$ 10,8 bi em 45 países (https://justraised.io/all-rounds/week/2026-11-23) (Just Raised)
+
+## Bloco 3 — Inteligência artificial
+- Black Friday nos EUA: US$ 13,1 bi on-line; tráfego vindo de IA converte 68% melhor (https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/) (Adobe Analytics / CMSWire)
+- OpenAI processa a Apple em reconvenção por segredos industriais e pressão a fornecedores (https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/) (Reuters)
+- Anthropic nega que Claude sabote trabalho e fala em 'excesso de cautela' (https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) (TechCrunch)
+- Bloomberg: chips Blackwell em data center de Xangai ligado a Alice Huang (https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang) (Bloomberg)
+
+## Bloco 4 — Mídia, software e plataformas
+- Black Friday: e-commerce fatura R$ 5,45 bi na sexta (+3%); tíquete cai 5,5% (https://oglobo.globo.com/economia/noticia/2026/11/28/black-friday-comercio-eletronico-movimenta-r-545-bi-na-sexta-feira-alta-de-3percent-em-relacao-a-2025.ghtml) (O Globo / Neotrust)
+- PL das big techs vai a voto na terça, 1º/12, após dois adiamentos (https://odiapolitico.com.br/camara-marca-1-dezembro-votacao-pl-big-techs/) (O Dia Político / CNN Brasil)
+- Bradesco centraliza verba na AlmapBBDO; Lovely vira agência de talkability (https://www.meioemensagem.com.br/comunicacao/bradesco-centraliza-verba-publicitaria-na-almapbbdo) (Meio &amp; Mensagem)
+- Estúdios de games no Brasil crescem 61% e chegam a 1.680 (https://www.meioemensagem.com.br/marketing/desenvolvimento-de-games-no-brasil-cresce-61) (Meio &amp; Mensagem / Guve)
+
+Newsletters lidas: Brazil Journal, the news, The New York Times (sem itens usados). Demais fontes: pesquisa na web.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:05</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — sábado, 28 de novembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
