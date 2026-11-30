@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 08:02:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:02:33 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,134 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — segunda-feira, 30 de novembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-11-30:entreouvido-por-ai/ep-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <description>Espanha vira à direita: PP vence e soma maioria absoluta com o Vox; Lula deve oficializar Camilo na Casa Civil e Alckmin na Segurança; semana de PIB do 3º tri e inadimplência recorde. No mundo, Houthis às portas de Áden, Opep+ adia 2027 e Duterte vai a julgamento em Haia. No VC, a Revolut recua no cripto mas promete R$ 1 bi na América Latina, e a Ziina capta US$ 52 mi em meio à guerra. Na IA, a OpenAI diz ter resolvido dois problemas clássicos de programação linear, a Samsung prepara seu humanoide e agentes de compra ainda são barrados nas lojas. Na mídia, o PL das big techs vai a voto amanhã e a tática de WhatsApp do "Exército do Lula" tem alcance bem menor na Espanha.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo deve oficializar Camilo na Casa Civil e Alckmin na Segurança nesta semana, antes da cúpula do Mercosul (https://oglobo.globo.com/politica/noticia/2026/11/30/governo-lula-deve-oficializar-camilo-na-casa-civil-e-alckmin-na-seguranca-nesta-semana.ghtml) (O Globo)
+- Lula blinda ministérios-chave e condiciona espaço do Centrão à entrega de votos (https://www.cnnbrasil.com.br/politica/lula-blinda-ministerios-chave-enquanto-define-tamanho-do-centrao-no-governo/) (CNN Brasil)
+- Semana tem Caged, Focus e PIB do 3º tri (quarta), com projeção de queda de 0,2% (https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/) (InfoMoney)
+- Inadimplência das famílias no crédito livre sobe a 8,2% em outubro, recorde da série (https://valor.globo.com/financas/noticia/2026/11/27/inadimplencia-das-pessoas-fisicas-com-recursos-livres-sobe-para-82percent-novo-recorde.ghtml) (Valor / Folha)
+- Espanha: PP vence com 132 deputados e soma maioria absoluta com Vox (52); PSOE fica com 116 (https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/) (EFE / Europa Press / BBC News Brasil / Euronews)
+- Houthis a 60 km de Áden; coalizão saudita diz que cidade é linha vermelha (https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk) (Al Jazeera / ABC / Critical Threats)
+- Opep+ adia decisões sobre cotas e capacidade de 2027 para meados do ano (https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html) (CNBC / Reuters)
+- Julgamento de Duterte por crimes contra a humanidade começa hoje no TPI (https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november) (TPI / AP / ABS-CBN)
+- NYT: Partido Republicano vive "guerra civil" sobre o futuro do MAGA após derrota nas midterms (https://www.inquirer.com/politics/republican-party-maga-trump-future-midterms-vance-rubio-cruz-christie-20261129.html) (The New York Times (via Inquirer))
+- Pew: islamismo deve superar cristianismo como maior religião por volta de 2035 (https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/) (Pew Research Center / the news)
+
+## Bloco 2 — VC e startups
+- Revolut suspende cripto no Brasil após exigência de licença do BC, mas prevê R$ 1 bi na América Latina (https://startups.com.br/negocios/nao-desistimos-do-cripto-no-brasil-diz-revolut/) (Startups)
+- Julie Lamac e David Feffer lançam a Humana, de bem-estar (https://neofeed.com.br/finde/a-aposta-de-julie-lamac-e-david-feffer-no-mercado-de-bem-estar/) (NeoFeed)
+- Fintech Ziina, dos Emirados, capta US$ 52 mi a mais de US$ 500 mi de avaliação (https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round) (Semafor)
+- Astrobase, de foguetes reutilizáveis, capta US$ 75 mi em série A liderada pela Peak XV (https://startupreader.com/news/archive/2026-11-30) (Economic Times / TechCrunch)
+- Ripik.ai capta US$ 14 mi para visão computacional na indústria pesada (https://startupreader.com/news/archive/2026-11-30) (Economic Times)
+- Puro.earth levanta 11 mi de euros em série B liderada pela Nasdaq (https://www.akm.ru/eng/news/finland-s-puro-earth-raised-11-million-euros-to-strengthen-supplier-infrastructure/) (AK&amp;M)
+- Coreia do Sul exige notificação antitruste para acqui-hires (https://startupreader.com/news/archive/2026-11-30) (Yonhap)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI diz resolver programação linear fortemente polinomial e refutar conjectura polinomial de Hirsch (https://sophie.huiberts.me/blog/2026/hirsch/) (Sophie Huiberts / OpenAI)
+- Samsung apresenta protótipo de humanoide ao conselho e prepara estreia na CES (https://www.brecorder.com/news/40451244/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot) (Reuters)
+- Na Black Friday dos agentes, IA é barrada nas lojas; agentes falham em 43% das tarefas (Visa) (https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/) (Startups / CNBC / Adobe)
+- Sonnet 4.5 e Agent Builder saem do ar hoje; Gemini 4 Argon e Carbon dobram de preço amanhã (https://dailyai.com/2026/11/three-ai-deadlines-hit-developers-today-and-tomorrow/) (DailyAI)
+- CEIA/UFG lança Lumi, modelo aberto de 4 bi de parâmetros em português (https://startups.com.br/negocios/inteligencia-artificial/ceia-lanca-ia-aberta-para-reduzir-dependencia-de-modelos-estrangeiros/) (Startups / Mobile Time)
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs (PL 4.675/2025) vai a voto amanhã, 1º/12 (https://www.poder360.com.br/poder-congresso/camara-deve-votar-projeto-de-regulacao-das-big-techs-em-1o-de-dezembro/) (CNN Brasil / Poder360)
+- Estratégia de WhatsApp do "Exército do Lula" exportada para Sánchez tem alcance bem menor; Vox domina TikTok (https://exame.com/marketing/exportada-para-a-espanha-estrategia-digital-de-janones-passa-por-teste-eleitoral/) (Exame)
+- E-commerce fatura R$ 1,86 bi no sábado pós-Black Friday (-1,1%); 11.11 somou R$ 3,8 bi (https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/) (InfoMoney / O Globo)
+- Lojas são condenadas em quase 80% dos processos ligados à Black Friday (https://veja.abril.com.br/brasil/lojas-sao-responsabilizadas-na-maioria-de-processos-da-black-friday-mostra-levantamento/) (Veja)
+- Fast Shop entra em seguros com o Fast Shop Care, em parceria com a Zurich (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+- Os movimentos de Trabuco na marca e gestão do Bradesco (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+- TMC transmitirá 25 jogos da Copa Feminina no rádio (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+
+Newsletters lidas: Brazil Journal, the news, Reuters Technology, The New York Times. Demais fontes: pesquisa na web.</description>
+      <content:encoded>&lt;p&gt;Espanha vira à direita: PP vence e soma maioria absoluta com o Vox; Lula deve oficializar Camilo na Casa Civil e Alckmin na Segurança; semana de PIB do 3º tri e inadimplência recorde. No mundo, Houthis às portas de Áden, Opep+ adia 2027 e Duterte vai a julgamento em Haia. No VC, a Revolut recua no cripto mas promete R$ 1 bi na América Latina, e a Ziina capta US$ 52 mi em meio à guerra. Na IA, a OpenAI diz ter resolvido dois problemas clássicos de programação linear, a Samsung prepara seu humanoide e agentes de compra ainda são barrados nas lojas. Na mídia, o PL das big techs vai a voto amanhã e a tática de WhatsApp do &amp;quot;Exército do Lula&amp;quot; tem alcance bem menor na Espanha.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/politica/noticia/2026/11/30/governo-lula-deve-oficializar-camilo-na-casa-civil-e-alckmin-na-seguranca-nesta-semana.ghtml"&gt;Governo deve oficializar Camilo na Casa Civil e Alckmin na Segurança nesta semana, antes da cúpula do Mercosul&lt;/a&gt; (O Globo)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/politica/lula-blinda-ministerios-chave-enquanto-define-tamanho-do-centrao-no-governo/"&gt;Lula blinda ministérios-chave e condiciona espaço do Centrão à entrega de votos&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/"&gt;Semana tem Caged, Focus e PIB do 3º tri (quarta), com projeção de queda de 0,2%&lt;/a&gt; (InfoMoney)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/financas/noticia/2026/11/27/inadimplencia-das-pessoas-fisicas-com-recursos-livres-sobe-para-82percent-novo-recorde.ghtml"&gt;Inadimplência das famílias no crédito livre sobe a 8,2% em outubro, recorde da série&lt;/a&gt; (Valor / Folha)&lt;br/&gt;
+- &lt;a href="https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/"&gt;Espanha: PP vence com 132 deputados e soma maioria absoluta com Vox (52); PSOE fica com 116&lt;/a&gt; (EFE / Europa Press / BBC News Brasil / Euronews)&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk"&gt;Houthis a 60 km de Áden; coalizão saudita diz que cidade é linha vermelha&lt;/a&gt; (Al Jazeera / ABC / Critical Threats)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"&gt;Opep+ adia decisões sobre cotas e capacidade de 2027 para meados do ano&lt;/a&gt; (CNBC / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november"&gt;Julgamento de Duterte por crimes contra a humanidade começa hoje no TPI&lt;/a&gt; (TPI / AP / ABS-CBN)&lt;br/&gt;
+- &lt;a href="https://www.inquirer.com/politics/republican-party-maga-trump-future-midterms-vance-rubio-cruz-christie-20261129.html"&gt;NYT: Partido Republicano vive &amp;quot;guerra civil&amp;quot; sobre o futuro do MAGA após derrota nas midterms&lt;/a&gt; (The New York Times (via Inquirer))&lt;br/&gt;
+- &lt;a href="https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/"&gt;Pew: islamismo deve superar cristianismo como maior religião por volta de 2035&lt;/a&gt; (Pew Research Center / the news)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/nao-desistimos-do-cripto-no-brasil-diz-revolut/"&gt;Revolut suspende cripto no Brasil após exigência de licença do BC, mas prevê R$ 1 bi na América Latina&lt;/a&gt; (Startups)&lt;br/&gt;
+- &lt;a href="https://neofeed.com.br/finde/a-aposta-de-julie-lamac-e-david-feffer-no-mercado-de-bem-estar/"&gt;Julie Lamac e David Feffer lançam a Humana, de bem-estar&lt;/a&gt; (NeoFeed)&lt;br/&gt;
+- &lt;a href="https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round"&gt;Fintech Ziina, dos Emirados, capta US$ 52 mi a mais de US$ 500 mi de avaliação&lt;/a&gt; (Semafor)&lt;br/&gt;
+- &lt;a href="https://startupreader.com/news/archive/2026-11-30"&gt;Astrobase, de foguetes reutilizáveis, capta US$ 75 mi em série A liderada pela Peak XV&lt;/a&gt; (Economic Times / TechCrunch)&lt;br/&gt;
+- &lt;a href="https://startupreader.com/news/archive/2026-11-30"&gt;Ripik.ai capta US$ 14 mi para visão computacional na indústria pesada&lt;/a&gt; (Economic Times)&lt;br/&gt;
+- &lt;a href="https://www.akm.ru/eng/news/finland-s-puro-earth-raised-11-million-euros-to-strengthen-supplier-infrastructure/"&gt;Puro.earth levanta 11 mi de euros em série B liderada pela Nasdaq&lt;/a&gt; (AK&amp;amp;M)&lt;br/&gt;
+- &lt;a href="https://startupreader.com/news/archive/2026-11-30"&gt;Coreia do Sul exige notificação antitruste para acqui-hires&lt;/a&gt; (Yonhap)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://sophie.huiberts.me/blog/2026/hirsch/"&gt;OpenAI diz resolver programação linear fortemente polinomial e refutar conjectura polinomial de Hirsch&lt;/a&gt; (Sophie Huiberts / OpenAI)&lt;br/&gt;
+- &lt;a href="https://www.brecorder.com/news/40451244/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot"&gt;Samsung apresenta protótipo de humanoide ao conselho e prepara estreia na CES&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/"&gt;Na Black Friday dos agentes, IA é barrada nas lojas; agentes falham em 43% das tarefas (Visa)&lt;/a&gt; (Startups / CNBC / Adobe)&lt;br/&gt;
+- &lt;a href="https://dailyai.com/2026/11/three-ai-deadlines-hit-developers-today-and-tomorrow/"&gt;Sonnet 4.5 e Agent Builder saem do ar hoje; Gemini 4 Argon e Carbon dobram de preço amanhã&lt;/a&gt; (DailyAI)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/inteligencia-artificial/ceia-lanca-ia-aberta-para-reduzir-dependencia-de-modelos-estrangeiros/"&gt;CEIA/UFG lança Lumi, modelo aberto de 4 bi de parâmetros em português&lt;/a&gt; (Startups / Mobile Time)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-congresso/camara-deve-votar-projeto-de-regulacao-das-big-techs-em-1o-de-dezembro/"&gt;PL das big techs (PL 4.675/2025) vai a voto amanhã, 1º/12&lt;/a&gt; (CNN Brasil / Poder360)&lt;br/&gt;
+- &lt;a href="https://exame.com/marketing/exportada-para-a-espanha-estrategia-digital-de-janones-passa-por-teste-eleitoral/"&gt;Estratégia de WhatsApp do &amp;quot;Exército do Lula&amp;quot; exportada para Sánchez tem alcance bem menor; Vox domina TikTok&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/"&gt;E-commerce fatura R$ 1,86 bi no sábado pós-Black Friday (-1,1%); 11.11 somou R$ 3,8 bi&lt;/a&gt; (InfoMoney / O Globo)&lt;br/&gt;
+- &lt;a href="https://veja.abril.com.br/brasil/lojas-sao-responsabilizadas-na-maioria-de-processos-da-black-friday-mostra-levantamento/"&gt;Lojas são condenadas em quase 80% dos processos ligados à Black Friday&lt;/a&gt; (Veja)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/ultimas-noticias"&gt;Fast Shop entra em seguros com o Fast Shop Care, em parceria com a Zurich&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/ultimas-noticias"&gt;Os movimentos de Trabuco na marca e gestão do Bradesco&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/ultimas-noticias"&gt;TMC transmitirá 25 jogos da Copa Feminina no rádio&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;/p&gt;
+&lt;p&gt;Newsletters lidas: Brazil Journal, the news, Reuters Technology, The New York Times. Demais fontes: pesquisa na web.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-11-30/entreouvido-por-ai-2026-11-30.mp3" length="43849394" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — segunda-feira, 30 de novembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Espanha vira à direita: PP vence e soma maioria absoluta com o Vox; Lula deve oficializar Camilo na Casa Civil e Alckmin na Segurança; semana de PIB do 3º tri e inadimplência recorde. No mundo, Houthis às portas de Áden, Opep+ adia 2027 e Duterte vai a julgamento em Haia. No VC, a Revolut recua no cripto mas promete R$ 1 bi na América Latina, e a Ziina capta US$ 52 mi em meio à guerra. Na IA, a OpenAI diz ter resolvido dois problemas clássicos de programação linear, a Samsung prepara seu humanoide e agentes de compra ainda são barrados nas lojas. Na mídia, o PL das big techs vai a voto amanhã e a tática de WhatsApp do "Exército do Lula" tem alcance bem menor na Espanha.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo deve oficializar Camilo na Casa Civil e Alckmin na Segurança nesta semana, antes da cúpula do Mercosul (https://oglobo.globo.com/politica/noticia/2026/11/30/governo-lula-deve-oficializar-camilo-na-casa-civil-e-alckmin-na-seguranca-nesta-semana.ghtml) (O Globo)
+- Lula blinda ministérios-chave e condiciona espaço do Centrão à entrega de votos (https://www.cnnbrasil.com.br/politica/lula-blinda-ministerios-chave-enquanto-define-tamanho-do-centrao-no-governo/) (CNN Brasil)
+- Semana tem Caged, Focus e PIB do 3º tri (quarta), com projeção de queda de 0,2% (https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/) (InfoMoney)
+- Inadimplência das famílias no crédito livre sobe a 8,2% em outubro, recorde da série (https://valor.globo.com/financas/noticia/2026/11/27/inadimplencia-das-pessoas-fisicas-com-recursos-livres-sobe-para-82percent-novo-recorde.ghtml) (Valor / Folha)
+- Espanha: PP vence com 132 deputados e soma maioria absoluta com Vox (52); PSOE fica com 116 (https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/) (EFE / Europa Press / BBC News Brasil / Euronews)
+- Houthis a 60 km de Áden; coalizão saudita diz que cidade é linha vermelha (https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk) (Al Jazeera / ABC / Critical Threats)
+- Opep+ adia decisões sobre cotas e capacidade de 2027 para meados do ano (https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html) (CNBC / Reuters)
+- Julgamento de Duterte por crimes contra a humanidade começa hoje no TPI (https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november) (TPI / AP / ABS-CBN)
+- NYT: Partido Republicano vive "guerra civil" sobre o futuro do MAGA após derrota nas midterms (https://www.inquirer.com/politics/republican-party-maga-trump-future-midterms-vance-rubio-cruz-christie-20261129.html) (The New York Times (via Inquirer))
+- Pew: islamismo deve superar cristianismo como maior religião por volta de 2035 (https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/) (Pew Research Center / the news)
+
+## Bloco 2 — VC e startups
+- Revolut suspende cripto no Brasil após exigência de licença do BC, mas prevê R$ 1 bi na América Latina (https://startups.com.br/negocios/nao-desistimos-do-cripto-no-brasil-diz-revolut/) (Startups)
+- Julie Lamac e David Feffer lançam a Humana, de bem-estar (https://neofeed.com.br/finde/a-aposta-de-julie-lamac-e-david-feffer-no-mercado-de-bem-estar/) (NeoFeed)
+- Fintech Ziina, dos Emirados, capta US$ 52 mi a mais de US$ 500 mi de avaliação (https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round) (Semafor)
+- Astrobase, de foguetes reutilizáveis, capta US$ 75 mi em série A liderada pela Peak XV (https://startupreader.com/news/archive/2026-11-30) (Economic Times / TechCrunch)
+- Ripik.ai capta US$ 14 mi para visão computacional na indústria pesada (https://startupreader.com/news/archive/2026-11-30) (Economic Times)
+- Puro.earth levanta 11 mi de euros em série B liderada pela Nasdaq (https://www.akm.ru/eng/news/finland-s-puro-earth-raised-11-million-euros-to-strengthen-supplier-infrastructure/) (AK&amp;M)
+- Coreia do Sul exige notificação antitruste para acqui-hires (https://startupreader.com/news/archive/2026-11-30) (Yonhap)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI diz resolver programação linear fortemente polinomial e refutar conjectura polinomial de Hirsch (https://sophie.huiberts.me/blog/2026/hirsch/) (Sophie Huiberts / OpenAI)
+- Samsung apresenta protótipo de humanoide ao conselho e prepara estreia na CES (https://www.brecorder.com/news/40451244/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot) (Reuters)
+- Na Black Friday dos agentes, IA é barrada nas lojas; agentes falham em 43% das tarefas (Visa) (https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/) (Startups / CNBC / Adobe)
+- Sonnet 4.5 e Agent Builder saem do ar hoje; Gemini 4 Argon e Carbon dobram de preço amanhã (https://dailyai.com/2026/11/three-ai-deadlines-hit-developers-today-and-tomorrow/) (DailyAI)
+- CEIA/UFG lança Lumi, modelo aberto de 4 bi de parâmetros em português (https://startups.com.br/negocios/inteligencia-artificial/ceia-lanca-ia-aberta-para-reduzir-dependencia-de-modelos-estrangeiros/) (Startups / Mobile Time)
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs (PL 4.675/2025) vai a voto amanhã, 1º/12 (https://www.poder360.com.br/poder-congresso/camara-deve-votar-projeto-de-regulacao-das-big-techs-em-1o-de-dezembro/) (CNN Brasil / Poder360)
+- Estratégia de WhatsApp do "Exército do Lula" exportada para Sánchez tem alcance bem menor; Vox domina TikTok (https://exame.com/marketing/exportada-para-a-espanha-estrategia-digital-de-janones-passa-por-teste-eleitoral/) (Exame)
+- E-commerce fatura R$ 1,86 bi no sábado pós-Black Friday (-1,1%); 11.11 somou R$ 3,8 bi (https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/) (InfoMoney / O Globo)
+- Lojas são condenadas em quase 80% dos processos ligados à Black Friday (https://veja.abril.com.br/brasil/lojas-sao-responsabilizadas-na-maioria-de-processos-da-black-friday-mostra-levantamento/) (Veja)
+- Fast Shop entra em seguros com o Fast Shop Care, em parceria com a Zurich (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+- Os movimentos de Trabuco na marca e gestão do Bradesco (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+- TMC transmitirá 25 jogos da Copa Feminina no rádio (https://www.meioemensagem.com.br/ultimas-noticias) (Meio &amp; Mensagem)
+
+Newsletters lidas: Brazil Journal, the news, Reuters Technology, The New York Times. Demais fontes: pesquisa na web.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:27</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — domingo, 29 de novembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
