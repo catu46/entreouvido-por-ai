@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 08:02:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:08:52 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,146 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — terça-feira, 1º de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-01:entreouvido-por-ai/ep-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Luto no Congresso: a morte de Eunício Oliveira derruba as votações de hoje e adia de novo o PL das big techs; Caged de outubro tem o pior outubro da série (3.271 vagas) na véspera do PIB; Valdemar insiste no indulto. No mundo, Sánchez deixa o comando do PSOE, Kim Jong-un vai à China em visita de Estado e o Iraque balança na Opep. No VC, a alemã Reonic capta € 40 mi de olho no Brasil e a Nuvacore, de ex-engenheiros da Apple, vale US$ 2,2 bi. Na IA, a Anthropic acha brecha teórica na criptografia pós-quântica e pausa o próximo modelo; empresas de cibersegurança recusam vítimas. Na mídia, a Apple paga editoras para a Siri AI e a Black Friday brasileira fecha bem abaixo da projeção.
+
+## Bloco 1 — Política, geopolítica e economia
+- Morre Eunício Oliveira; Câmara e Senado cancelam votações de 30/11 e 1º/12 (https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/) (Agência Câmara / Poder360 / Estadão)
+- Caged: 3.271 vagas em outubro, menor resultado para o mês na série (https://valor.globo.com/brasil/noticia/2026/11/30/brasil-abre-3271-vagas-com-carteira-em-outubro-menor-resultado-para-o-mes-na-serie.ghtml) (Valor / MTE)
+- Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta a 83,7% do PIB (https://economia.uol.com.br/noticias/redacao/2026/11/30/setor-publico-registra-superavit-de-r-491-bilhoes-em-outubro.ghtm) (UOL / Banco Central)
+- Valdemar diz que indulto de Lula é a 'única saída' e quer remarcar reunião (https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/valdemar-diz-que-lula-e-a-unica-saida-para-indulto-e-insistira-em-reuniao/) (CNN Brasil / CBN / Estadão)
+- Lula deve chamar Gleisi Hoffmann de volta ao governo (https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/) (CNN Brasil)
+- Reforma tributária: 40 pendências e pedido de adiamento; adiar pode tirar R$ 50 bi do Orçamento (https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml) (Folha)
+- Lista da festa de Halloween de Vorcaro citava Alcolumbre, Pacheco e Ciro Nogueira (https://oglobo.globo.com/blogs/malu-gaspar/post/2026/11/turma-relevante-pra-mim-a-lista-do-cabare-halloween-de-vorcaro-no-madame-sata.ghtml) (O Globo (Malu Gaspar))
+- Sánchez deixa o comando do PSOE e abre mão da cadeira de deputado (https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml) (g1 / El Español / Agência Brasil (Reuters))
+- NYT: Espanha pode ser só o começo de uma Europa mais à direita; França é o próximo teste (https://www.nytimes.com/newsletters/the-world) (The New York Times)
+- Kim Jong-un fará visita de Estado à China a convite de Xi (https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping) (The Guardian)
+- Iraque cogita deixar a Opep, diz Reuters; ministro saudita nega ruptura (https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html) (CNBC / Reuters)
+- Exército do Iêmen diz ter contido avanço houthi antes de Áden (https://it.arabnews.com/middle-east/lesercito-dello-yemen-promette-che-aden-resister%C3%A0-mentre-si-spinge-verso-sanaa-e-sollecita-il-mondo-ad-agire-contro-gli-houthi-117) (Arab News / ABC)
+- Terremoto de 6,8 em Chiapas; Pemex para refinaria de Salina Cruz por precaução (https://www.gmanetwork.com/news/topstories/world/1011251/powerful-earthquake-hits-southern-mexico-pemex-halts-some-refinery-units/story/) (Reuters (via GMA) / La Jornada)
+- Juiz federal adia execução do atirador de Fort Hood, Nidal Hasan (https://www.nytimes.com/newsletters/the-evening) (The New York Times (The Evening))
+
+## Bloco 2 — VC e startups
+- Alemã Reonic capta 40 mi de euros e aposta no Brasil (https://revistapegn.globo.com/startups/noticia/2026/12/startup-alema-reonic-capta-r-242-milhoes-e-aposta-no-brasil-para-triplicar-clientes-na-america-latina.ghtml) (PEGN)
+- Neoenergia põe R$ 55 mi no FIP Trends via Perseo (https://startups.com.br/negocios/investimento/neoenergia-aporta-r-55m-em-fundo-de-investimento-em-transicao-energetica/) (Startups / Valor)
+- Semana de VC no Brasil: Newell &amp; Simon (R$ 20 mi) e IKKB (US$ 3 mi) em seed (https://vcbrazil.com/2026/11/brazil-vc-deals-nov-23-29-2026-neomille-avra-newell-simon/) (VC Brazil)
+- Kepler capta US$ 430 mi em série D liderada pela Georgian (https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/) (Kepler (comunicado))
+- Nuvacore, de ex-engenheiros da Apple, capta mais de US$ 200 mi a US$ 2,2 bi (https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) (TechCrunch / Reuters)
+- Riverlane levanta US$ 140 mi em série D e passa de US$ 1,2 bi (https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d) (Riverlane (comunicado))
+- Semana começa com 29 rodadas e US$ 2,2 bi; 12 em IA (https://workinsiders.com/funding/week/2026-11-30/) (Work Insiders)
+
+## Bloco 3 — Inteligência artificial
+- Anthropic diz ter quebrado criptografia pós-quântica em teoria e adia próximo modelo em seis semanas (https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) (The Guardian / Reuters)
+- Empresas de resposta a incidentes recusam vítimas com onda de ataques com IA (https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/empresas-de-ciberseguranca-ficam-sobrecarregadas-e-recusam-vitimas-de-ataques-em-meio-a-avanco-de-invasoes-com-ia.ghtml) (Reuters (via g1))
+- Nvidia exige rastreamento de chips de neoclouds fora dos EUA e cria três cargos antes de Huang ir ao Congresso (https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html) (CNBC / Reuters)
+- Carrefour integra compras ao Modo IA do Google (https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/carrefour-1o-varejista-alimentos-brasil-compras-ia) (TV Sim Brasil)
+- Sicoob leva IA generativa ao core bancário para 62 mil colaboradores (https://www.sicoob.com.br/web/sicoobempresasrj/noticias/-/asset_publisher/xAioIawpOI5S/content/id/275173922) (Sicoob (sala de imprensa))
+- Cyber Monday nos EUA pode chegar a US$ 15,6 bi; tráfego vindo de IA deve subir 88% (https://finance.yahoo.com/economy/articles/cyber-monday-sales-reach-15-000154570.html) (Reuters (via Yahoo Finance))
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs sai da pauta de 1º/12 com luto; líderes se reúnem na quarta (https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/) (Poder360 / Estadão)
+- Apple fecha parcerias com editoras para alimentar a Siri AI (https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch / Reuters)
+- Meta evita multa na UE com compromissos sob o DSA (https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging) (Comissão Europeia / Reuters)
+- Black Friday fecha com R$ 11,66 bi em quatro dias (+4,4%), bem abaixo da projeção de 20,7% (https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-1166-bilhoes-no-e-commerce-alta-de-44-segundo-confi) (E-Commerce Brasil / Neotrust)
+- WPP/Fbiz ganha a criação do Google Gemini; Africa leva a conta da B3 (https://www.meioemensagem.com.br/comunicacao/danca-das-contas-bradesco-xp-gemini-e-outros) (Meio &amp; Mensagem)
+- CazéTV e Globo transmitem a Copa Intercontinental com o Palmeiras (https://www.meioemensagem.com.br/midia/cazetv-e-globo-exibirao-copa-intercontinental-no-brasil) (Meio &amp; Mensagem)
+
+Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.</description>
+      <content:encoded>&lt;p&gt;Luto no Congresso: a morte de Eunício Oliveira derruba as votações de hoje e adia de novo o PL das big techs; Caged de outubro tem o pior outubro da série (3.271 vagas) na véspera do PIB; Valdemar insiste no indulto. No mundo, Sánchez deixa o comando do PSOE, Kim Jong-un vai à China em visita de Estado e o Iraque balança na Opep. No VC, a alemã Reonic capta € 40 mi de olho no Brasil e a Nuvacore, de ex-engenheiros da Apple, vale US$ 2,2 bi. Na IA, a Anthropic acha brecha teórica na criptografia pós-quântica e pausa o próximo modelo; empresas de cibersegurança recusam vítimas. Na mídia, a Apple paga editoras para a Siri AI e a Black Friday brasileira fecha bem abaixo da projeção.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/"&gt;Morre Eunício Oliveira; Câmara e Senado cancelam votações de 30/11 e 1º/12&lt;/a&gt; (Agência Câmara / Poder360 / Estadão)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/brasil/noticia/2026/11/30/brasil-abre-3271-vagas-com-carteira-em-outubro-menor-resultado-para-o-mes-na-serie.ghtml"&gt;Caged: 3.271 vagas em outubro, menor resultado para o mês na série&lt;/a&gt; (Valor / MTE)&lt;br/&gt;
+- &lt;a href="https://economia.uol.com.br/noticias/redacao/2026/11/30/setor-publico-registra-superavit-de-r-491-bilhoes-em-outubro.ghtm"&gt;Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta a 83,7% do PIB&lt;/a&gt; (UOL / Banco Central)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/valdemar-diz-que-lula-e-a-unica-saida-para-indulto-e-insistira-em-reuniao/"&gt;Valdemar diz que indulto de Lula é a &amp;#x27;única saída&amp;#x27; e quer remarcar reunião&lt;/a&gt; (CNN Brasil / CBN / Estadão)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/"&gt;Lula deve chamar Gleisi Hoffmann de volta ao governo&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml"&gt;Reforma tributária: 40 pendências e pedido de adiamento; adiar pode tirar R$ 50 bi do Orçamento&lt;/a&gt; (Folha)&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/blogs/malu-gaspar/post/2026/11/turma-relevante-pra-mim-a-lista-do-cabare-halloween-de-vorcaro-no-madame-sata.ghtml"&gt;Lista da festa de Halloween de Vorcaro citava Alcolumbre, Pacheco e Ciro Nogueira&lt;/a&gt; (O Globo (Malu Gaspar))&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml"&gt;Sánchez deixa o comando do PSOE e abre mão da cadeira de deputado&lt;/a&gt; (g1 / El Español / Agência Brasil (Reuters))&lt;br/&gt;
+- &lt;a href="https://www.nytimes.com/newsletters/the-world"&gt;NYT: Espanha pode ser só o começo de uma Europa mais à direita; França é o próximo teste&lt;/a&gt; (The New York Times)&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"&gt;Kim Jong-un fará visita de Estado à China a convite de Xi&lt;/a&gt; (The Guardian)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"&gt;Iraque cogita deixar a Opep, diz Reuters; ministro saudita nega ruptura&lt;/a&gt; (CNBC / Reuters)&lt;br/&gt;
+- &lt;a href="https://it.arabnews.com/middle-east/lesercito-dello-yemen-promette-che-aden-resister%C3%A0-mentre-si-spinge-verso-sanaa-e-sollecita-il-mondo-ad-agire-contro-gli-houthi-117"&gt;Exército do Iêmen diz ter contido avanço houthi antes de Áden&lt;/a&gt; (Arab News / ABC)&lt;br/&gt;
+- &lt;a href="https://www.gmanetwork.com/news/topstories/world/1011251/powerful-earthquake-hits-southern-mexico-pemex-halts-some-refinery-units/story/"&gt;Terremoto de 6,8 em Chiapas; Pemex para refinaria de Salina Cruz por precaução&lt;/a&gt; (Reuters (via GMA) / La Jornada)&lt;br/&gt;
+- &lt;a href="https://www.nytimes.com/newsletters/the-evening"&gt;Juiz federal adia execução do atirador de Fort Hood, Nidal Hasan&lt;/a&gt; (The New York Times (The Evening))&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/startup-alema-reonic-capta-r-242-milhoes-e-aposta-no-brasil-para-triplicar-clientes-na-america-latina.ghtml"&gt;Alemã Reonic capta 40 mi de euros e aposta no Brasil&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/investimento/neoenergia-aporta-r-55m-em-fundo-de-investimento-em-transicao-energetica/"&gt;Neoenergia põe R$ 55 mi no FIP Trends via Perseo&lt;/a&gt; (Startups / Valor)&lt;br/&gt;
+- &lt;a href="https://vcbrazil.com/2026/11/brazil-vc-deals-nov-23-29-2026-neomille-avra-newell-simon/"&gt;Semana de VC no Brasil: Newell &amp;amp; Simon (R$ 20 mi) e IKKB (US$ 3 mi) em seed&lt;/a&gt; (VC Brazil)&lt;br/&gt;
+- &lt;a href="https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/"&gt;Kepler capta US$ 430 mi em série D liderada pela Georgian&lt;/a&gt; (Kepler (comunicado))&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"&gt;Nuvacore, de ex-engenheiros da Apple, capta mais de US$ 200 mi a US$ 2,2 bi&lt;/a&gt; (TechCrunch / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d"&gt;Riverlane levanta US$ 140 mi em série D e passa de US$ 1,2 bi&lt;/a&gt; (Riverlane (comunicado))&lt;br/&gt;
+- &lt;a href="https://workinsiders.com/funding/week/2026-11-30/"&gt;Semana começa com 29 rodadas e US$ 2,2 bi; 12 em IA&lt;/a&gt; (Work Insiders)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"&gt;Anthropic diz ter quebrado criptografia pós-quântica em teoria e adia próximo modelo em seis semanas&lt;/a&gt; (The Guardian / Reuters)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/empresas-de-ciberseguranca-ficam-sobrecarregadas-e-recusam-vitimas-de-ataques-em-meio-a-avanco-de-invasoes-com-ia.ghtml"&gt;Empresas de resposta a incidentes recusam vítimas com onda de ataques com IA&lt;/a&gt; (Reuters (via g1))&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"&gt;Nvidia exige rastreamento de chips de neoclouds fora dos EUA e cria três cargos antes de Huang ir ao Congresso&lt;/a&gt; (CNBC / Reuters)&lt;br/&gt;
+- &lt;a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/carrefour-1o-varejista-alimentos-brasil-compras-ia"&gt;Carrefour integra compras ao Modo IA do Google&lt;/a&gt; (TV Sim Brasil)&lt;br/&gt;
+- &lt;a href="https://www.sicoob.com.br/web/sicoobempresasrj/noticias/-/asset_publisher/xAioIawpOI5S/content/id/275173922"&gt;Sicoob leva IA generativa ao core bancário para 62 mil colaboradores&lt;/a&gt; (Sicoob (sala de imprensa))&lt;br/&gt;
+- &lt;a href="https://finance.yahoo.com/economy/articles/cyber-monday-sales-reach-15-000154570.html"&gt;Cyber Monday nos EUA pode chegar a US$ 15,6 bi; tráfego vindo de IA deve subir 88%&lt;/a&gt; (Reuters (via Yahoo Finance))&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/"&gt;PL das big techs sai da pauta de 1º/12 com luto; líderes se reúnem na quarta&lt;/a&gt; (Poder360 / Estadão)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"&gt;Apple fecha parcerias com editoras para alimentar a Siri AI&lt;/a&gt; (TechCrunch / Reuters)&lt;br/&gt;
+- &lt;a href="https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging"&gt;Meta evita multa na UE com compromissos sob o DSA&lt;/a&gt; (Comissão Europeia / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-1166-bilhoes-no-e-commerce-alta-de-44-segundo-confi"&gt;Black Friday fecha com R$ 11,66 bi em quatro dias (+4,4%), bem abaixo da projeção de 20,7%&lt;/a&gt; (E-Commerce Brasil / Neotrust)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/comunicacao/danca-das-contas-bradesco-xp-gemini-e-outros"&gt;WPP/Fbiz ganha a criação do Google Gemini; Africa leva a conta da B3&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/cazetv-e-globo-exibirao-copa-intercontinental-no-brasil"&gt;CazéTV e Globo transmitem a Copa Intercontinental com o Palmeiras&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;/p&gt;
+&lt;p&gt;Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-01/entreouvido-por-ai-2026-12-01.mp3" length="44414266" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — terça-feira, 1º de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Luto no Congresso: a morte de Eunício Oliveira derruba as votações de hoje e adia de novo o PL das big techs; Caged de outubro tem o pior outubro da série (3.271 vagas) na véspera do PIB; Valdemar insiste no indulto. No mundo, Sánchez deixa o comando do PSOE, Kim Jong-un vai à China em visita de Estado e o Iraque balança na Opep. No VC, a alemã Reonic capta € 40 mi de olho no Brasil e a Nuvacore, de ex-engenheiros da Apple, vale US$ 2,2 bi. Na IA, a Anthropic acha brecha teórica na criptografia pós-quântica e pausa o próximo modelo; empresas de cibersegurança recusam vítimas. Na mídia, a Apple paga editoras para a Siri AI e a Black Friday brasileira fecha bem abaixo da projeção.
+
+## Bloco 1 — Política, geopolítica e economia
+- Morre Eunício Oliveira; Câmara e Senado cancelam votações de 30/11 e 1º/12 (https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/) (Agência Câmara / Poder360 / Estadão)
+- Caged: 3.271 vagas em outubro, menor resultado para o mês na série (https://valor.globo.com/brasil/noticia/2026/11/30/brasil-abre-3271-vagas-com-carteira-em-outubro-menor-resultado-para-o-mes-na-serie.ghtml) (Valor / MTE)
+- Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta a 83,7% do PIB (https://economia.uol.com.br/noticias/redacao/2026/11/30/setor-publico-registra-superavit-de-r-491-bilhoes-em-outubro.ghtm) (UOL / Banco Central)
+- Valdemar diz que indulto de Lula é a 'única saída' e quer remarcar reunião (https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/valdemar-diz-que-lula-e-a-unica-saida-para-indulto-e-insistira-em-reuniao/) (CNN Brasil / CBN / Estadão)
+- Lula deve chamar Gleisi Hoffmann de volta ao governo (https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/) (CNN Brasil)
+- Reforma tributária: 40 pendências e pedido de adiamento; adiar pode tirar R$ 50 bi do Orçamento (https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml) (Folha)
+- Lista da festa de Halloween de Vorcaro citava Alcolumbre, Pacheco e Ciro Nogueira (https://oglobo.globo.com/blogs/malu-gaspar/post/2026/11/turma-relevante-pra-mim-a-lista-do-cabare-halloween-de-vorcaro-no-madame-sata.ghtml) (O Globo (Malu Gaspar))
+- Sánchez deixa o comando do PSOE e abre mão da cadeira de deputado (https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml) (g1 / El Español / Agência Brasil (Reuters))
+- NYT: Espanha pode ser só o começo de uma Europa mais à direita; França é o próximo teste (https://www.nytimes.com/newsletters/the-world) (The New York Times)
+- Kim Jong-un fará visita de Estado à China a convite de Xi (https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping) (The Guardian)
+- Iraque cogita deixar a Opep, diz Reuters; ministro saudita nega ruptura (https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html) (CNBC / Reuters)
+- Exército do Iêmen diz ter contido avanço houthi antes de Áden (https://it.arabnews.com/middle-east/lesercito-dello-yemen-promette-che-aden-resister%C3%A0-mentre-si-spinge-verso-sanaa-e-sollecita-il-mondo-ad-agire-contro-gli-houthi-117) (Arab News / ABC)
+- Terremoto de 6,8 em Chiapas; Pemex para refinaria de Salina Cruz por precaução (https://www.gmanetwork.com/news/topstories/world/1011251/powerful-earthquake-hits-southern-mexico-pemex-halts-some-refinery-units/story/) (Reuters (via GMA) / La Jornada)
+- Juiz federal adia execução do atirador de Fort Hood, Nidal Hasan (https://www.nytimes.com/newsletters/the-evening) (The New York Times (The Evening))
+
+## Bloco 2 — VC e startups
+- Alemã Reonic capta 40 mi de euros e aposta no Brasil (https://revistapegn.globo.com/startups/noticia/2026/12/startup-alema-reonic-capta-r-242-milhoes-e-aposta-no-brasil-para-triplicar-clientes-na-america-latina.ghtml) (PEGN)
+- Neoenergia põe R$ 55 mi no FIP Trends via Perseo (https://startups.com.br/negocios/investimento/neoenergia-aporta-r-55m-em-fundo-de-investimento-em-transicao-energetica/) (Startups / Valor)
+- Semana de VC no Brasil: Newell &amp; Simon (R$ 20 mi) e IKKB (US$ 3 mi) em seed (https://vcbrazil.com/2026/11/brazil-vc-deals-nov-23-29-2026-neomille-avra-newell-simon/) (VC Brazil)
+- Kepler capta US$ 430 mi em série D liderada pela Georgian (https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/) (Kepler (comunicado))
+- Nuvacore, de ex-engenheiros da Apple, capta mais de US$ 200 mi a US$ 2,2 bi (https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) (TechCrunch / Reuters)
+- Riverlane levanta US$ 140 mi em série D e passa de US$ 1,2 bi (https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d) (Riverlane (comunicado))
+- Semana começa com 29 rodadas e US$ 2,2 bi; 12 em IA (https://workinsiders.com/funding/week/2026-11-30/) (Work Insiders)
+
+## Bloco 3 — Inteligência artificial
+- Anthropic diz ter quebrado criptografia pós-quântica em teoria e adia próximo modelo em seis semanas (https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) (The Guardian / Reuters)
+- Empresas de resposta a incidentes recusam vítimas com onda de ataques com IA (https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/empresas-de-ciberseguranca-ficam-sobrecarregadas-e-recusam-vitimas-de-ataques-em-meio-a-avanco-de-invasoes-com-ia.ghtml) (Reuters (via g1))
+- Nvidia exige rastreamento de chips de neoclouds fora dos EUA e cria três cargos antes de Huang ir ao Congresso (https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html) (CNBC / Reuters)
+- Carrefour integra compras ao Modo IA do Google (https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/carrefour-1o-varejista-alimentos-brasil-compras-ia) (TV Sim Brasil)
+- Sicoob leva IA generativa ao core bancário para 62 mil colaboradores (https://www.sicoob.com.br/web/sicoobempresasrj/noticias/-/asset_publisher/xAioIawpOI5S/content/id/275173922) (Sicoob (sala de imprensa))
+- Cyber Monday nos EUA pode chegar a US$ 15,6 bi; tráfego vindo de IA deve subir 88% (https://finance.yahoo.com/economy/articles/cyber-monday-sales-reach-15-000154570.html) (Reuters (via Yahoo Finance))
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs sai da pauta de 1º/12 com luto; líderes se reúnem na quarta (https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/) (Poder360 / Estadão)
+- Apple fecha parcerias com editoras para alimentar a Siri AI (https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch / Reuters)
+- Meta evita multa na UE com compromissos sob o DSA (https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging) (Comissão Europeia / Reuters)
+- Black Friday fecha com R$ 11,66 bi em quatro dias (+4,4%), bem abaixo da projeção de 20,7% (https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-1166-bilhoes-no-e-commerce-alta-de-44-segundo-confi) (E-Commerce Brasil / Neotrust)
+- WPP/Fbiz ganha a criação do Google Gemini; Africa leva a conta da B3 (https://www.meioemensagem.com.br/comunicacao/danca-das-contas-bradesco-xp-gemini-e-outros) (Meio &amp; Mensagem)
+- CazéTV e Globo transmitem a Copa Intercontinental com o Palmeiras (https://www.meioemensagem.com.br/midia/cazetv-e-globo-exibirao-copa-intercontinental-no-brasil) (Meio &amp; Mensagem)
+
+Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:51</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — segunda-feira, 30 de novembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
