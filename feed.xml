@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 08:08:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:11:33 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,161 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — quarta-feira, 2 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-02:entreouvido-por-ai/ep-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Morre Warren Buffett, aos 96 anos. No Brasil, Trabuco faz o primeiro discurso como futuro ministro da Fazenda e o Ibovespa cai 2,08%; o PIB do 3º tri sai hoje com aposta de queda; Boulos troca o PSOL pelo PT; PF investiga Paulo Guedes em caso de cripto. No mundo, Eisenkot fecha acordo com Bennett e Lapid para tirar Netanyahu, minas em Ormuz fazem o Brent subir 4,8% e Kim Jong-un chega a Pequim. No VC, a QI Tech compra a Finaxis e a Khal capta R$ 10 mi para agentes de IA em call centers; lá fora, Eon vale US$ 7 bi e a Anthropic deve entrar no Nasdaq-100. Na IA, Jensen Huang passa 12 horas diante de deputados americanos e a AWS lança o modelo aberto Ergo. Na mídia, o PL das big techs pode ir a voto hoje e a Globo vê o lucro cair 30% no 3º tri.
+
+## Bloco 1 — Política, geopolítica e economia
+- Trabuco faz 1º discurso como futuro ministro da Fazenda no almoço da Febraban (https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml) (Folha / O Globo / g1)
+- Ibovespa cai 2,08% a 174.631 pontos; dólar sobe 0,33% a R$ 5,5865 (https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/01/fechamento-dolar-bolsa-ibovespa-01-dezembro-2026.ghtm) (UOL / InfoMoney)
+- PIB do 3º tri sai hoje às 9h; mediana aponta -0,2%; Fazenda vê -0,2% a -0,3% (https://oglobo.globo.com/economia/noticia/2026/12/02/fazenda-ve-possibilidade-de-pib-negativo-no-3o-trimestre-com-apice-de-efeito-restritivo-da-selic.ghtml) (Valor / O Globo)
+- Boulos deixa o PSOL e se filia ao PT a convite de Lula (https://valor.globo.com/politica/noticia/2026/12/01/boulos-deixa-psol-para-se-filiar-ao-pt-a-convite-de-lula.ghtml) (Valor / g1 / CNN Brasil)
+- PF investiga Paulo Guedes em esquema bilionário de cripto (Operação Iznop) (https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml) (g1 / Polícia Federal)
+- Hugo Motta reúne líderes hoje para fechar a pauta antes do recesso (https://www.cnnbrasil.com.br/politica/hugo-reune-lideres-para-definir-pauta-da-camara-antes-do-recesso/) (CNN Brasil)
+- Warren Buffett morre aos 96 anos (https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/oraculo-de-omaha-warren-buffett-morre-aos-96-anos-diz-berkshire-hathaway.htm) (Reuters (via UOL) / BBC / g1)
+- Eisenkot fecha acordo com Bennett e Lapid e se aproxima de tirar Netanyahu (https://veja.abril.com.br/mundo/eisenkot-fecha-acordo-com-bennett-e-avanca-em-negociacao-para-formar-governo-em-israel/) (Veja / Reuters / NYT)
+- Petroleiros atingem minas em Ormuz; Brent sobe 4,81% a US$ 94,79 (https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/petroleo-sobe-quase-5-com-recuperacao-da-demanda-einterrupcao-do-abastecimento-no-oriente-medio.htm) (Reuters (via UOL))
+- Kim Jong-un chega a Pequim de trem blindado: 1ª visita de Estado em mais de 40 anos (https://g1.globo.com/mundo/noticia/2026/12/01/kim-jong-un-visita-de-estado-china.ghtml) (g1 / Reuters / AP)
+- Estônia fecha fronteira terrestre com a Rússia por pelo menos seis meses (https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b) (AP / Reuters / CNN Brasil)
+- Ex-primeira-dama do Paraguai, Letícia Ocampos, é presa no caso ueno bank (https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml) (g1 / AP)
+- NYT: a 'bukelização' das Américas; Bukele manda 2.500 soldados ao Haiti (https://www.virginislandsdailynews.com/ap/could-el-salvador-s-bukele-be-haiti-s-savior/article_1ddcb7e1-d567-44c1-b0c3-374875c09231.html) (The New York Times (The World / Frances Robles))
+
+## Bloco 2 — VC e startups
+- QI Tech compra a Finaxis e vira líder em administração e custódia de FIDCs (https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia) (Brazil Journal)
+- Khal capta R$ 10 mi em seed liderado pela Big Bets, com Vivo Ventures (https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai) (Brazil Journal)
+- Agent.Shop capta R$ 12 mi com Caravela e BB Ventures para vendedores de IA (https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/) (Exame)
+- Justoken capta US$ 10 mi em série A com Ripple e fundo com capital do BB (https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml) (Pipeline (Valor))
+- IFC aporta US$ 80 mi na Porto Saúde, avaliada em R$ 12,2 bi (https://pipelinevalor.globo.com/negocios/noticia/porto-saude-atrai-ifc-como-socio-e-e-avaliada-em-r-122-bilhoes.ghtml) (Pipeline (Valor))
+- Eon capta US$ 250 mi a US$ 7 bi de valuation (https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/) (TechCrunch / Axios)
+- TerraFirma levanta US$ 290 mi a US$ 2,9 bi para robôs de construção (https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/) (Tech Startups)
+- Kernel levanta US$ 60 mi a US$ 600 mi para navegadores de agentes de IA (https://www.kernel.sh/blog/series-b-announcement) (Kernel (comunicado))
+- J.P. Morgan vê Anthropic no Nasdaq-100; fundos teriam de comprar US$ 12,7 bi (https://www.channelnewsasia.com/business/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-jp-morgan-says-6596346) (Reuters (via CNA))
+- Amazon levanta US$ 13 bi em debêntures conversíveis a 0,75% ao ano (https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes) (Amazon (comunicado) / Reuters)
+
+## Bloco 3 — Inteligência artificial
+- Huang depõe por quase 12 horas na Câmara dos EUA; deputados falam em 'cegueira deliberada' (https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News / Reuters)
+- AWS re:Invent: modelo aberto Ergo, chip Trainium3SR, Greenlight para agentes; Quick ganha Docs, Sheets e Slides (https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) (Amazon / The Verge)
+- Modo IA do Google passa a reservar mesa, alugar carro (Localiza) e montar carrinho (Carrefour) no Brasil (https://www.estadao.com.br/tecmundo/produto-e-review/modo-ia-do-google-ganha-reservas-de-restaurantes-e-compras-online-no-brasil/) (Estadão / TecMundo)
+- Serasa Experian põe em operação plataforma multiagente Aries (https://itforum.com.br/serasa-inteligencia-artificial-agencita/) (IT Forum / VC I.A. (Abril))
+- Reuters: susto com quebra de criptografia por IA diminui, mas surgem novos temores (https://www.investing.com/news/stock-market-news/ai-encryption-scare-ebbs-but-new-security-fears-emerge-5057056) (Reuters (via Investing.com))
+- Ericsson: fatia do tráfego de IA generativa quintuplica em 18 meses numa operadora (https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing) (Ericsson (comunicado))
+- Valve cancela Steam Next Fest de fevereiro após salto de envios atribuído a jogos feitos com IA (https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica / The Verge)
+- Nvidia lança Kyber Galaxy, rack de IA para órbita com a SpaceX (https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) (CNBC / Nvidia)
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs pode ir a voto hoje com novo parecer de Aliel Machado (https://valor.globo.com/politica/noticia/2026/12/01/pl-das-big-techs-pode-ser-votado-amanh-aps-nova-verso-do-relatrio.ghtml) (Valor / Reuters)
+- Globo: receita sobe 2,4% a R$ 4,65 bi, lucro cai 30% e empresa anuncia simplificação (https://www.meioemensagem.com.br/midia/globo-registra-alta-na-receita-e-queda-no-lucro-do-3o-tri) (Meio &amp; Mensagem / Valor)
+- Dentsu projeta alta de 6,5% da publicidade no Brasil em 2027, acima dos 6,3% globais (https://valor.globo.com/empresas/marketing/noticia/2026/12/01/brasil-deve-crescer-acima-da-media-global-em-investimentos-publicitarios-em-2027-projeta-dentsu.ghtml) (Valor)
+- Algar conclui venda da operação de IoT à Arqia por R$ 720 mi (https://teletime.com.br/01/12/2026/algar-conclui-venda-iot-arqia/) (Teletime)
+- 5G chega a 1.719 municípios e mais de 160 milhões de brasileiros, 16,6% acima da meta (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros) (Agência Brasil)
+- Business Insider: documento vazado mostra Google querendo transformar a busca em assistente pessoal (https://thenews.com.br/newsletter/business/foram-143-rejeicoes-de-investidores) (Business Insider (via tns business))
+- Guillermo Pendino deixa a direção-geral de conteúdo da Band após dez meses (https://www.metropoles.com/entretenimento/diretor-geral-da-band-deixa-emissora-apos-10-meses-no-cargo) (Metrópoles)
+
+Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.</description>
+      <content:encoded>&lt;p&gt;Morre Warren Buffett, aos 96 anos. No Brasil, Trabuco faz o primeiro discurso como futuro ministro da Fazenda e o Ibovespa cai 2,08%; o PIB do 3º tri sai hoje com aposta de queda; Boulos troca o PSOL pelo PT; PF investiga Paulo Guedes em caso de cripto. No mundo, Eisenkot fecha acordo com Bennett e Lapid para tirar Netanyahu, minas em Ormuz fazem o Brent subir 4,8% e Kim Jong-un chega a Pequim. No VC, a QI Tech compra a Finaxis e a Khal capta R$ 10 mi para agentes de IA em call centers; lá fora, Eon vale US$ 7 bi e a Anthropic deve entrar no Nasdaq-100. Na IA, Jensen Huang passa 12 horas diante de deputados americanos e a AWS lança o modelo aberto Ergo. Na mídia, o PL das big techs pode ir a voto hoje e a Globo vê o lucro cair 30% no 3º tri.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml"&gt;Trabuco faz 1º discurso como futuro ministro da Fazenda no almoço da Febraban&lt;/a&gt; (Folha / O Globo / g1)&lt;br/&gt;
+- &lt;a href="https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/01/fechamento-dolar-bolsa-ibovespa-01-dezembro-2026.ghtm"&gt;Ibovespa cai 2,08% a 174.631 pontos; dólar sobe 0,33% a R$ 5,5865&lt;/a&gt; (UOL / InfoMoney)&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/02/fazenda-ve-possibilidade-de-pib-negativo-no-3o-trimestre-com-apice-de-efeito-restritivo-da-selic.ghtml"&gt;PIB do 3º tri sai hoje às 9h; mediana aponta -0,2%; Fazenda vê -0,2% a -0,3%&lt;/a&gt; (Valor / O Globo)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/01/boulos-deixa-psol-para-se-filiar-ao-pt-a-convite-de-lula.ghtml"&gt;Boulos deixa o PSOL e se filia ao PT a convite de Lula&lt;/a&gt; (Valor / g1 / CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml"&gt;PF investiga Paulo Guedes em esquema bilionário de cripto (Operação Iznop)&lt;/a&gt; (g1 / Polícia Federal)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/politica/hugo-reune-lideres-para-definir-pauta-da-camara-antes-do-recesso/"&gt;Hugo Motta reúne líderes hoje para fechar a pauta antes do recesso&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/oraculo-de-omaha-warren-buffett-morre-aos-96-anos-diz-berkshire-hathaway.htm"&gt;Warren Buffett morre aos 96 anos&lt;/a&gt; (Reuters (via UOL) / BBC / g1)&lt;br/&gt;
+- &lt;a href="https://veja.abril.com.br/mundo/eisenkot-fecha-acordo-com-bennett-e-avanca-em-negociacao-para-formar-governo-em-israel/"&gt;Eisenkot fecha acordo com Bennett e Lapid e se aproxima de tirar Netanyahu&lt;/a&gt; (Veja / Reuters / NYT)&lt;br/&gt;
+- &lt;a href="https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/petroleo-sobe-quase-5-com-recuperacao-da-demanda-einterrupcao-do-abastecimento-no-oriente-medio.htm"&gt;Petroleiros atingem minas em Ormuz; Brent sobe 4,81% a US$ 94,79&lt;/a&gt; (Reuters (via UOL))&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/01/kim-jong-un-visita-de-estado-china.ghtml"&gt;Kim Jong-un chega a Pequim de trem blindado: 1ª visita de Estado em mais de 40 anos&lt;/a&gt; (g1 / Reuters / AP)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"&gt;Estônia fecha fronteira terrestre com a Rússia por pelo menos seis meses&lt;/a&gt; (AP / Reuters / CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml"&gt;Ex-primeira-dama do Paraguai, Letícia Ocampos, é presa no caso ueno bank&lt;/a&gt; (g1 / AP)&lt;br/&gt;
+- &lt;a href="https://www.virginislandsdailynews.com/ap/could-el-salvador-s-bukele-be-haiti-s-savior/article_1ddcb7e1-d567-44c1-b0c3-374875c09231.html"&gt;NYT: a &amp;#x27;bukelização&amp;#x27; das Américas; Bukele manda 2.500 soldados ao Haiti&lt;/a&gt; (The New York Times (The World / Frances Robles))&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia"&gt;QI Tech compra a Finaxis e vira líder em administração e custódia de FIDCs&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai"&gt;Khal capta R$ 10 mi em seed liderado pela Big Bets, com Vivo Ventures&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/"&gt;Agent.Shop capta R$ 12 mi com Caravela e BB Ventures para vendedores de IA&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml"&gt;Justoken capta US$ 10 mi em série A com Ripple e fundo com capital do BB&lt;/a&gt; (Pipeline (Valor))&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/negocios/noticia/porto-saude-atrai-ifc-como-socio-e-e-avaliada-em-r-122-bilhoes.ghtml"&gt;IFC aporta US$ 80 mi na Porto Saúde, avaliada em R$ 12,2 bi&lt;/a&gt; (Pipeline (Valor))&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"&gt;Eon capta US$ 250 mi a US$ 7 bi de valuation&lt;/a&gt; (TechCrunch / Axios)&lt;br/&gt;
+- &lt;a href="https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/"&gt;TerraFirma levanta US$ 290 mi a US$ 2,9 bi para robôs de construção&lt;/a&gt; (Tech Startups)&lt;br/&gt;
+- &lt;a href="https://www.kernel.sh/blog/series-b-announcement"&gt;Kernel levanta US$ 60 mi a US$ 600 mi para navegadores de agentes de IA&lt;/a&gt; (Kernel (comunicado))&lt;br/&gt;
+- &lt;a href="https://www.channelnewsasia.com/business/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-jp-morgan-says-6596346"&gt;J.P. Morgan vê Anthropic no Nasdaq-100; fundos teriam de comprar US$ 12,7 bi&lt;/a&gt; (Reuters (via CNA))&lt;br/&gt;
+- &lt;a href="https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"&gt;Amazon levanta US$ 13 bi em debêntures conversíveis a 0,75% ao ano&lt;/a&gt; (Amazon (comunicado) / Reuters)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"&gt;Huang depõe por quase 12 horas na Câmara dos EUA; deputados falam em &amp;#x27;cegueira deliberada&amp;#x27;&lt;/a&gt; (CBS News / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"&gt;AWS re:Invent: modelo aberto Ergo, chip Trainium3SR, Greenlight para agentes; Quick ganha Docs, Sheets e Slides&lt;/a&gt; (Amazon / The Verge)&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/tecmundo/produto-e-review/modo-ia-do-google-ganha-reservas-de-restaurantes-e-compras-online-no-brasil/"&gt;Modo IA do Google passa a reservar mesa, alugar carro (Localiza) e montar carrinho (Carrefour) no Brasil&lt;/a&gt; (Estadão / TecMundo)&lt;br/&gt;
+- &lt;a href="https://itforum.com.br/serasa-inteligencia-artificial-agencita/"&gt;Serasa Experian põe em operação plataforma multiagente Aries&lt;/a&gt; (IT Forum / VC I.A. (Abril))&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/ai-encryption-scare-ebbs-but-new-security-fears-emerge-5057056"&gt;Reuters: susto com quebra de criptografia por IA diminui, mas surgem novos temores&lt;/a&gt; (Reuters (via Investing.com))&lt;br/&gt;
+- &lt;a href="https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing"&gt;Ericsson: fatia do tráfego de IA generativa quintuplica em 18 meses numa operadora&lt;/a&gt; (Ericsson (comunicado))&lt;br/&gt;
+- &lt;a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"&gt;Valve cancela Steam Next Fest de fevereiro após salto de envios atribuído a jogos feitos com IA&lt;/a&gt; (Ars Technica / The Verge)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"&gt;Nvidia lança Kyber Galaxy, rack de IA para órbita com a SpaceX&lt;/a&gt; (CNBC / Nvidia)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/01/pl-das-big-techs-pode-ser-votado-amanh-aps-nova-verso-do-relatrio.ghtml"&gt;PL das big techs pode ir a voto hoje com novo parecer de Aliel Machado&lt;/a&gt; (Valor / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/globo-registra-alta-na-receita-e-queda-no-lucro-do-3o-tri"&gt;Globo: receita sobe 2,4% a R$ 4,65 bi, lucro cai 30% e empresa anuncia simplificação&lt;/a&gt; (Meio &amp;amp; Mensagem / Valor)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/empresas/marketing/noticia/2026/12/01/brasil-deve-crescer-acima-da-media-global-em-investimentos-publicitarios-em-2027-projeta-dentsu.ghtml"&gt;Dentsu projeta alta de 6,5% da publicidade no Brasil em 2027, acima dos 6,3% globais&lt;/a&gt; (Valor)&lt;br/&gt;
+- &lt;a href="https://teletime.com.br/01/12/2026/algar-conclui-venda-iot-arqia/"&gt;Algar conclui venda da operação de IoT à Arqia por R$ 720 mi&lt;/a&gt; (Teletime)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros"&gt;5G chega a 1.719 municípios e mais de 160 milhões de brasileiros, 16,6% acima da meta&lt;/a&gt; (Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://thenews.com.br/newsletter/business/foram-143-rejeicoes-de-investidores"&gt;Business Insider: documento vazado mostra Google querendo transformar a busca em assistente pessoal&lt;/a&gt; (Business Insider (via tns business))&lt;br/&gt;
+- &lt;a href="https://www.metropoles.com/entretenimento/diretor-geral-da-band-deixa-emissora-apos-10-meses-no-cargo"&gt;Guillermo Pendino deixa a direção-geral de conteúdo da Band após dez meses&lt;/a&gt; (Metrópoles)&lt;/p&gt;
+&lt;p&gt;Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-02/entreouvido-por-ai-2026-12-02.mp3" length="43112741" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — quarta-feira, 2 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Morre Warren Buffett, aos 96 anos. No Brasil, Trabuco faz o primeiro discurso como futuro ministro da Fazenda e o Ibovespa cai 2,08%; o PIB do 3º tri sai hoje com aposta de queda; Boulos troca o PSOL pelo PT; PF investiga Paulo Guedes em caso de cripto. No mundo, Eisenkot fecha acordo com Bennett e Lapid para tirar Netanyahu, minas em Ormuz fazem o Brent subir 4,8% e Kim Jong-un chega a Pequim. No VC, a QI Tech compra a Finaxis e a Khal capta R$ 10 mi para agentes de IA em call centers; lá fora, Eon vale US$ 7 bi e a Anthropic deve entrar no Nasdaq-100. Na IA, Jensen Huang passa 12 horas diante de deputados americanos e a AWS lança o modelo aberto Ergo. Na mídia, o PL das big techs pode ir a voto hoje e a Globo vê o lucro cair 30% no 3º tri.
+
+## Bloco 1 — Política, geopolítica e economia
+- Trabuco faz 1º discurso como futuro ministro da Fazenda no almoço da Febraban (https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml) (Folha / O Globo / g1)
+- Ibovespa cai 2,08% a 174.631 pontos; dólar sobe 0,33% a R$ 5,5865 (https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/01/fechamento-dolar-bolsa-ibovespa-01-dezembro-2026.ghtm) (UOL / InfoMoney)
+- PIB do 3º tri sai hoje às 9h; mediana aponta -0,2%; Fazenda vê -0,2% a -0,3% (https://oglobo.globo.com/economia/noticia/2026/12/02/fazenda-ve-possibilidade-de-pib-negativo-no-3o-trimestre-com-apice-de-efeito-restritivo-da-selic.ghtml) (Valor / O Globo)
+- Boulos deixa o PSOL e se filia ao PT a convite de Lula (https://valor.globo.com/politica/noticia/2026/12/01/boulos-deixa-psol-para-se-filiar-ao-pt-a-convite-de-lula.ghtml) (Valor / g1 / CNN Brasil)
+- PF investiga Paulo Guedes em esquema bilionário de cripto (Operação Iznop) (https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml) (g1 / Polícia Federal)
+- Hugo Motta reúne líderes hoje para fechar a pauta antes do recesso (https://www.cnnbrasil.com.br/politica/hugo-reune-lideres-para-definir-pauta-da-camara-antes-do-recesso/) (CNN Brasil)
+- Warren Buffett morre aos 96 anos (https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/oraculo-de-omaha-warren-buffett-morre-aos-96-anos-diz-berkshire-hathaway.htm) (Reuters (via UOL) / BBC / g1)
+- Eisenkot fecha acordo com Bennett e Lapid e se aproxima de tirar Netanyahu (https://veja.abril.com.br/mundo/eisenkot-fecha-acordo-com-bennett-e-avanca-em-negociacao-para-formar-governo-em-israel/) (Veja / Reuters / NYT)
+- Petroleiros atingem minas em Ormuz; Brent sobe 4,81% a US$ 94,79 (https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/petroleo-sobe-quase-5-com-recuperacao-da-demanda-einterrupcao-do-abastecimento-no-oriente-medio.htm) (Reuters (via UOL))
+- Kim Jong-un chega a Pequim de trem blindado: 1ª visita de Estado em mais de 40 anos (https://g1.globo.com/mundo/noticia/2026/12/01/kim-jong-un-visita-de-estado-china.ghtml) (g1 / Reuters / AP)
+- Estônia fecha fronteira terrestre com a Rússia por pelo menos seis meses (https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b) (AP / Reuters / CNN Brasil)
+- Ex-primeira-dama do Paraguai, Letícia Ocampos, é presa no caso ueno bank (https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml) (g1 / AP)
+- NYT: a 'bukelização' das Américas; Bukele manda 2.500 soldados ao Haiti (https://www.virginislandsdailynews.com/ap/could-el-salvador-s-bukele-be-haiti-s-savior/article_1ddcb7e1-d567-44c1-b0c3-374875c09231.html) (The New York Times (The World / Frances Robles))
+
+## Bloco 2 — VC e startups
+- QI Tech compra a Finaxis e vira líder em administração e custódia de FIDCs (https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia) (Brazil Journal)
+- Khal capta R$ 10 mi em seed liderado pela Big Bets, com Vivo Ventures (https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai) (Brazil Journal)
+- Agent.Shop capta R$ 12 mi com Caravela e BB Ventures para vendedores de IA (https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/) (Exame)
+- Justoken capta US$ 10 mi em série A com Ripple e fundo com capital do BB (https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml) (Pipeline (Valor))
+- IFC aporta US$ 80 mi na Porto Saúde, avaliada em R$ 12,2 bi (https://pipelinevalor.globo.com/negocios/noticia/porto-saude-atrai-ifc-como-socio-e-e-avaliada-em-r-122-bilhoes.ghtml) (Pipeline (Valor))
+- Eon capta US$ 250 mi a US$ 7 bi de valuation (https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/) (TechCrunch / Axios)
+- TerraFirma levanta US$ 290 mi a US$ 2,9 bi para robôs de construção (https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/) (Tech Startups)
+- Kernel levanta US$ 60 mi a US$ 600 mi para navegadores de agentes de IA (https://www.kernel.sh/blog/series-b-announcement) (Kernel (comunicado))
+- J.P. Morgan vê Anthropic no Nasdaq-100; fundos teriam de comprar US$ 12,7 bi (https://www.channelnewsasia.com/business/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-jp-morgan-says-6596346) (Reuters (via CNA))
+- Amazon levanta US$ 13 bi em debêntures conversíveis a 0,75% ao ano (https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes) (Amazon (comunicado) / Reuters)
+
+## Bloco 3 — Inteligência artificial
+- Huang depõe por quase 12 horas na Câmara dos EUA; deputados falam em 'cegueira deliberada' (https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News / Reuters)
+- AWS re:Invent: modelo aberto Ergo, chip Trainium3SR, Greenlight para agentes; Quick ganha Docs, Sheets e Slides (https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) (Amazon / The Verge)
+- Modo IA do Google passa a reservar mesa, alugar carro (Localiza) e montar carrinho (Carrefour) no Brasil (https://www.estadao.com.br/tecmundo/produto-e-review/modo-ia-do-google-ganha-reservas-de-restaurantes-e-compras-online-no-brasil/) (Estadão / TecMundo)
+- Serasa Experian põe em operação plataforma multiagente Aries (https://itforum.com.br/serasa-inteligencia-artificial-agencita/) (IT Forum / VC I.A. (Abril))
+- Reuters: susto com quebra de criptografia por IA diminui, mas surgem novos temores (https://www.investing.com/news/stock-market-news/ai-encryption-scare-ebbs-but-new-security-fears-emerge-5057056) (Reuters (via Investing.com))
+- Ericsson: fatia do tráfego de IA generativa quintuplica em 18 meses numa operadora (https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing) (Ericsson (comunicado))
+- Valve cancela Steam Next Fest de fevereiro após salto de envios atribuído a jogos feitos com IA (https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica / The Verge)
+- Nvidia lança Kyber Galaxy, rack de IA para órbita com a SpaceX (https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) (CNBC / Nvidia)
+
+## Bloco 4 — Mídia, software e plataformas
+- PL das big techs pode ir a voto hoje com novo parecer de Aliel Machado (https://valor.globo.com/politica/noticia/2026/12/01/pl-das-big-techs-pode-ser-votado-amanh-aps-nova-verso-do-relatrio.ghtml) (Valor / Reuters)
+- Globo: receita sobe 2,4% a R$ 4,65 bi, lucro cai 30% e empresa anuncia simplificação (https://www.meioemensagem.com.br/midia/globo-registra-alta-na-receita-e-queda-no-lucro-do-3o-tri) (Meio &amp; Mensagem / Valor)
+- Dentsu projeta alta de 6,5% da publicidade no Brasil em 2027, acima dos 6,3% globais (https://valor.globo.com/empresas/marketing/noticia/2026/12/01/brasil-deve-crescer-acima-da-media-global-em-investimentos-publicitarios-em-2027-projeta-dentsu.ghtml) (Valor)
+- Algar conclui venda da operação de IoT à Arqia por R$ 720 mi (https://teletime.com.br/01/12/2026/algar-conclui-venda-iot-arqia/) (Teletime)
+- 5G chega a 1.719 municípios e mais de 160 milhões de brasileiros, 16,6% acima da meta (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros) (Agência Brasil)
+- Business Insider: documento vazado mostra Google querendo transformar a busca em assistente pessoal (https://thenews.com.br/newsletter/business/foram-143-rejeicoes-de-investidores) (Business Insider (via tns business))
+- Guillermo Pendino deixa a direção-geral de conteúdo da Band após dez meses (https://www.metropoles.com/entretenimento/diretor-geral-da-band-deixa-emissora-apos-10-meses-no-cargo) (Metrópoles)
+
+Episódio gerado com apoio de IA a partir de newsletters e fontes abertas; fatos atribuídos aos veículos citados.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:56</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — terça-feira, 1º de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
