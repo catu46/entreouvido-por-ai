@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 08:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:13:29 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,137 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — quinta-feira, 3 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-03:entreouvido-por-ai/ep-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+      <description>A economia brasileira encolhe 0,4% no 3º tri, a primeira queda desde 2021; Durigan e Trabuco fecham com Lula uma nova PEC fiscal; Lula e Alcolumbre deixam a indicação ao STF para 2027. No mundo, a guerra EUA-Irã em Ormuz se intensifica, economistas veem alta de juros do Fed em 9/12 e Bennett complica o governo de Eisenkot em Israel. No VC, Bradesco e Volpe lideram a Série A da AmFi e a Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed. Na IA, Jensen Huang depõe hoje no Senado depois de, segundo deputados, admitir desvio de chips para a China; Tencent, Alibaba e ByteDance migram orçamento para chips chineses. Na mídia, a Câmara tenta votar o PL das big techs e a Globo admite crise, com Ebitda 65% menor.
+
+## Bloco 1 — Política, geopolítica e economia
+- PIB recua 0,4% no 3º tri, primeira queda desde 2021 (https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos) (Agência IBGE / g1)
+- Durigan: PIB abaixo do previsto; PEC fiscal será fechada com Lula e Trabuco (https://g1.globo.com/economia/noticia/2026/12/02/durigan-diz-que-resultado-do-pib-veio-abaixo-do-previsto-e-que-e-preciso-reduzir-juros-para-retomada-da-economia.ghtml) (g1 / Agência Brasil / CBN)
+- Ibovespa cai 1,15% a 172.625 pontos com PIB; dólar a R$ 5,5873 (https://exame.com/invest/mercados/ibovespa-hoje-02-12-2026/) (Exame / UOL)
+- Lula e Alcolumbre adiam para 2027 a indicação ao STF (https://g1.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-e-nomeacao-para-stf-ficara-para-2027.ghtml) (g1 / O Globo)
+- Racha no PL: Valdemar oferecia trégua por indulto do 8 de Janeiro (https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml) (Folha / Poder360)
+- Conflito EUA-Irã em Ormuz no maior nível desde o verão; Trump diz não precisar de acordo (https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200) (The New York Times / Reuters / CBS)
+- Pesquisa Reuters: Fed sobe juros em 9/12 e de novo no 1º tri (https://money.usnews.com/investing/news/articles/2026-12-02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll) (Reuters)
+- Bennett veta governo minoritário com Lista Conjunta e complica Eisenkot (https://www.investing.com/news/world-news/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand-5062699) (Reuters)
+- Rubio alerta na Otan para risco de guerra se espalhar; ataque russo a Kiev danifica embaixada alemã (https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9) (AP / Reuters)
+- Xi e Kim prometem aprofundar cooperação no 2º dia de visita (https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a) (AP / BBC)
+- Suprema Corte dos EUA se mostra dividida sobre proibições de fuzis tipo AR-15 (https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/) (The New York Times / AP / SCOTUSblog)
+
+## Bloco 2 — VC e startups
+- Bradesco e Volpe lideram Série A da AmFi, infraestrutura de crédito privado (https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado) (Brazil Journal)
+- BeConfident anuncia Série A de R$ 85 mi liderada pela Prosus (https://brasilinovador.com.br/com-aporte-de-r-85-milhoes-liderado-pela-prosus-beconfident-expande-ensino-de-ingles-corporativo-via-inteligencia-artificial/) (Brasil Inovador)
+- CVCs estrangeiros estão em 43% das rodadas com corporate venture no Brasil (https://pipelinevalor.globo.com/startups/noticia/cvcs-estrangeiros-respondem-por-mais-de-40percent-das-rodadas-do-pais.ghtml) (Pipeline (Valor) / Mundo das Fintechs)
+- Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed (https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean) (Axios / TechCrunch / Reuters)
+- Ora sai do stealth com US$ 75 mi para preparar a web para agentes (https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) (TechCrunch)
+- Stoke Space soma US$ 1,13 bi na Série E, mostra SEC (https://www.geekwire.com/2026/stoke-spaces-latest-funding-round-nears-1-13b-sec-filing-shows/) (GeekWire)
+- Groq nomeia Sachin Gupta, ex-Google Cloud, como CEO (https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html) (Groq (comunicado) / Fierce Network)
+- Transferbank capta R$ 8 mi e vira FX55 (https://valor.globo.com/financas/noticia/2026/12/01/transferbank-capta-r-8-milhes-e-muda-de-marca-para-fx55.ghtml) (Valor)
+- Mint Security sai do stealth com US$ 35 mi (Accel, Dell Technologies Capital) (https://www.businessinsider.com/mint-security-raises-funding-secure-ai-agents-2026-12) (Business Insider / Accel)
+
+## Bloco 3 — Inteligência artificial
+- Huang depõe hoje no Senado; deputados dizem que ele admitiu desvio de chips à China; DOJ intima Nvidia como testemunha (https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC / NBC / AP)
+- Tencent, Alibaba e ByteDance desviam parte do orçamento de Nvidia para chips chineses (https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309) (Reuters)
+- re:Invent: Cox Automotive, Delta e Marriott mostram agentes em produção (https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable) (Amazon (comunicado))
+- Tramontina usa IA para revisar 100% dos atendimentos encerrados (https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/) (Exame)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara tenta votar hoje o PL das big techs; relator endurece critérios (https://oglobo.globo.com/economia/noticia/2026/12/03/camara-tenta-votar-hoje-regulacao-economica-das-big-techs.ghtml) (O Globo / Poder360 / Folha)
+- Globo admite crise, começa cortes e cancela festa (https://www.uol.com.br/splash/noticias/2026/12/02/globo-fala-em-escolhas-dificeis-apos-queda-de-65-no-resultado-trimestral.ghtm) (Splash (UOL) / Veja)
+- Caboré 2026: We, BYD, Globoplay, CazéTV e Nubank entre os vencedores (https://www.meioemensagem.com.br/cabore/cabore-2026-conheca-todos-os-vencedores) (Meio &amp; Mensagem)
+- Spotify Wrapped 2026: MC Ryan SP lidera no Brasil; funk tem 5 do top 10 (https://exame.com/pop/spotify-divulga-wrapped-2026-com-os-mais-ouvidos-do-ano-veja-ranking-completo/) (Exame)
+- Meta põe à venda o Muse Charm por US$ 299 com 5G da Verizon (https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html) (CNBC / Telecompaper)
+- UE e BEI destinam 433 mi de euros à Vodafone para conectividade na África (https://www.telecompaper.com/news/eu-and-eib-commit-eur-433-mln-to-vodafone-for-african-connectivity-expansion--1590531) (Telecompaper)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;A economia brasileira encolhe 0,4% no 3º tri, a primeira queda desde 2021; Durigan e Trabuco fecham com Lula uma nova PEC fiscal; Lula e Alcolumbre deixam a indicação ao STF para 2027. No mundo, a guerra EUA-Irã em Ormuz se intensifica, economistas veem alta de juros do Fed em 9/12 e Bennett complica o governo de Eisenkot em Israel. No VC, Bradesco e Volpe lideram a Série A da AmFi e a Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed. Na IA, Jensen Huang depõe hoje no Senado depois de, segundo deputados, admitir desvio de chips para a China; Tencent, Alibaba e ByteDance migram orçamento para chips chineses. Na mídia, a Câmara tenta votar o PL das big techs e a Globo admite crise, com Ebitda 65% menor.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos"&gt;PIB recua 0,4% no 3º tri, primeira queda desde 2021&lt;/a&gt; (Agência IBGE / g1)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/02/durigan-diz-que-resultado-do-pib-veio-abaixo-do-previsto-e-que-e-preciso-reduzir-juros-para-retomada-da-economia.ghtml"&gt;Durigan: PIB abaixo do previsto; PEC fiscal será fechada com Lula e Trabuco&lt;/a&gt; (g1 / Agência Brasil / CBN)&lt;br/&gt;
+- &lt;a href="https://exame.com/invest/mercados/ibovespa-hoje-02-12-2026/"&gt;Ibovespa cai 1,15% a 172.625 pontos com PIB; dólar a R$ 5,5873&lt;/a&gt; (Exame / UOL)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-e-nomeacao-para-stf-ficara-para-2027.ghtml"&gt;Lula e Alcolumbre adiam para 2027 a indicação ao STF&lt;/a&gt; (g1 / O Globo)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml"&gt;Racha no PL: Valdemar oferecia trégua por indulto do 8 de Janeiro&lt;/a&gt; (Folha / Poder360)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"&gt;Conflito EUA-Irã em Ormuz no maior nível desde o verão; Trump diz não precisar de acordo&lt;/a&gt; (The New York Times / Reuters / CBS)&lt;br/&gt;
+- &lt;a href="https://money.usnews.com/investing/news/articles/2026-12-02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll"&gt;Pesquisa Reuters: Fed sobe juros em 9/12 e de novo no 1º tri&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/world-news/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand-5062699"&gt;Bennett veta governo minoritário com Lista Conjunta e complica Eisenkot&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9"&gt;Rubio alerta na Otan para risco de guerra se espalhar; ataque russo a Kiev danifica embaixada alemã&lt;/a&gt; (AP / Reuters)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a"&gt;Xi e Kim prometem aprofundar cooperação no 2º dia de visita&lt;/a&gt; (AP / BBC)&lt;br/&gt;
+- &lt;a href="https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"&gt;Suprema Corte dos EUA se mostra dividida sobre proibições de fuzis tipo AR-15&lt;/a&gt; (The New York Times / AP / SCOTUSblog)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado"&gt;Bradesco e Volpe lideram Série A da AmFi, infraestrutura de crédito privado&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://brasilinovador.com.br/com-aporte-de-r-85-milhoes-liderado-pela-prosus-beconfident-expande-ensino-de-ingles-corporativo-via-inteligencia-artificial/"&gt;BeConfident anuncia Série A de R$ 85 mi liderada pela Prosus&lt;/a&gt; (Brasil Inovador)&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/cvcs-estrangeiros-respondem-por-mais-de-40percent-das-rodadas-do-pais.ghtml"&gt;CVCs estrangeiros estão em 43% das rodadas com corporate venture no Brasil&lt;/a&gt; (Pipeline (Valor) / Mundo das Fintechs)&lt;br/&gt;
+- &lt;a href="https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean"&gt;Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed&lt;/a&gt; (Axios / TechCrunch / Reuters)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"&gt;Ora sai do stealth com US$ 75 mi para preparar a web para agentes&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://www.geekwire.com/2026/stoke-spaces-latest-funding-round-nears-1-13b-sec-filing-shows/"&gt;Stoke Space soma US$ 1,13 bi na Série E, mostra SEC&lt;/a&gt; (GeekWire)&lt;br/&gt;
+- &lt;a href="https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html"&gt;Groq nomeia Sachin Gupta, ex-Google Cloud, como CEO&lt;/a&gt; (Groq (comunicado) / Fierce Network)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/financas/noticia/2026/12/01/transferbank-capta-r-8-milhes-e-muda-de-marca-para-fx55.ghtml"&gt;Transferbank capta R$ 8 mi e vira FX55&lt;/a&gt; (Valor)&lt;br/&gt;
+- &lt;a href="https://www.businessinsider.com/mint-security-raises-funding-secure-ai-agents-2026-12"&gt;Mint Security sai do stealth com US$ 35 mi (Accel, Dell Technologies Capital)&lt;/a&gt; (Business Insider / Accel)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"&gt;Huang depõe hoje no Senado; deputados dizem que ele admitiu desvio de chips à China; DOJ intima Nvidia como testemunha&lt;/a&gt; (CNBC / NBC / AP)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"&gt;Tencent, Alibaba e ByteDance desviam parte do orçamento de Nvidia para chips chineses&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable"&gt;re:Invent: Cox Automotive, Delta e Marriott mostram agentes em produção&lt;/a&gt; (Amazon (comunicado))&lt;br/&gt;
+- &lt;a href="https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/"&gt;Tramontina usa IA para revisar 100% dos atendimentos encerrados&lt;/a&gt; (Exame)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/03/camara-tenta-votar-hoje-regulacao-economica-das-big-techs.ghtml"&gt;Câmara tenta votar hoje o PL das big techs; relator endurece critérios&lt;/a&gt; (O Globo / Poder360 / Folha)&lt;br/&gt;
+- &lt;a href="https://www.uol.com.br/splash/noticias/2026/12/02/globo-fala-em-escolhas-dificeis-apos-queda-de-65-no-resultado-trimestral.ghtm"&gt;Globo admite crise, começa cortes e cancela festa&lt;/a&gt; (Splash (UOL) / Veja)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/cabore/cabore-2026-conheca-todos-os-vencedores"&gt;Caboré 2026: We, BYD, Globoplay, CazéTV e Nubank entre os vencedores&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://exame.com/pop/spotify-divulga-wrapped-2026-com-os-mais-ouvidos-do-ano-veja-ranking-completo/"&gt;Spotify Wrapped 2026: MC Ryan SP lidera no Brasil; funk tem 5 do top 10&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"&gt;Meta põe à venda o Muse Charm por US$ 299 com 5G da Verizon&lt;/a&gt; (CNBC / Telecompaper)&lt;br/&gt;
+- &lt;a href="https://www.telecompaper.com/news/eu-and-eib-commit-eur-433-mln-to-vodafone-for-african-connectivity-expansion--1590531"&gt;UE e BEI destinam 433 mi de euros à Vodafone para conectividade na África&lt;/a&gt; (Telecompaper)&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-03/entreouvido-por-ai-2026-12-03.mp3" length="41858237" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — quinta-feira, 3 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>A economia brasileira encolhe 0,4% no 3º tri, a primeira queda desde 2021; Durigan e Trabuco fecham com Lula uma nova PEC fiscal; Lula e Alcolumbre deixam a indicação ao STF para 2027. No mundo, a guerra EUA-Irã em Ormuz se intensifica, economistas veem alta de juros do Fed em 9/12 e Bennett complica o governo de Eisenkot em Israel. No VC, Bradesco e Volpe lideram a Série A da AmFi e a Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed. Na IA, Jensen Huang depõe hoje no Senado depois de, segundo deputados, admitir desvio de chips para a China; Tencent, Alibaba e ByteDance migram orçamento para chips chineses. Na mídia, a Câmara tenta votar o PL das big techs e a Globo admite crise, com Ebitda 65% menor.
+
+## Bloco 1 — Política, geopolítica e economia
+- PIB recua 0,4% no 3º tri, primeira queda desde 2021 (https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos) (Agência IBGE / g1)
+- Durigan: PIB abaixo do previsto; PEC fiscal será fechada com Lula e Trabuco (https://g1.globo.com/economia/noticia/2026/12/02/durigan-diz-que-resultado-do-pib-veio-abaixo-do-previsto-e-que-e-preciso-reduzir-juros-para-retomada-da-economia.ghtml) (g1 / Agência Brasil / CBN)
+- Ibovespa cai 1,15% a 172.625 pontos com PIB; dólar a R$ 5,5873 (https://exame.com/invest/mercados/ibovespa-hoje-02-12-2026/) (Exame / UOL)
+- Lula e Alcolumbre adiam para 2027 a indicação ao STF (https://g1.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-e-nomeacao-para-stf-ficara-para-2027.ghtml) (g1 / O Globo)
+- Racha no PL: Valdemar oferecia trégua por indulto do 8 de Janeiro (https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml) (Folha / Poder360)
+- Conflito EUA-Irã em Ormuz no maior nível desde o verão; Trump diz não precisar de acordo (https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200) (The New York Times / Reuters / CBS)
+- Pesquisa Reuters: Fed sobe juros em 9/12 e de novo no 1º tri (https://money.usnews.com/investing/news/articles/2026-12-02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll) (Reuters)
+- Bennett veta governo minoritário com Lista Conjunta e complica Eisenkot (https://www.investing.com/news/world-news/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand-5062699) (Reuters)
+- Rubio alerta na Otan para risco de guerra se espalhar; ataque russo a Kiev danifica embaixada alemã (https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9) (AP / Reuters)
+- Xi e Kim prometem aprofundar cooperação no 2º dia de visita (https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a) (AP / BBC)
+- Suprema Corte dos EUA se mostra dividida sobre proibições de fuzis tipo AR-15 (https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/) (The New York Times / AP / SCOTUSblog)
+
+## Bloco 2 — VC e startups
+- Bradesco e Volpe lideram Série A da AmFi, infraestrutura de crédito privado (https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado) (Brazil Journal)
+- BeConfident anuncia Série A de R$ 85 mi liderada pela Prosus (https://brasilinovador.com.br/com-aporte-de-r-85-milhoes-liderado-pela-prosus-beconfident-expande-ensino-de-ingles-corporativo-via-inteligencia-artificial/) (Brasil Inovador)
+- CVCs estrangeiros estão em 43% das rodadas com corporate venture no Brasil (https://pipelinevalor.globo.com/startups/noticia/cvcs-estrangeiros-respondem-por-mais-de-40percent-das-rodadas-do-pais.ghtml) (Pipeline (Valor) / Mundo das Fintechs)
+- Discovery Loop, de Jeff Dean, levanta US$ 1,2 bi em seed (https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean) (Axios / TechCrunch / Reuters)
+- Ora sai do stealth com US$ 75 mi para preparar a web para agentes (https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) (TechCrunch)
+- Stoke Space soma US$ 1,13 bi na Série E, mostra SEC (https://www.geekwire.com/2026/stoke-spaces-latest-funding-round-nears-1-13b-sec-filing-shows/) (GeekWire)
+- Groq nomeia Sachin Gupta, ex-Google Cloud, como CEO (https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html) (Groq (comunicado) / Fierce Network)
+- Transferbank capta R$ 8 mi e vira FX55 (https://valor.globo.com/financas/noticia/2026/12/01/transferbank-capta-r-8-milhes-e-muda-de-marca-para-fx55.ghtml) (Valor)
+- Mint Security sai do stealth com US$ 35 mi (Accel, Dell Technologies Capital) (https://www.businessinsider.com/mint-security-raises-funding-secure-ai-agents-2026-12) (Business Insider / Accel)
+
+## Bloco 3 — Inteligência artificial
+- Huang depõe hoje no Senado; deputados dizem que ele admitiu desvio de chips à China; DOJ intima Nvidia como testemunha (https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC / NBC / AP)
+- Tencent, Alibaba e ByteDance desviam parte do orçamento de Nvidia para chips chineses (https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309) (Reuters)
+- re:Invent: Cox Automotive, Delta e Marriott mostram agentes em produção (https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable) (Amazon (comunicado))
+- Tramontina usa IA para revisar 100% dos atendimentos encerrados (https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/) (Exame)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara tenta votar hoje o PL das big techs; relator endurece critérios (https://oglobo.globo.com/economia/noticia/2026/12/03/camara-tenta-votar-hoje-regulacao-economica-das-big-techs.ghtml) (O Globo / Poder360 / Folha)
+- Globo admite crise, começa cortes e cancela festa (https://www.uol.com.br/splash/noticias/2026/12/02/globo-fala-em-escolhas-dificeis-apos-queda-de-65-no-resultado-trimestral.ghtm) (Splash (UOL) / Veja)
+- Caboré 2026: We, BYD, Globoplay, CazéTV e Nubank entre os vencedores (https://www.meioemensagem.com.br/cabore/cabore-2026-conheca-todos-os-vencedores) (Meio &amp; Mensagem)
+- Spotify Wrapped 2026: MC Ryan SP lidera no Brasil; funk tem 5 do top 10 (https://exame.com/pop/spotify-divulga-wrapped-2026-com-os-mais-ouvidos-do-ano-veja-ranking-completo/) (Exame)
+- Meta põe à venda o Muse Charm por US$ 299 com 5G da Verizon (https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html) (CNBC / Telecompaper)
+- UE e BEI destinam 433 mi de euros à Vodafone para conectividade na África (https://www.telecompaper.com/news/eu-and-eib-commit-eur-433-mln-to-vodafone-for-african-connectivity-expansion--1590531) (Telecompaper)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:04</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — quarta-feira, 2 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
