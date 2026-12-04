@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 08:13:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:09:13 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,149 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — sexta-feira, 4 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-04:entreouvido-por-ai/ep-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa (https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/) (Estadão / Bloomberg Línea / O Globo / g1)
+- Dólar sobe 1,77% a R$ 5,6864; Ibovespa cai 1,11% a 170.703 (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal) (Agência Brasil / UOL / g1)
+- Congresso promulga PEC da Segurança (EC 142) (https://www12.senado.leg.br/noticias/audios/2026/12/congresso-promulga-novas-regras-para-a-seguranca-publica) (Agência Senado / MJSP)
+- Facções em 423 municípios da Amazônia Legal (54,7%) (https://g1.globo.com/politica/noticia/2026/12/03/faccoes-amazonia-legal-estudo.ghtml) (g1 / CNN Brasil / FBSP)
+- Amazônia tem 21.638 focos em novembro, o maior para o mês desde 2004 (https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos) (Agência Brasil / Folha)
+- Fachin dá 10 dias para PF complementar relatórios sobre ministros no caso Master (https://exame.com/brasil/fachin-da-10-dias-para-pf-aprofundar-analise-de-mencoes-a-ministros-do-stf-no-caso-master/) (O Globo / Folha / Exame)
+- Cúpula do Mercosul hoje em Montevidéu; Argentina assume presidência (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul) (O Globo / Agência Brasil / Planalto)
+- Payroll de novembro sai hoje; consenso ~86-90 mil vagas (https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) (CNBC / AP)
+- Democratas chegam a 260 cadeiras na Câmara dos EUA (https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813) (AP / Politico / NYT)
+- Edmundo González volta à Venezuela após 2 anos de exílio (https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6) (AP / AFP)
+- Eisenkot avalia pedir prorrogação; prazo vence domingo (https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83) (AP / Times of Israel / Ynet)
+- Ataque russo mata músico e fecha Ópera Nacional de Kiev (https://www.kyivpost.com/post/91916) (AP / Reuters / Kyiv Post)
+- Noruega tira presidente do comitê do Nobel da Paz (https://www.bbc.com/news/articles/cw987n7qrqnyo) (BBC / AP / CNBC)
+- Brent cai 2,5% a US$ 92,94 apesar de ataques em Ormuz (https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html) (CNBC / Agência Brasil)
+
+## Bloco 2 — VC e startups
+- KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi (https://braziljournal.com/a-ai-esta-redesenhando-a-ciberseguranca-a-konasense-quer-ser-a-resposta) (Brazil Journal)
+- Rivio, avaliada em mais de R$ 1 bi, contrata CTO da Wildlife (https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/) (Bloomberg Línea)
+- Startups brasileiras de IA captam US$ 449 mi em 2026 (até agosto) (https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/) (Exame)
+- trii fecha Série A de R$ 50 mi liderada pela L4 (B3) (https://www.b3.com.br/pt_br/noticias/l4.htm) (B3 / Economia SP)
+- Meros Capital, de ex-H.I.G., compra 100% da Glassec (https://braziljournal.com/meros-capital-compra-a-glassec-lider-em-vidros-arquitetonicos-de-alto-padrao) (Brazil Journal)
+- Cognition levanta mais de US$ 3 bi a US$ 78 bi (https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/) (TechCrunch)
+- Baseten levanta US$ 3 bi a até US$ 30 bi (https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/) (TechCrunch)
+- Robótica de defesa capta recorde de US$ 18,2 bi em 2026 (https://pitchbook.com/news/articles/drone-tech-deals-help-push-defence-robotics-vc-to-a-record-18-2b) (PitchBook)
+
+## Bloco 3 — Inteligência artificial
+- Huang no Senado: admite chips na China e caso não declarado (https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china) (The Guardian / AP / NYT / Semafor)
+- NSA e big techs pedem criptografia pós-quântica já; bitcoin desaba (https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000) (Reuters / CoinDesk / NYT)
+- DeepSeek pode reter modelos mais avançados por segurança (https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966) (Reuters)
+- Muse, agente da Meta, chega ao Brasil com 20+ marcas (https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/) (Meta / g1 / Meio &amp; Mensagem)
+- 53% dos brasileiros usam IA algumas vezes por semana (https://forbes.com.br/forbes-tech/2026/12/mais-da-metade-dos-brasileiros-ja-usa-ia-algumas-vezes-por-semana-aponta-pesquisa/) (Forbes Brasil / Meio &amp; Mensagem)
+- Accenture e Jio criam empresa de US$ 480 mi para operações autônomas (https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/) (TechCrunch / Accenture)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara aprova PL das big techs por 311 a 160 (https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia) (Agência Câmara / Cade / Poder360)
+- UE acusa Meta de falhar contra anúncios-golpe (https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and) (Comissão Europeia / Reuters)
+- Salesforce cai 10,5% e arrasta software (https://www.investing.com/news/stock-market-news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-5064446) (Reuters)
+- Quem Ama Cuida esgota merchandising: 80+ ações de 16 marcas (https://www.meioemensagem.com.br/midia/quem-ama-cuida-mais-de-80-publis-de-16-marcas) (Meio &amp; Mensagem)
+- Elo compra naming rights do Mané Garrincha (https://www.bloomberglinea.com.br/negocios/elo-pode-pagar-ate-r-16-milhoes-ao-ano-por-naming-rights-do-mane-garrincha-diz-fonte/) (Valor / Bloomberg Línea / Estadão)
+- Amazon compra 120 lançamentos do New Glenn (https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal) (Amazon / SpaceNews / Reuters)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/"&gt;Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa&lt;/a&gt; (Estadão / Bloomberg Línea / O Globo / g1)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal"&gt;Dólar sobe 1,77% a R$ 5,6864; Ibovespa cai 1,11% a 170.703&lt;/a&gt; (Agência Brasil / UOL / g1)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/audios/2026/12/congresso-promulga-novas-regras-para-a-seguranca-publica"&gt;Congresso promulga PEC da Segurança (EC 142)&lt;/a&gt; (Agência Senado / MJSP)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/03/faccoes-amazonia-legal-estudo.ghtml"&gt;Facções em 423 municípios da Amazônia Legal (54,7%)&lt;/a&gt; (g1 / CNN Brasil / FBSP)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos"&gt;Amazônia tem 21.638 focos em novembro, o maior para o mês desde 2004&lt;/a&gt; (Agência Brasil / Folha)&lt;br/&gt;
+- &lt;a href="https://exame.com/brasil/fachin-da-10-dias-para-pf-aprofundar-analise-de-mencoes-a-ministros-do-stf-no-caso-master/"&gt;Fachin dá 10 dias para PF complementar relatórios sobre ministros no caso Master&lt;/a&gt; (O Globo / Folha / Exame)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul"&gt;Cúpula do Mercosul hoje em Montevidéu; Argentina assume presidência&lt;/a&gt; (O Globo / Agência Brasil / Planalto)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"&gt;Payroll de novembro sai hoje; consenso ~86-90 mil vagas&lt;/a&gt; (CNBC / AP)&lt;br/&gt;
+- &lt;a href="https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"&gt;Democratas chegam a 260 cadeiras na Câmara dos EUA&lt;/a&gt; (AP / Politico / NYT)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6"&gt;Edmundo González volta à Venezuela após 2 anos de exílio&lt;/a&gt; (AP / AFP)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83"&gt;Eisenkot avalia pedir prorrogação; prazo vence domingo&lt;/a&gt; (AP / Times of Israel / Ynet)&lt;br/&gt;
+- &lt;a href="https://www.kyivpost.com/post/91916"&gt;Ataque russo mata músico e fecha Ópera Nacional de Kiev&lt;/a&gt; (AP / Reuters / Kyiv Post)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cw987n7qrqnyo"&gt;Noruega tira presidente do comitê do Nobel da Paz&lt;/a&gt; (BBC / AP / CNBC)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html"&gt;Brent cai 2,5% a US$ 92,94 apesar de ataques em Ormuz&lt;/a&gt; (CNBC / Agência Brasil)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/a-ai-esta-redesenhando-a-ciberseguranca-a-konasense-quer-ser-a-resposta"&gt;KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/"&gt;Rivio, avaliada em mais de R$ 1 bi, contrata CTO da Wildlife&lt;/a&gt; (Bloomberg Línea)&lt;br/&gt;
+- &lt;a href="https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/"&gt;Startups brasileiras de IA captam US$ 449 mi em 2026 (até agosto)&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://www.b3.com.br/pt_br/noticias/l4.htm"&gt;trii fecha Série A de R$ 50 mi liderada pela L4 (B3)&lt;/a&gt; (B3 / Economia SP)&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/meros-capital-compra-a-glassec-lider-em-vidros-arquitetonicos-de-alto-padrao"&gt;Meros Capital, de ex-H.I.G., compra 100% da Glassec&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"&gt;Cognition levanta mais de US$ 3 bi a US$ 78 bi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"&gt;Baseten levanta US$ 3 bi a até US$ 30 bi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://pitchbook.com/news/articles/drone-tech-deals-help-push-defence-robotics-vc-to-a-record-18-2b"&gt;Robótica de defesa capta recorde de US$ 18,2 bi em 2026&lt;/a&gt; (PitchBook)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"&gt;Huang no Senado: admite chips na China e caso não declarado&lt;/a&gt; (The Guardian / AP / NYT / Semafor)&lt;br/&gt;
+- &lt;a href="https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"&gt;NSA e big techs pedem criptografia pós-quântica já; bitcoin desaba&lt;/a&gt; (Reuters / CoinDesk / NYT)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966"&gt;DeepSeek pode reter modelos mais avançados por segurança&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/"&gt;Muse, agente da Meta, chega ao Brasil com 20+ marcas&lt;/a&gt; (Meta / g1 / Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://forbes.com.br/forbes-tech/2026/12/mais-da-metade-dos-brasileiros-ja-usa-ia-algumas-vezes-por-semana-aponta-pesquisa/"&gt;53% dos brasileiros usam IA algumas vezes por semana&lt;/a&gt; (Forbes Brasil / Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"&gt;Accenture e Jio criam empresa de US$ 480 mi para operações autônomas&lt;/a&gt; (TechCrunch / Accenture)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia"&gt;Câmara aprova PL das big techs por 311 a 160&lt;/a&gt; (Agência Câmara / Cade / Poder360)&lt;br/&gt;
+- &lt;a href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"&gt;UE acusa Meta de falhar contra anúncios-golpe&lt;/a&gt; (Comissão Europeia / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-5064446"&gt;Salesforce cai 10,5% e arrasta software&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/quem-ama-cuida-mais-de-80-publis-de-16-marcas"&gt;Quem Ama Cuida esgota merchandising: 80+ ações de 16 marcas&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/negocios/elo-pode-pagar-ate-r-16-milhoes-ao-ano-por-naming-rights-do-mane-garrincha-diz-fonte/"&gt;Elo compra naming rights do Mané Garrincha&lt;/a&gt; (Valor / Bloomberg Línea / Estadão)&lt;br/&gt;
+- &lt;a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"&gt;Amazon compra 120 lançamentos do New Glenn&lt;/a&gt; (Amazon / SpaceNews / Reuters)&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-04/entreouvido-por-ai-2026-12-04.mp3" length="41152304" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — sexta-feira, 4 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa (https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/) (Estadão / Bloomberg Línea / O Globo / g1)
+- Dólar sobe 1,77% a R$ 5,6864; Ibovespa cai 1,11% a 170.703 (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal) (Agência Brasil / UOL / g1)
+- Congresso promulga PEC da Segurança (EC 142) (https://www12.senado.leg.br/noticias/audios/2026/12/congresso-promulga-novas-regras-para-a-seguranca-publica) (Agência Senado / MJSP)
+- Facções em 423 municípios da Amazônia Legal (54,7%) (https://g1.globo.com/politica/noticia/2026/12/03/faccoes-amazonia-legal-estudo.ghtml) (g1 / CNN Brasil / FBSP)
+- Amazônia tem 21.638 focos em novembro, o maior para o mês desde 2004 (https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos) (Agência Brasil / Folha)
+- Fachin dá 10 dias para PF complementar relatórios sobre ministros no caso Master (https://exame.com/brasil/fachin-da-10-dias-para-pf-aprofundar-analise-de-mencoes-a-ministros-do-stf-no-caso-master/) (O Globo / Folha / Exame)
+- Cúpula do Mercosul hoje em Montevidéu; Argentina assume presidência (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul) (O Globo / Agência Brasil / Planalto)
+- Payroll de novembro sai hoje; consenso ~86-90 mil vagas (https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) (CNBC / AP)
+- Democratas chegam a 260 cadeiras na Câmara dos EUA (https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813) (AP / Politico / NYT)
+- Edmundo González volta à Venezuela após 2 anos de exílio (https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6) (AP / AFP)
+- Eisenkot avalia pedir prorrogação; prazo vence domingo (https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83) (AP / Times of Israel / Ynet)
+- Ataque russo mata músico e fecha Ópera Nacional de Kiev (https://www.kyivpost.com/post/91916) (AP / Reuters / Kyiv Post)
+- Noruega tira presidente do comitê do Nobel da Paz (https://www.bbc.com/news/articles/cw987n7qrqnyo) (BBC / AP / CNBC)
+- Brent cai 2,5% a US$ 92,94 apesar de ataques em Ormuz (https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html) (CNBC / Agência Brasil)
+
+## Bloco 2 — VC e startups
+- KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi (https://braziljournal.com/a-ai-esta-redesenhando-a-ciberseguranca-a-konasense-quer-ser-a-resposta) (Brazil Journal)
+- Rivio, avaliada em mais de R$ 1 bi, contrata CTO da Wildlife (https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/) (Bloomberg Línea)
+- Startups brasileiras de IA captam US$ 449 mi em 2026 (até agosto) (https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/) (Exame)
+- trii fecha Série A de R$ 50 mi liderada pela L4 (B3) (https://www.b3.com.br/pt_br/noticias/l4.htm) (B3 / Economia SP)
+- Meros Capital, de ex-H.I.G., compra 100% da Glassec (https://braziljournal.com/meros-capital-compra-a-glassec-lider-em-vidros-arquitetonicos-de-alto-padrao) (Brazil Journal)
+- Cognition levanta mais de US$ 3 bi a US$ 78 bi (https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/) (TechCrunch)
+- Baseten levanta US$ 3 bi a até US$ 30 bi (https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/) (TechCrunch)
+- Robótica de defesa capta recorde de US$ 18,2 bi em 2026 (https://pitchbook.com/news/articles/drone-tech-deals-help-push-defence-robotics-vc-to-a-record-18-2b) (PitchBook)
+
+## Bloco 3 — Inteligência artificial
+- Huang no Senado: admite chips na China e caso não declarado (https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china) (The Guardian / AP / NYT / Semafor)
+- NSA e big techs pedem criptografia pós-quântica já; bitcoin desaba (https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000) (Reuters / CoinDesk / NYT)
+- DeepSeek pode reter modelos mais avançados por segurança (https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966) (Reuters)
+- Muse, agente da Meta, chega ao Brasil com 20+ marcas (https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/) (Meta / g1 / Meio &amp; Mensagem)
+- 53% dos brasileiros usam IA algumas vezes por semana (https://forbes.com.br/forbes-tech/2026/12/mais-da-metade-dos-brasileiros-ja-usa-ia-algumas-vezes-por-semana-aponta-pesquisa/) (Forbes Brasil / Meio &amp; Mensagem)
+- Accenture e Jio criam empresa de US$ 480 mi para operações autônomas (https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/) (TechCrunch / Accenture)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara aprova PL das big techs por 311 a 160 (https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia) (Agência Câmara / Cade / Poder360)
+- UE acusa Meta de falhar contra anúncios-golpe (https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and) (Comissão Europeia / Reuters)
+- Salesforce cai 10,5% e arrasta software (https://www.investing.com/news/stock-market-news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-5064446) (Reuters)
+- Quem Ama Cuida esgota merchandising: 80+ ações de 16 marcas (https://www.meioemensagem.com.br/midia/quem-ama-cuida-mais-de-80-publis-de-16-marcas) (Meio &amp; Mensagem)
+- Elo compra naming rights do Mané Garrincha (https://www.bloomberglinea.com.br/negocios/elo-pode-pagar-ate-r-16-milhoes-ao-ano-por-naming-rights-do-mane-garrincha-diz-fonte/) (Valor / Bloomberg Línea / Estadão)
+- Amazon compra 120 lançamentos do New Glenn (https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal) (Amazon / SpaceNews / Reuters)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>28:35</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — quinta-feira, 3 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
