@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 08:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:38:25 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -31,7 +31,9 @@
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
       <guid isPermaLink="false">tag:catu46.github.io,2026-12-04:entreouvido-por-ai/ep-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
+      <description>Edição em formato de conversa: hoje o Entreouvido por AI tem dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
 
 ## Bloco 1 — Política, geopolítica e economia
 - Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa (https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/) (Estadão / Bloomberg Línea / O Globo / g1)
@@ -76,7 +78,8 @@
 - Amazon compra 120 lançamentos do New Glenn (https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal) (Amazon / SpaceNews / Reuters)
 
 Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
-      <content:encoded>&lt;p&gt;Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.&lt;/p&gt;
+      <content:encoded>&lt;p&gt;Edição em formato de conversa: hoje o Entreouvido por AI tem dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.&lt;/p&gt;
 &lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
 - &lt;a href="https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/"&gt;Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa&lt;/a&gt; (Estadão / Bloomberg Línea / O Globo / g1)&lt;br/&gt;
 - &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal"&gt;Dólar sobe 1,77% a R$ 5,6864; Ibovespa cai 1,11% a 170.703&lt;/a&gt; (Agência Brasil / UOL / g1)&lt;br/&gt;
@@ -116,10 +119,12 @@ Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Li
 - &lt;a href="https://www.bloomberglinea.com.br/negocios/elo-pode-pagar-ate-r-16-milhoes-ao-ano-por-naming-rights-do-mane-garrincha-diz-fonte/"&gt;Elo compra naming rights do Mané Garrincha&lt;/a&gt; (Valor / Bloomberg Línea / Estadão)&lt;br/&gt;
 - &lt;a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"&gt;Amazon compra 120 lançamentos do New Glenn&lt;/a&gt; (Amazon / SpaceNews / Reuters)&lt;/p&gt;
 &lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-04/entreouvido-por-ai-2026-12-04.mp3" length="41152304" type="audio/mpeg" />
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-04/entreouvido-por-ai-2026-12-04.mp3" length="43374175" type="audio/mpeg" />
       <itunes:title>Entreouvido por AI — sexta-feira, 4 de dezembro de 2026</itunes:title>
       <itunes:author>Artur Ururahy</itunes:author>
-      <itunes:summary>Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
+      <itunes:summary>Edição em formato de conversa: hoje o Entreouvido por AI tem dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Governo promete para hoje (ou até segunda) a 2ª etapa do ajuste fiscal, de R$ 70 bi a R$ 80 bi, e o dólar sobe 1,77% a R$ 5,68; o Congresso promulga a PEC da Segurança e facções já estão em 54,7% das cidades da Amazônia Legal. No mundo, Lula e Milei na cúpula do Mercosul, payroll americano, democratas chegam a 260 cadeiras e Edmundo González volta à Venezuela. No VC, a KonaSense, do fundador da Tempest, nasce com US$ 6,3 mi; a Rivio passa de R$ 1 bi; a Cognition vale US$ 78 bi e a Baseten, US$ 30 bi. Na IA, Jensen Huang enfrenta três horas de críticas duras no Senado; NSA e big techs pedem criptografia pós-quântica e o bitcoin desaba; a Meta lança o agente Muse no Brasil. Na mídia, a Câmara aprova o PL das big techs por 311 a 160, a UE acusa a Meta por anúncios-golpe e a Salesforce derruba o software.
 
 ## Bloco 1 — Política, geopolítica e economia
 - Governo deve apresentar 2ª etapa do ajuste fiscal; Lula tira saúde e educação da mesa (https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/) (Estadão / Bloomberg Línea / O Globo / g1)
@@ -165,7 +170,7 @@ Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Li
 
 Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>28:35</itunes:duration>
+      <itunes:duration>30:07</itunes:duration>
       <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
       <itunes:episodeType>full</itunes:episodeType>
     </item>
