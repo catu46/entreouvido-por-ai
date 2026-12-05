@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 08:13:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:34:21 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -27,11 +27,13 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <item>
-      <title>Entreouvido por AI — sábado, 5 de dezembro de 2026</title>
+      <title>Entreouvido por AI — sábado, 5 de dezembro de 2026 (edição em diálogo)</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
-      <guid isPermaLink="false">tag:catu46.github.io,2026-12-05:entreouvido-por-ai/ep-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
-      <description>O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-05:entreouvido-por-ai/ep-2026-12-05-dialogo</guid>
+      <pubDate>Sat, 05 Dec 2026 13:34:21 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
 
 ## Bloco 1 — Política, geopolítica e economia
 - Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal (https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml) (Valor / Poder360 / CNN Brasil)
@@ -73,7 +75,8 @@
 - Alan Wolk: catálogo antigo sobe mais de 40% no streaming, e séries novas perdem audiência (https://www.linkedin.com/pulse/why-tv-sucks-alan-wolk-nrwfc) (TVREV / Alan Wolk (LinkedIn))
 
 Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
-      <content:encoded>&lt;p&gt;O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.&lt;/p&gt;
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.&lt;/p&gt;
 &lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
 - &lt;a href="https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml"&gt;Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal&lt;/a&gt; (Valor / Poder360 / CNN Brasil)&lt;br/&gt;
 - &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"&gt;Dólar fecha a R$ 5,7084 (+0,39%) e sobe 3,5% na semana; Ibovespa cai 0,25% a 170.284&lt;/a&gt; (Agência Brasil)&lt;br/&gt;
@@ -110,10 +113,12 @@ Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Li
 - &lt;a href="https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/"&gt;Vodafone perde chefes da Europa e da área Business&lt;/a&gt; (Mobile World Live / Telecompaper)&lt;br/&gt;
 - &lt;a href="https://www.linkedin.com/pulse/why-tv-sucks-alan-wolk-nrwfc"&gt;Alan Wolk: catálogo antigo sobe mais de 40% no streaming, e séries novas perdem audiência&lt;/a&gt; (TVREV / Alan Wolk (LinkedIn))&lt;/p&gt;
 &lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-05/entreouvido-por-ai-2026-12-05.mp3" length="41813724" type="audio/mpeg" />
-      <itunes:title>Entreouvido por AI — sábado, 5 de dezembro de 2026</itunes:title>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-05/entreouvido-por-ai-2026-12-05-dialogo.mp3" length="42538465" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — sábado, 5 de dezembro de 2026 (edição em diálogo)</itunes:title>
       <itunes:author>Artur Ururahy</itunes:author>
-      <itunes:summary>O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
 
 ## Bloco 1 — Política, geopolítica e economia
 - Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal (https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml) (Valor / Poder360 / CNN Brasil)
@@ -156,7 +161,7 @@ Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Li
 
 Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>29:02</itunes:duration>
+      <itunes:duration>29:32</itunes:duration>
       <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
       <itunes:episodeType>full</itunes:episodeType>
     </item>
