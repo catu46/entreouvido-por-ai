@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 12:51:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:13:34 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,140 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — sábado, 5 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-05:entreouvido-por-ai/ep-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <description>O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal (https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml) (Valor / Poder360 / CNN Brasil)
+- Dólar fecha a R$ 5,7084 (+0,39%) e sobe 3,5% na semana; Ibovespa cai 0,25% a 170.284 (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana) (Agência Brasil)
+- STF tem 5 votos a 0 para validar a Lei da Dosimetria (https://www.bbc.com/portuguese/articles/cm782v0qwyd4o) (BBC News Brasil / UOL / O Tempo / Agência Brasil)
+- FGC afasta o presidente Daniel Lima após mensagens com Vorcaro (https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml) (g1 / Piauí / Poder360 / Reuters)
+- Fachin sinaliza que vai devolver o caso Master a André Mendonça (https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-sinaliza-que-vai-devolver-caso-master-para-mendonca/) (CNN Brasil)
+- TRE-CE mantém condenação de Ciro Gomes por violência política de gênero; inelegível por 8 anos (https://g1.globo.com/ce/ceara/noticia/2026/12/04/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-deixa-inelegivel.ghtml) (g1)
+- Fim da 6x1: portaria define regras para regimes especiais; telemarketing vai a 30 horas em 2028 (https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml) (g1)
+- Trump volta a contestar, sem provas, a eleição brasileira, mas diz que gosta de Lula (https://g1.globo.com/mundo/noticia/2026/12/04/trump-volta-a-contestar-eleicoes-no-brasil-mas-diz-que-gosta-de-lula.ghtml) (g1 / SBT News)
+- Lula ameaça negociar sozinho; Milei assume o Mercosul defendendo liberdade para acordos (https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml) (g1 / Planalto)
+- EUA fecham 6 mil vagas em novembro; desemprego cai a 4% (https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html) (CNBC / BLS / Reuters)
+- Reuters: China disparou arma de satélite contra míssil em teste inédito (https://www.koreatimes.co.kr/world/20261205/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say) (Reuters (via Korea Times))
+- Eisenkot promete governo de emergência se não fechar coalizão ampla; prazo vence domingo (https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/) (Times of Israel)
+- John Bolton é condenado a seis meses de prisão por informação sigilosa (https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842) (AP / NYT / Departamento de Justiça)
+- Suprema Corte libera execução de Nidal Hasan por pelotão de fuzilamento neste sábado (https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5) (AP / NYT / CBS)
+
+## Bloco 2 — VC e startups
+- Ozav, de ex-inteligência israelense, capta R$ 18 mi em seed liderada pela SaaSholic (https://braziljournal.com/ele-estrangulava-as-financas-de-terroristas-agora-empreende-na-ozav) (Brazil Journal)
+- ABC Fitness compra a Next Fit, de Criciúma, e dá saída a Cloud9, Parceiro Ventures e DOMO.VC (https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/) (NeoFeed)
+- WSJ: OpenAI fica quase 20% abaixo da meta de receita do quarto trimestre (https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC / The Wall Street Journal)
+- Covenant, de mísseis de precisão, capta US$ 500 mi a US$ 4 bi com a16z (https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-%24500M-Series-C-at-%244B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands) (Business Wire / Crunchbase News)
+- Panthalassa, de data centers movidos a ondas, levanta US$ 250 mi (https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/) (Crunchbase News)
+- Strava chega a US$ 3,2 bi em venda secundária e passa de 250 milhões de usuários (https://press.strava.com/en-gb/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation) (Strava (comunicado))
+
+## Bloco 3 — Inteligência artificial
+- Nvidia perde o prazo do 10-Q e admite 'fraquezas materiais' nos controles (https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) (TechCrunch / CNBC / SEC)
+- NYT: hackers ligados à China usaram IA (Artex) para invadir sistemas de CIA, FBI e Agricultura (https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports) (The New York Times / The Verge)
+- Claranet: agentes de IA tratam 16 mil chamados de TI por mês no Brasil (https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/) (Exame)
+- DHL Supply Chain põe agente Celia nos agendamentos no Brasil: até 70% menos tempo (https://brasilinovador.com.br/dhl-supply-chain-e-happyrobot-aceleram-inteligencia-artificial-nas-operacoes-logisticas-da-america-latina/) (Brasil Inovador)
+- NEC cria divisão só de agentes de IA; trabalho do financeiro cai a um sétimo (https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
+
+## Bloco 4 — Mídia, software e plataformas
+- Fim das bets e corte de verbas já custam mais de 100 jornalistas na grande mídia (https://braziljournal.com/as-demissoes-na-grande-midia) (Brazil Journal)
+- Míriam Leitão deixa a Globo após 31 anos; segue em O Globo e na CBN (https://www.estadao.com.br/cultura/televisao/miriam-leitao-deixa-a-globo-apos-31-anos-saio-com-pesar/) (Estadão)
+- YouTube discute abrir venda de anúncios a empresas de fora, como Yahoo e The Trade Desk (https://www.tubefilter.com/2026/12/04/youtube-google-open-ad-sales-yahoo-trade-desk-nbcuniversal/) (The Information / Reuters / Tubefilter)
+- New York Times desliga suas APIs para proteger conteúdo (https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626) (Reuters (via CNA))
+- Vodafone perde chefes da Europa e da área Business (https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/) (Mobile World Live / Telecompaper)
+- Alan Wolk: catálogo antigo sobe mais de 40% no streaming, e séries novas perdem audiência (https://www.linkedin.com/pulse/why-tv-sucks-alan-wolk-nrwfc) (TVREV / Alan Wolk (LinkedIn))
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml"&gt;Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal&lt;/a&gt; (Valor / Poder360 / CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"&gt;Dólar fecha a R$ 5,7084 (+0,39%) e sobe 3,5% na semana; Ibovespa cai 0,25% a 170.284&lt;/a&gt; (Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/portuguese/articles/cm782v0qwyd4o"&gt;STF tem 5 votos a 0 para validar a Lei da Dosimetria&lt;/a&gt; (BBC News Brasil / UOL / O Tempo / Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml"&gt;FGC afasta o presidente Daniel Lima após mensagens com Vorcaro&lt;/a&gt; (g1 / Piauí / Poder360 / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-sinaliza-que-vai-devolver-caso-master-para-mendonca/"&gt;Fachin sinaliza que vai devolver o caso Master a André Mendonça&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/ce/ceara/noticia/2026/12/04/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-deixa-inelegivel.ghtml"&gt;TRE-CE mantém condenação de Ciro Gomes por violência política de gênero; inelegível por 8 anos&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml"&gt;Fim da 6x1: portaria define regras para regimes especiais; telemarketing vai a 30 horas em 2028&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/04/trump-volta-a-contestar-eleicoes-no-brasil-mas-diz-que-gosta-de-lula.ghtml"&gt;Trump volta a contestar, sem provas, a eleição brasileira, mas diz que gosta de Lula&lt;/a&gt; (g1 / SBT News)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml"&gt;Lula ameaça negociar sozinho; Milei assume o Mercosul defendendo liberdade para acordos&lt;/a&gt; (g1 / Planalto)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"&gt;EUA fecham 6 mil vagas em novembro; desemprego cai a 4%&lt;/a&gt; (CNBC / BLS / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.koreatimes.co.kr/world/20261205/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say"&gt;Reuters: China disparou arma de satélite contra míssil em teste inédito&lt;/a&gt; (Reuters (via Korea Times))&lt;br/&gt;
+- &lt;a href="https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"&gt;Eisenkot promete governo de emergência se não fechar coalizão ampla; prazo vence domingo&lt;/a&gt; (Times of Israel)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"&gt;John Bolton é condenado a seis meses de prisão por informação sigilosa&lt;/a&gt; (AP / NYT / Departamento de Justiça)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5"&gt;Suprema Corte libera execução de Nidal Hasan por pelotão de fuzilamento neste sábado&lt;/a&gt; (AP / NYT / CBS)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/ele-estrangulava-as-financas-de-terroristas-agora-empreende-na-ozav"&gt;Ozav, de ex-inteligência israelense, capta R$ 18 mi em seed liderada pela SaaSholic&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/"&gt;ABC Fitness compra a Next Fit, de Criciúma, e dá saída a Cloud9, Parceiro Ventures e DOMO.VC&lt;/a&gt; (NeoFeed)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"&gt;WSJ: OpenAI fica quase 20% abaixo da meta de receita do quarto trimestre&lt;/a&gt; (CNBC / The Wall Street Journal)&lt;br/&gt;
+- &lt;a href="https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-%24500M-Series-C-at-%244B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands"&gt;Covenant, de mísseis de precisão, capta US$ 500 mi a US$ 4 bi com a16z&lt;/a&gt; (Business Wire / Crunchbase News)&lt;br/&gt;
+- &lt;a href="https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"&gt;Panthalassa, de data centers movidos a ondas, levanta US$ 250 mi&lt;/a&gt; (Crunchbase News)&lt;br/&gt;
+- &lt;a href="https://press.strava.com/en-gb/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation"&gt;Strava chega a US$ 3,2 bi em venda secundária e passa de 250 milhões de usuários&lt;/a&gt; (Strava (comunicado))&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"&gt;Nvidia perde o prazo do 10-Q e admite &amp;#x27;fraquezas materiais&amp;#x27; nos controles&lt;/a&gt; (TechCrunch / CNBC / SEC)&lt;br/&gt;
+- &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports"&gt;NYT: hackers ligados à China usaram IA (Artex) para invadir sistemas de CIA, FBI e Agricultura&lt;/a&gt; (The New York Times / The Verge)&lt;br/&gt;
+- &lt;a href="https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/"&gt;Claranet: agentes de IA tratam 16 mil chamados de TI por mês no Brasil&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://brasilinovador.com.br/dhl-supply-chain-e-happyrobot-aceleram-inteligencia-artificial-nas-operacoes-logisticas-da-america-latina/"&gt;DHL Supply Chain põe agente Celia nos agendamentos no Brasil: até 70% menos tempo&lt;/a&gt; (Brasil Inovador)&lt;br/&gt;
+- &lt;a href="https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/"&gt;NEC cria divisão só de agentes de IA; trabalho do financeiro cai a um sétimo&lt;/a&gt; (Fortune)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/as-demissoes-na-grande-midia"&gt;Fim das bets e corte de verbas já custam mais de 100 jornalistas na grande mídia&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/cultura/televisao/miriam-leitao-deixa-a-globo-apos-31-anos-saio-com-pesar/"&gt;Míriam Leitão deixa a Globo após 31 anos; segue em O Globo e na CBN&lt;/a&gt; (Estadão)&lt;br/&gt;
+- &lt;a href="https://www.tubefilter.com/2026/12/04/youtube-google-open-ad-sales-yahoo-trade-desk-nbcuniversal/"&gt;YouTube discute abrir venda de anúncios a empresas de fora, como Yahoo e The Trade Desk&lt;/a&gt; (The Information / Reuters / Tubefilter)&lt;br/&gt;
+- &lt;a href="https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626"&gt;New York Times desliga suas APIs para proteger conteúdo&lt;/a&gt; (Reuters (via CNA))&lt;br/&gt;
+- &lt;a href="https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/"&gt;Vodafone perde chefes da Europa e da área Business&lt;/a&gt; (Mobile World Live / Telecompaper)&lt;br/&gt;
+- &lt;a href="https://www.linkedin.com/pulse/why-tv-sucks-alan-wolk-nrwfc"&gt;Alan Wolk: catálogo antigo sobe mais de 40% no streaming, e séries novas perdem audiência&lt;/a&gt; (TVREV / Alan Wolk (LinkedIn))&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-05/entreouvido-por-ai-2026-12-05.mp3" length="41813724" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — sábado, 5 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>O governo adia para segunda o pacote fiscal, com gatilhos ligados à dívida, e o dólar fecha a semana a R$ 5,71 (+3,5%); o STF tem 5 a 0 para validar a Lei da Dosimetria e o FGC afasta o presidente após mensagens com Vorcaro. No mundo, Lula ameaça negociar sozinho no Mercosul e Milei assume o bloco; os EUA fecham 6 mil vagas em novembro; a Reuters revela teste chinês de arma em satélite; Eisenkot corre contra o prazo em Israel. No VC, a Ozav capta R$ 18 mi e a ABC Fitness compra a Next Fit; a OpenAI fica quase 20% abaixo da meta de receita e a Covenant capta US$ 500 mi. Na IA, a Nvidia perde o prazo do 10-Q e admite fraquezas materiais; hackers ligados à China teriam usado IA contra CIA e FBI; Claranet, DHL e NEC mostram agentes em produção. Na mídia, mais de 100 jornalistas demitidos na grande mídia, Míriam Leitão deixa a TV Globo, o YouTube estuda abrir a venda de anúncios e o NYT desliga suas APIs.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo adia para segunda (7) o envio da 2ª etapa do ajuste fiscal (https://valor.globo.com/brasil/noticia/2026/12/04/governo-adia-envio-de-novo-pacote-de-ajuste-fiscal-para-segunda-feira-dizem-fontes.ghtml) (Valor / Poder360 / CNN Brasil)
+- Dólar fecha a R$ 5,7084 (+0,39%) e sobe 3,5% na semana; Ibovespa cai 0,25% a 170.284 (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana) (Agência Brasil)
+- STF tem 5 votos a 0 para validar a Lei da Dosimetria (https://www.bbc.com/portuguese/articles/cm782v0qwyd4o) (BBC News Brasil / UOL / O Tempo / Agência Brasil)
+- FGC afasta o presidente Daniel Lima após mensagens com Vorcaro (https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml) (g1 / Piauí / Poder360 / Reuters)
+- Fachin sinaliza que vai devolver o caso Master a André Mendonça (https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-sinaliza-que-vai-devolver-caso-master-para-mendonca/) (CNN Brasil)
+- TRE-CE mantém condenação de Ciro Gomes por violência política de gênero; inelegível por 8 anos (https://g1.globo.com/ce/ceara/noticia/2026/12/04/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-deixa-inelegivel.ghtml) (g1)
+- Fim da 6x1: portaria define regras para regimes especiais; telemarketing vai a 30 horas em 2028 (https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml) (g1)
+- Trump volta a contestar, sem provas, a eleição brasileira, mas diz que gosta de Lula (https://g1.globo.com/mundo/noticia/2026/12/04/trump-volta-a-contestar-eleicoes-no-brasil-mas-diz-que-gosta-de-lula.ghtml) (g1 / SBT News)
+- Lula ameaça negociar sozinho; Milei assume o Mercosul defendendo liberdade para acordos (https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml) (g1 / Planalto)
+- EUA fecham 6 mil vagas em novembro; desemprego cai a 4% (https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html) (CNBC / BLS / Reuters)
+- Reuters: China disparou arma de satélite contra míssil em teste inédito (https://www.koreatimes.co.kr/world/20261205/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say) (Reuters (via Korea Times))
+- Eisenkot promete governo de emergência se não fechar coalizão ampla; prazo vence domingo (https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/) (Times of Israel)
+- John Bolton é condenado a seis meses de prisão por informação sigilosa (https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842) (AP / NYT / Departamento de Justiça)
+- Suprema Corte libera execução de Nidal Hasan por pelotão de fuzilamento neste sábado (https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5) (AP / NYT / CBS)
+
+## Bloco 2 — VC e startups
+- Ozav, de ex-inteligência israelense, capta R$ 18 mi em seed liderada pela SaaSholic (https://braziljournal.com/ele-estrangulava-as-financas-de-terroristas-agora-empreende-na-ozav) (Brazil Journal)
+- ABC Fitness compra a Next Fit, de Criciúma, e dá saída a Cloud9, Parceiro Ventures e DOMO.VC (https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital/) (NeoFeed)
+- WSJ: OpenAI fica quase 20% abaixo da meta de receita do quarto trimestre (https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC / The Wall Street Journal)
+- Covenant, de mísseis de precisão, capta US$ 500 mi a US$ 4 bi com a16z (https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-%24500M-Series-C-at-%244B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands) (Business Wire / Crunchbase News)
+- Panthalassa, de data centers movidos a ondas, levanta US$ 250 mi (https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/) (Crunchbase News)
+- Strava chega a US$ 3,2 bi em venda secundária e passa de 250 milhões de usuários (https://press.strava.com/en-gb/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation) (Strava (comunicado))
+
+## Bloco 3 — Inteligência artificial
+- Nvidia perde o prazo do 10-Q e admite 'fraquezas materiais' nos controles (https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) (TechCrunch / CNBC / SEC)
+- NYT: hackers ligados à China usaram IA (Artex) para invadir sistemas de CIA, FBI e Agricultura (https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports) (The New York Times / The Verge)
+- Claranet: agentes de IA tratam 16 mil chamados de TI por mês no Brasil (https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/) (Exame)
+- DHL Supply Chain põe agente Celia nos agendamentos no Brasil: até 70% menos tempo (https://brasilinovador.com.br/dhl-supply-chain-e-happyrobot-aceleram-inteligencia-artificial-nas-operacoes-logisticas-da-america-latina/) (Brasil Inovador)
+- NEC cria divisão só de agentes de IA; trabalho do financeiro cai a um sétimo (https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
+
+## Bloco 4 — Mídia, software e plataformas
+- Fim das bets e corte de verbas já custam mais de 100 jornalistas na grande mídia (https://braziljournal.com/as-demissoes-na-grande-midia) (Brazil Journal)
+- Míriam Leitão deixa a Globo após 31 anos; segue em O Globo e na CBN (https://www.estadao.com.br/cultura/televisao/miriam-leitao-deixa-a-globo-apos-31-anos-saio-com-pesar/) (Estadão)
+- YouTube discute abrir venda de anúncios a empresas de fora, como Yahoo e The Trade Desk (https://www.tubefilter.com/2026/12/04/youtube-google-open-ad-sales-yahoo-trade-desk-nbcuniversal/) (The Information / Reuters / Tubefilter)
+- New York Times desliga suas APIs para proteger conteúdo (https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626) (Reuters (via CNA))
+- Vodafone perde chefes da Europa e da área Business (https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/) (Mobile World Live / Telecompaper)
+- Alan Wolk: catálogo antigo sobe mais de 40% no streaming, e séries novas perdem audiência (https://www.linkedin.com/pulse/why-tv-sucks-alan-wolk-nrwfc) (TVREV / Alan Wolk (LinkedIn))
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:02</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — sexta-feira, 4 de dezembro de 2026 (edição em diálogo)</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
