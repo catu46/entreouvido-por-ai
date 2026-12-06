@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 13:34:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:09:07 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,124 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — domingo, 6 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-06:entreouvido-por-ai/ep-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Lula bate o martelo sobre a PEC do ajuste fiscal, com gatilhos ligados à dívida e economia de cerca de R$ 80 bi em 2027, a ser anunciada na segunda; a Lei da Dosimetria segue em 5 a 0 no STF; o IBGE mostra pobreza no menor nível da série, mas desigualdade em alta; MP libera até R$ 3 bi em crédito para aéreas. No mundo, o prazo de Eisenkot para formar governo em Israel vence hoje; o Exército dos EUA executa o atirador de Fort Hood por fuzilamento; Mike Waltz será o novo porta-voz de Trump; e o Fed decide juros nesta semana. No VC, a Fly Media capta US$ 10 mi e muda para Miami, a Redi.shop recebe US$ 3 mi e a Tacit levanta US$ 93,5 mi para fala silenciosa. Na IA, Google e Mozilla abandonam a curva P-256 após alerta da NSA, a SK Hynix desiste de fábrica de US$ 45 bi em Nova York e Huang volta ao Congresso em 10/12; a Riachuelo mostra funcionários criando ferramentas de IA. Na mídia, o YouTube pagará US$ 415 mi pelo Oscar, a Vivo usa novela da Globo para lançar o Vivo Satélite, estudo diz que consumidor confia mais em IA que em anúncio e a Snap começa a entregar os Specs.
+
+## Bloco 1 — Política, geopolítica e economia
+- Lula bate o martelo sobre a PEC do ajuste: gatilhos ligados à dívida, ~R$ 80 bi em 2027; anúncio na segunda (7) (https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml) (Valor)
+- Dosimetria: Nunes Marques é o quinto voto; 549 podem ser beneficiados (https://valor.globo.com/politica/noticia/2026/12/05/stf-j-tem-cinco-votos-para-validar-a-lei-da-dosimetria-que-pode-beneficiar-bolsonaro.ghtml) (Valor / CBN)
+- IBGE: pobreza no menor nível da série; 3,4 milhões saem da pobreza; Gini sobe a 0,511 (https://g1.globo.com/jornal-nacional/noticia/2026/12/04/pobreza-no-brasil-e-a-menor-da-historia-afirma-ibge.ghtml) (g1 / Jornal Nacional)
+- MP 1.404 libera até R$ 3 bi em crédito para aéreas em 2027 e reduz IR sobre leasing (https://www12.senado.leg.br/noticias/materias/2026/12/04/mp-preve-ate-r-3-bilhoes-em-credito-para-companhias-aereas) (Agência Senado)
+- Lula 4: só Trabuco e Alckmin confirmados; montagem do ministério começa nesta semana (https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml) (g1)
+- Eisenkot deve declarar hoje que formou governo, mesmo sem resposta do UTJ (https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441) (Reuters / Times of Israel / Jerusalem Post)
+- Exército dos EUA executa Nidal Hasan por fuzilamento (https://www.stripes.com/branches/army/2026-12-05/army-execution-nidal-hasan-fort-hood-23670821.html) (Stars and Stripes / BBC / AP)
+- Trump nomeia Mike Waltz secretário de imprensa a partir de 1º de janeiro (https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary) (Axios / CBS News / AP)
+- Pentágono confirma teste chinês de arma espacial em órbita (https://www.bbc.com/news/articles/cqzjr0mk9g1do) (BBC / ABC News)
+- México prende quatro prefeitos e nove funcionários por laços com o crime (https://g1.globo.com/mundo/noticia/2026/12/03/mexico-prende-quatro-prefeitos-em-operacao-contra-carteis-de-drogas.ghtml) (g1 / the news)
+
+## Bloco 2 — VC e startups
+- Fly Media capta US$ 10 mi com LiveMode e muda sede para Miami (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Redi.shop, da RediRedi, recebe US$ 3 mi de anjos para social commerce (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Neoenergia põe R$ 55 mi no Fip Trends, de transição energética (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Awsales vira Novah e atinge breakeven (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Tacit levanta US$ 93,5 mi para fone que transforma fala silenciosa em texto (https://www.finsmes.com/2026/12/tacit-raises-93-5m-in-funding.html) (FinSMEs / the news / Dealroom)
+
+## Bloco 3 — Inteligência artificial
+- Google e Mozilla abandonam a curva P-256 após alerta da NSA sobre descobertas de IA (https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358) (Reuters / The Register)
+- Binance cria programa de US$ 10 mi para migração pós-quântica; bitcoin cai 13,8% (https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756) (Reuters)
+- Huang vai à comissão de Inteligência da Câmara em 10/12, em sessão fechada (https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259) (Reuters)
+- SK Hynix desiste de fábrica de US$ 45 bi em Nova York (https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332) (Reuters)
+- Riachuelo: funcionários sem formação técnica criam ferramentas de IA no programa Builders (https://exame.com/inteligencia-artificial/na-riachuelo-funcionarios-criam-ias-sem-saber-programar-e-liberam-3-600-horas-de-trabalho/) (Exame)
+
+## Bloco 4 — Mídia, software e plataformas
+- YouTube pagará US$ 415 mi pelo Oscar de 2029 a 2033 (https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html) (CNBC / the news)
+- Vivo usa vilã de Quem Ama Cuida para lançar o Vivo Satélite (https://www.meioemensagem.com.br/comunicacao/vivo-conecta-vila-de-novela-para-apresentar-satelite) (Meio &amp; Mensagem)
+- Estudo: consumidor confia 11 vezes mais em recomendação de IA que em anúncio (https://www.meioemensagem.com.br/marketing/consumidor-confia-mais-em-ia-do-que-em-anuncios-diz-estudo) (Meio &amp; Mensagem)
+- Snap começa a entregar os óculos Specs, de US$ 2.195 (https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping) (The Verge / Telecompaper)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Lula bate o martelo sobre a PEC do ajuste fiscal, com gatilhos ligados à dívida e economia de cerca de R$ 80 bi em 2027, a ser anunciada na segunda; a Lei da Dosimetria segue em 5 a 0 no STF; o IBGE mostra pobreza no menor nível da série, mas desigualdade em alta; MP libera até R$ 3 bi em crédito para aéreas. No mundo, o prazo de Eisenkot para formar governo em Israel vence hoje; o Exército dos EUA executa o atirador de Fort Hood por fuzilamento; Mike Waltz será o novo porta-voz de Trump; e o Fed decide juros nesta semana. No VC, a Fly Media capta US$ 10 mi e muda para Miami, a Redi.shop recebe US$ 3 mi e a Tacit levanta US$ 93,5 mi para fala silenciosa. Na IA, Google e Mozilla abandonam a curva P-256 após alerta da NSA, a SK Hynix desiste de fábrica de US$ 45 bi em Nova York e Huang volta ao Congresso em 10/12; a Riachuelo mostra funcionários criando ferramentas de IA. Na mídia, o YouTube pagará US$ 415 mi pelo Oscar, a Vivo usa novela da Globo para lançar o Vivo Satélite, estudo diz que consumidor confia mais em IA que em anúncio e a Snap começa a entregar os Specs.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml"&gt;Lula bate o martelo sobre a PEC do ajuste: gatilhos ligados à dívida, ~R$ 80 bi em 2027; anúncio na segunda (7)&lt;/a&gt; (Valor)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/05/stf-j-tem-cinco-votos-para-validar-a-lei-da-dosimetria-que-pode-beneficiar-bolsonaro.ghtml"&gt;Dosimetria: Nunes Marques é o quinto voto; 549 podem ser beneficiados&lt;/a&gt; (Valor / CBN)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/jornal-nacional/noticia/2026/12/04/pobreza-no-brasil-e-a-menor-da-historia-afirma-ibge.ghtml"&gt;IBGE: pobreza no menor nível da série; 3,4 milhões saem da pobreza; Gini sobe a 0,511&lt;/a&gt; (g1 / Jornal Nacional)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/04/mp-preve-ate-r-3-bilhoes-em-credito-para-companhias-aereas"&gt;MP 1.404 libera até R$ 3 bi em crédito para aéreas em 2027 e reduz IR sobre leasing&lt;/a&gt; (Agência Senado)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml"&gt;Lula 4: só Trabuco e Alckmin confirmados; montagem do ministério começa nesta semana&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441"&gt;Eisenkot deve declarar hoje que formou governo, mesmo sem resposta do UTJ&lt;/a&gt; (Reuters / Times of Israel / Jerusalem Post)&lt;br/&gt;
+- &lt;a href="https://www.stripes.com/branches/army/2026-12-05/army-execution-nidal-hasan-fort-hood-23670821.html"&gt;Exército dos EUA executa Nidal Hasan por fuzilamento&lt;/a&gt; (Stars and Stripes / BBC / AP)&lt;br/&gt;
+- &lt;a href="https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"&gt;Trump nomeia Mike Waltz secretário de imprensa a partir de 1º de janeiro&lt;/a&gt; (Axios / CBS News / AP)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cqzjr0mk9g1do"&gt;Pentágono confirma teste chinês de arma espacial em órbita&lt;/a&gt; (BBC / ABC News)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/03/mexico-prende-quatro-prefeitos-em-operacao-contra-carteis-de-drogas.ghtml"&gt;México prende quatro prefeitos e nove funcionários por laços com o crime&lt;/a&gt; (g1 / the news)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml"&gt;Fly Media capta US$ 10 mi com LiveMode e muda sede para Miami&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml"&gt;Redi.shop, da RediRedi, recebe US$ 3 mi de anjos para social commerce&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml"&gt;Neoenergia põe R$ 55 mi no Fip Trends, de transição energética&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml"&gt;Awsales vira Novah e atinge breakeven&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://www.finsmes.com/2026/12/tacit-raises-93-5m-in-funding.html"&gt;Tacit levanta US$ 93,5 mi para fone que transforma fala silenciosa em texto&lt;/a&gt; (FinSMEs / the news / Dealroom)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358"&gt;Google e Mozilla abandonam a curva P-256 após alerta da NSA sobre descobertas de IA&lt;/a&gt; (Reuters / The Register)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756"&gt;Binance cria programa de US$ 10 mi para migração pós-quântica; bitcoin cai 13,8%&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259"&gt;Huang vai à comissão de Inteligência da Câmara em 10/12, em sessão fechada&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332"&gt;SK Hynix desiste de fábrica de US$ 45 bi em Nova York&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://exame.com/inteligencia-artificial/na-riachuelo-funcionarios-criam-ias-sem-saber-programar-e-liberam-3-600-horas-de-trabalho/"&gt;Riachuelo: funcionários sem formação técnica criam ferramentas de IA no programa Builders&lt;/a&gt; (Exame)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"&gt;YouTube pagará US$ 415 mi pelo Oscar de 2029 a 2033&lt;/a&gt; (CNBC / the news)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/comunicacao/vivo-conecta-vila-de-novela-para-apresentar-satelite"&gt;Vivo usa vilã de Quem Ama Cuida para lançar o Vivo Satélite&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/marketing/consumidor-confia-mais-em-ia-do-que-em-anuncios-diz-estudo"&gt;Estudo: consumidor confia 11 vezes mais em recomendação de IA que em anúncio&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"&gt;Snap começa a entregar os óculos Specs, de US$ 2.195&lt;/a&gt; (The Verge / Telecompaper)&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-06/entreouvido-por-ai-2026-12-06.mp3" length="42154779" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — domingo, 6 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Lula bate o martelo sobre a PEC do ajuste fiscal, com gatilhos ligados à dívida e economia de cerca de R$ 80 bi em 2027, a ser anunciada na segunda; a Lei da Dosimetria segue em 5 a 0 no STF; o IBGE mostra pobreza no menor nível da série, mas desigualdade em alta; MP libera até R$ 3 bi em crédito para aéreas. No mundo, o prazo de Eisenkot para formar governo em Israel vence hoje; o Exército dos EUA executa o atirador de Fort Hood por fuzilamento; Mike Waltz será o novo porta-voz de Trump; e o Fed decide juros nesta semana. No VC, a Fly Media capta US$ 10 mi e muda para Miami, a Redi.shop recebe US$ 3 mi e a Tacit levanta US$ 93,5 mi para fala silenciosa. Na IA, Google e Mozilla abandonam a curva P-256 após alerta da NSA, a SK Hynix desiste de fábrica de US$ 45 bi em Nova York e Huang volta ao Congresso em 10/12; a Riachuelo mostra funcionários criando ferramentas de IA. Na mídia, o YouTube pagará US$ 415 mi pelo Oscar, a Vivo usa novela da Globo para lançar o Vivo Satélite, estudo diz que consumidor confia mais em IA que em anúncio e a Snap começa a entregar os Specs.
+
+## Bloco 1 — Política, geopolítica e economia
+- Lula bate o martelo sobre a PEC do ajuste: gatilhos ligados à dívida, ~R$ 80 bi em 2027; anúncio na segunda (7) (https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml) (Valor)
+- Dosimetria: Nunes Marques é o quinto voto; 549 podem ser beneficiados (https://valor.globo.com/politica/noticia/2026/12/05/stf-j-tem-cinco-votos-para-validar-a-lei-da-dosimetria-que-pode-beneficiar-bolsonaro.ghtml) (Valor / CBN)
+- IBGE: pobreza no menor nível da série; 3,4 milhões saem da pobreza; Gini sobe a 0,511 (https://g1.globo.com/jornal-nacional/noticia/2026/12/04/pobreza-no-brasil-e-a-menor-da-historia-afirma-ibge.ghtml) (g1 / Jornal Nacional)
+- MP 1.404 libera até R$ 3 bi em crédito para aéreas em 2027 e reduz IR sobre leasing (https://www12.senado.leg.br/noticias/materias/2026/12/04/mp-preve-ate-r-3-bilhoes-em-credito-para-companhias-aereas) (Agência Senado)
+- Lula 4: só Trabuco e Alckmin confirmados; montagem do ministério começa nesta semana (https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml) (g1)
+- Eisenkot deve declarar hoje que formou governo, mesmo sem resposta do UTJ (https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441) (Reuters / Times of Israel / Jerusalem Post)
+- Exército dos EUA executa Nidal Hasan por fuzilamento (https://www.stripes.com/branches/army/2026-12-05/army-execution-nidal-hasan-fort-hood-23670821.html) (Stars and Stripes / BBC / AP)
+- Trump nomeia Mike Waltz secretário de imprensa a partir de 1º de janeiro (https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary) (Axios / CBS News / AP)
+- Pentágono confirma teste chinês de arma espacial em órbita (https://www.bbc.com/news/articles/cqzjr0mk9g1do) (BBC / ABC News)
+- México prende quatro prefeitos e nove funcionários por laços com o crime (https://g1.globo.com/mundo/noticia/2026/12/03/mexico-prende-quatro-prefeitos-em-operacao-contra-carteis-de-drogas.ghtml) (g1 / the news)
+
+## Bloco 2 — VC e startups
+- Fly Media capta US$ 10 mi com LiveMode e muda sede para Miami (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Redi.shop, da RediRedi, recebe US$ 3 mi de anjos para social commerce (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Neoenergia põe R$ 55 mi no Fip Trends, de transição energética (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Awsales vira Novah e atinge breakeven (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Tacit levanta US$ 93,5 mi para fone que transforma fala silenciosa em texto (https://www.finsmes.com/2026/12/tacit-raises-93-5m-in-funding.html) (FinSMEs / the news / Dealroom)
+
+## Bloco 3 — Inteligência artificial
+- Google e Mozilla abandonam a curva P-256 após alerta da NSA sobre descobertas de IA (https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358) (Reuters / The Register)
+- Binance cria programa de US$ 10 mi para migração pós-quântica; bitcoin cai 13,8% (https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756) (Reuters)
+- Huang vai à comissão de Inteligência da Câmara em 10/12, em sessão fechada (https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259) (Reuters)
+- SK Hynix desiste de fábrica de US$ 45 bi em Nova York (https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332) (Reuters)
+- Riachuelo: funcionários sem formação técnica criam ferramentas de IA no programa Builders (https://exame.com/inteligencia-artificial/na-riachuelo-funcionarios-criam-ias-sem-saber-programar-e-liberam-3-600-horas-de-trabalho/) (Exame)
+
+## Bloco 4 — Mídia, software e plataformas
+- YouTube pagará US$ 415 mi pelo Oscar de 2029 a 2033 (https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html) (CNBC / the news)
+- Vivo usa vilã de Quem Ama Cuida para lançar o Vivo Satélite (https://www.meioemensagem.com.br/comunicacao/vivo-conecta-vila-de-novela-para-apresentar-satelite) (Meio &amp; Mensagem)
+- Estudo: consumidor confia 11 vezes mais em recomendação de IA que em anúncio (https://www.meioemensagem.com.br/marketing/consumidor-confia-mais-em-ia-do-que-em-anuncios-diz-estudo) (Meio &amp; Mensagem)
+- Snap começa a entregar os óculos Specs, de US$ 2.195 (https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping) (The Verge / Telecompaper)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:16</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — sábado, 5 de dezembro de 2026 (edição em diálogo)</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
