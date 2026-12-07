@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 08:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:05:33 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,124 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — segunda-feira, 7 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-07:entreouvido-por-ai/ep-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo apresenta hoje a segunda rodada do ajuste fiscal, com impacto estimado de R$ 70 bi a R$ 80 bi, gatilho que limita a alta real dos gastos a 2% se a dívida subir, corte de 30% nas emendas e CSLL maior para bancos; o STF forma maioria de 6 a 0 pela Lei da Dosimetria; Bolsonaro recebe alta após 16 dias; Copom decide na quarta, com Selic em 13,75%. No mundo, Eisenkot diz a Herzog que formou governo em Israel; o NYT mostra a virada na guerra da Ucrânia; Schumer anuncia aposentadoria; drone houthi atinge a Torre Faisaliah, em Riad; e o Fed deve subir juros. No VC, Google e Monashees escolhem as quatro primeiras startups do Gama Fund, a DigAÍ vence pitch da AWS com a Nvidia e a Totvs compra a 8D Hubify; lá fora, Antidote Health, Vdyne e Trackk captam. Na IA, OpenAI e Anthropic assumem as descobertas que motivaram o alerta da NSA sobre criptografia, Blanche fala da investigação da Nvidia e o AI Day Caldeira mostra ganhos medidos de SLC, Agibank, Itaú e Renner. Na mídia, a Meta derruba 1,536 milhão de contas de menores na Austrália, o NYT revela que US$ 300 mi do acordo do TikTok financiaram projetos de Trump, a Claro desliga a TV por satélite e os microdramas devem faturar US$ 20 bi.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra que atrela gasto à dívida (https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml) (O Globo)
+- Governo deve enviar PEC do ajuste ao Congresso nesta segunda; meta é aprovar antes do Orçamento de 17/12 (https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/) (CNN Brasil)
+- PEC prevê corte de 30% nas emendas e no custeio (https://timesbrasil.com.br/brasil/pec-ajuste-fiscal-gatilho-gastos-divida-publica/) (Times Brasil | CNBC)
+- STF forma maioria de 6 a 0 para manter a Lei da Dosimetria (https://cbn.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml) (CBN)
+- Bolsonaro recebe alta após 16 dias internado (https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml) (g1 / Agência Brasil)
+- Copom e Fed fazem as últimas decisões de juros do ano (https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/) (CNN Brasil)
+- Eisenkot diz que formou governo e vai levá-lo ao Parlamento (https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) (AP / NYT / Times of Israel)
+- A campanha russa para quebrar a vontade da Ucrânia (https://www.nytimes.com/by/constant-meheut) (The New York Times — The World)
+- Schumer não vai disputar a reeleição em 2028 (https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028) (NPR / NYT / AP)
+- Drone houthi atinge a Torre Faisaliah, em Riad (https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower) (Al Jazeera / Reuters)
+
+## Bloco 2 — VC e startups
+- Google e Monashees escolhem as primeiras apostas do Gama Fund (https://pipelinevalor.globo.com/startups/noticia/google-e-monashees-escolhem-primeiras-apostas-conjuntas-em-ia-no-brasil.ghtml) (Pipeline / Valor)
+- DigAÍ vence pitch da AWS com a Nvidia; Totvs compra a 8D Hubify (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Outubro foi o mês mais fraco do VC brasileiro em 13 meses (Sling Hub) (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-outubro-foi-o-mes-mais-fraco-para-venture-capital-brasileiro-no-ano/) (Bloomberg Línea)
+- As 10 maiores rodadas da semana: Antidote Health, Vdyne e outras (https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/) (Crunchbase News)
+- Trackk capta US$ 8 mi para investimento da geração Z na Índia (https://www.business-standard.com/companies/start-ups/trackk-raises-8-million-to-expand-its-investing-platform-for-india-s-gen-z-126120700010_1.html) (Business Standard)
+
+## Bloco 3 — Inteligência artificial
+- Comunicado conjunto de OpenAI e Anthropic sobre avanços em criptografia (https://openai.com/index/joint-statement-recent-advances-cryptography/) (OpenAI / Anthropic)
+- Comunicado de NSA, CISA e ONCD sobre capacidades criptográficas (https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) (CISA)
+- Blanche diz que os EUA investigam a Nvidia "por quem ela é" (https://www.investing.com/news/world-news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-5069656) (Reuters / CNBC)
+- Aviso de atraso do 10-Q da Nvidia (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) (SEC)
+- Renner, Itaú, Agibank e SLC já medem ganhos com IA no AI Day Caldeira (https://www.incc.com.br/2026/12/renner-itau-agibank-e-slc-ja-medem.html) (INCC)
+
+## Bloco 4 — Mídia, software e plataformas
+- Meta: um ano da proibição australiana, 1,536 milhão de contas removidas (https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/) (Meta / Reuters)
+- Governo Trump usou acordo de US$ 300 mi do TikTok em projetos em Washington (https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) (The New York Times / The Verge)
+- Claro vai encerrar a TV via satélite no 1º trimestre de 2027 (https://teletime.com.br/02/12/2026/claro-encerrar-tv-via-satelite-dth/) (Teletime)
+- Microdramas devem faturar US$ 20 bi (https://www.bloomberglinea.com.br/negocios/microdramas-devem-faturar-us-20-bi-com-publico-mundial-viciado-em-doses-rapidas/) (Bloomberg / Media Partners Asia)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;O governo apresenta hoje a segunda rodada do ajuste fiscal, com impacto estimado de R$ 70 bi a R$ 80 bi, gatilho que limita a alta real dos gastos a 2% se a dívida subir, corte de 30% nas emendas e CSLL maior para bancos; o STF forma maioria de 6 a 0 pela Lei da Dosimetria; Bolsonaro recebe alta após 16 dias; Copom decide na quarta, com Selic em 13,75%. No mundo, Eisenkot diz a Herzog que formou governo em Israel; o NYT mostra a virada na guerra da Ucrânia; Schumer anuncia aposentadoria; drone houthi atinge a Torre Faisaliah, em Riad; e o Fed deve subir juros. No VC, Google e Monashees escolhem as quatro primeiras startups do Gama Fund, a DigAÍ vence pitch da AWS com a Nvidia e a Totvs compra a 8D Hubify; lá fora, Antidote Health, Vdyne e Trackk captam. Na IA, OpenAI e Anthropic assumem as descobertas que motivaram o alerta da NSA sobre criptografia, Blanche fala da investigação da Nvidia e o AI Day Caldeira mostra ganhos medidos de SLC, Agibank, Itaú e Renner. Na mídia, a Meta derruba 1,536 milhão de contas de menores na Austrália, o NYT revela que US$ 300 mi do acordo do TikTok financiaram projetos de Trump, a Claro desliga a TV por satélite e os microdramas devem faturar US$ 20 bi.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml"&gt;Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra que atrela gasto à dívida&lt;/a&gt; (O Globo)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/"&gt;Governo deve enviar PEC do ajuste ao Congresso nesta segunda; meta é aprovar antes do Orçamento de 17/12&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://timesbrasil.com.br/brasil/pec-ajuste-fiscal-gatilho-gastos-divida-publica/"&gt;PEC prevê corte de 30% nas emendas e no custeio&lt;/a&gt; (Times Brasil | CNBC)&lt;br/&gt;
+- &lt;a href="https://cbn.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml"&gt;STF forma maioria de 6 a 0 para manter a Lei da Dosimetria&lt;/a&gt; (CBN)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"&gt;Bolsonaro recebe alta após 16 dias internado&lt;/a&gt; (g1 / Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/"&gt;Copom e Fed fazem as últimas decisões de juros do ano&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"&gt;Eisenkot diz que formou governo e vai levá-lo ao Parlamento&lt;/a&gt; (AP / NYT / Times of Israel)&lt;br/&gt;
+- &lt;a href="https://www.nytimes.com/by/constant-meheut"&gt;A campanha russa para quebrar a vontade da Ucrânia&lt;/a&gt; (The New York Times — The World)&lt;br/&gt;
+- &lt;a href="https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"&gt;Schumer não vai disputar a reeleição em 2028&lt;/a&gt; (NPR / NYT / AP)&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"&gt;Drone houthi atinge a Torre Faisaliah, em Riad&lt;/a&gt; (Al Jazeera / Reuters)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/google-e-monashees-escolhem-primeiras-apostas-conjuntas-em-ia-no-brasil.ghtml"&gt;Google e Monashees escolhem as primeiras apostas do Gama Fund&lt;/a&gt; (Pipeline / Valor)&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml"&gt;DigAÍ vence pitch da AWS com a Nvidia; Totvs compra a 8D Hubify&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/startups/rodadas-da-semana-outubro-foi-o-mes-mais-fraco-para-venture-capital-brasileiro-no-ano/"&gt;Outubro foi o mês mais fraco do VC brasileiro em 13 meses (Sling Hub)&lt;/a&gt; (Bloomberg Línea)&lt;br/&gt;
+- &lt;a href="https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"&gt;As 10 maiores rodadas da semana: Antidote Health, Vdyne e outras&lt;/a&gt; (Crunchbase News)&lt;br/&gt;
+- &lt;a href="https://www.business-standard.com/companies/start-ups/trackk-raises-8-million-to-expand-its-investing-platform-for-india-s-gen-z-126120700010_1.html"&gt;Trackk capta US$ 8 mi para investimento da geração Z na Índia&lt;/a&gt; (Business Standard)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography/"&gt;Comunicado conjunto de OpenAI e Anthropic sobre avanços em criptografia&lt;/a&gt; (OpenAI / Anthropic)&lt;br/&gt;
+- &lt;a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"&gt;Comunicado de NSA, CISA e ONCD sobre capacidades criptográficas&lt;/a&gt; (CISA)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/world-news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-5069656"&gt;Blanche diz que os EUA investigam a Nvidia &amp;quot;por quem ela é&amp;quot;&lt;/a&gt; (Reuters / CNBC)&lt;br/&gt;
+- &lt;a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"&gt;Aviso de atraso do 10-Q da Nvidia&lt;/a&gt; (SEC)&lt;br/&gt;
+- &lt;a href="https://www.incc.com.br/2026/12/renner-itau-agibank-e-slc-ja-medem.html"&gt;Renner, Itaú, Agibank e SLC já medem ganhos com IA no AI Day Caldeira&lt;/a&gt; (INCC)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"&gt;Meta: um ano da proibição australiana, 1,536 milhão de contas removidas&lt;/a&gt; (Meta / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"&gt;Governo Trump usou acordo de US$ 300 mi do TikTok em projetos em Washington&lt;/a&gt; (The New York Times / The Verge)&lt;br/&gt;
+- &lt;a href="https://teletime.com.br/02/12/2026/claro-encerrar-tv-via-satelite-dth/"&gt;Claro vai encerrar a TV via satélite no 1º trimestre de 2027&lt;/a&gt; (Teletime)&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/negocios/microdramas-devem-faturar-us-20-bi-com-publico-mundial-viciado-em-doses-rapidas/"&gt;Microdramas devem faturar US$ 20 bi&lt;/a&gt; (Bloomberg / Media Partners Asia)&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-07/entreouvido-por-ai-2026-12-07.mp3" length="42261359" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — segunda-feira, 7 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo apresenta hoje a segunda rodada do ajuste fiscal, com impacto estimado de R$ 70 bi a R$ 80 bi, gatilho que limita a alta real dos gastos a 2% se a dívida subir, corte de 30% nas emendas e CSLL maior para bancos; o STF forma maioria de 6 a 0 pela Lei da Dosimetria; Bolsonaro recebe alta após 16 dias; Copom decide na quarta, com Selic em 13,75%. No mundo, Eisenkot diz a Herzog que formou governo em Israel; o NYT mostra a virada na guerra da Ucrânia; Schumer anuncia aposentadoria; drone houthi atinge a Torre Faisaliah, em Riad; e o Fed deve subir juros. No VC, Google e Monashees escolhem as quatro primeiras startups do Gama Fund, a DigAÍ vence pitch da AWS com a Nvidia e a Totvs compra a 8D Hubify; lá fora, Antidote Health, Vdyne e Trackk captam. Na IA, OpenAI e Anthropic assumem as descobertas que motivaram o alerta da NSA sobre criptografia, Blanche fala da investigação da Nvidia e o AI Day Caldeira mostra ganhos medidos de SLC, Agibank, Itaú e Renner. Na mídia, a Meta derruba 1,536 milhão de contas de menores na Austrália, o NYT revela que US$ 300 mi do acordo do TikTok financiaram projetos de Trump, a Claro desliga a TV por satélite e os microdramas devem faturar US$ 20 bi.
+
+## Bloco 1 — Política, geopolítica e economia
+- Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra que atrela gasto à dívida (https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml) (O Globo)
+- Governo deve enviar PEC do ajuste ao Congresso nesta segunda; meta é aprovar antes do Orçamento de 17/12 (https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/) (CNN Brasil)
+- PEC prevê corte de 30% nas emendas e no custeio (https://timesbrasil.com.br/brasil/pec-ajuste-fiscal-gatilho-gastos-divida-publica/) (Times Brasil | CNBC)
+- STF forma maioria de 6 a 0 para manter a Lei da Dosimetria (https://cbn.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml) (CBN)
+- Bolsonaro recebe alta após 16 dias internado (https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml) (g1 / Agência Brasil)
+- Copom e Fed fazem as últimas decisões de juros do ano (https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/) (CNN Brasil)
+- Eisenkot diz que formou governo e vai levá-lo ao Parlamento (https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) (AP / NYT / Times of Israel)
+- A campanha russa para quebrar a vontade da Ucrânia (https://www.nytimes.com/by/constant-meheut) (The New York Times — The World)
+- Schumer não vai disputar a reeleição em 2028 (https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028) (NPR / NYT / AP)
+- Drone houthi atinge a Torre Faisaliah, em Riad (https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower) (Al Jazeera / Reuters)
+
+## Bloco 2 — VC e startups
+- Google e Monashees escolhem as primeiras apostas do Gama Fund (https://pipelinevalor.globo.com/startups/noticia/google-e-monashees-escolhem-primeiras-apostas-conjuntas-em-ia-no-brasil.ghtml) (Pipeline / Valor)
+- DigAÍ vence pitch da AWS com a Nvidia; Totvs compra a 8D Hubify (https://revistapegn.globo.com/startups/noticia/2026/12/fly-media-capta-r-56-milhoes-kptl-atrai-bid-lab-para-fundo-com-foco-na-amazonia-os-destaques-da-semana.ghtml) (PEGN)
+- Outubro foi o mês mais fraco do VC brasileiro em 13 meses (Sling Hub) (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-outubro-foi-o-mes-mais-fraco-para-venture-capital-brasileiro-no-ano/) (Bloomberg Línea)
+- As 10 maiores rodadas da semana: Antidote Health, Vdyne e outras (https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/) (Crunchbase News)
+- Trackk capta US$ 8 mi para investimento da geração Z na Índia (https://www.business-standard.com/companies/start-ups/trackk-raises-8-million-to-expand-its-investing-platform-for-india-s-gen-z-126120700010_1.html) (Business Standard)
+
+## Bloco 3 — Inteligência artificial
+- Comunicado conjunto de OpenAI e Anthropic sobre avanços em criptografia (https://openai.com/index/joint-statement-recent-advances-cryptography/) (OpenAI / Anthropic)
+- Comunicado de NSA, CISA e ONCD sobre capacidades criptográficas (https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) (CISA)
+- Blanche diz que os EUA investigam a Nvidia "por quem ela é" (https://www.investing.com/news/world-news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-5069656) (Reuters / CNBC)
+- Aviso de atraso do 10-Q da Nvidia (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) (SEC)
+- Renner, Itaú, Agibank e SLC já medem ganhos com IA no AI Day Caldeira (https://www.incc.com.br/2026/12/renner-itau-agibank-e-slc-ja-medem.html) (INCC)
+
+## Bloco 4 — Mídia, software e plataformas
+- Meta: um ano da proibição australiana, 1,536 milhão de contas removidas (https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/) (Meta / Reuters)
+- Governo Trump usou acordo de US$ 300 mi do TikTok em projetos em Washington (https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) (The New York Times / The Verge)
+- Claro vai encerrar a TV via satélite no 1º trimestre de 2027 (https://teletime.com.br/02/12/2026/claro-encerrar-tv-via-satelite-dth/) (Teletime)
+- Microdramas devem faturar US$ 20 bi (https://www.bloomberglinea.com.br/negocios/microdramas-devem-faturar-us-20-bi-com-publico-mundial-viciado-em-doses-rapidas/) (Bloomberg / Media Partners Asia)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:21</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — domingo, 6 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
