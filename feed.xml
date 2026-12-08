@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 08:05:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:28:46 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,142 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — terça-feira, 8 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-08:entreouvido-por-ai/ep-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo detalha a segunda rodada do ajuste fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real para os gastos quando a dívida subir e corte de 30% em emendas, fundos eleitoral e partidário e custeio; economistas veem avanço insuficiente e o Ibovespa cai 0,83%. Copom deve manter a Selic em 13,75% na superquarta, com o Fed devendo subir juros. Relatório da PF no caso Master omitiu voto de Moraes favorável a Vorcaro; Valdemar vai a Miami encontrar Eduardo Bolsonaro; Anvisa afasta diretor; Mubadala sobe OPA pela Kepler Weber; apagão em SP e recorde do Pix. No mundo, Eisenkot corre para ampliar a coalizão em Israel, Zelensky alerta para ataques híbridos em Londres e Tesla e SpaceX desistem da fusão. No VC, a Rivio passa de R$ 1 bi de avaliação, AmFi, Justoken e trii captam; lá fora, Viktor, DatologyAI e Method Security. Na IA, a NSA estuda restrições à criptografia com IA, Amodei fala em pausa só com a China, o advogado da Nvidia contradiz Huang, e Jabuti AGI, Casas Bahia e Riachuelo mostram ganhos medidos. Na mídia, o NYT compra o Letterboxd por US$ 330 mi, a Globo vende cotas da Copa feminina, a Hapvida lança o Hapvida Ads, o Drake reúne 19 milhões no Fortnite e Bezos e Saverin recebem aval no Liverpool.
+
+## Bloco 1 — Política, geopolítica e economia
+- Pacote fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real, corte de 30% em emendas, fundos eleitoral/partidário e custeio (https://www.cnnbrasil.com.br/economia/money/macroeconomia/segunda-rodada-do-ajuste-fiscal-tera-impacto-de-r-1004-bilhoes-em-2027/) (CNN Brasil)
+- Economistas: pacote avança, mas não estabiliza a dívida; Ibovespa -0,83% (https://www1.folha.uol.com.br/mercado/2026/12/pacote-sinaliza-ajuste-mas-nao-corrige-desequilibrio-das-contas-avaliam-economistas.shtml) (Folha / Brazil Journal / the news)
+- Copom deve manter Selic em 13,75% na quarta (9); Focus eleva IPCA 2027 a 5,32%; Fed deve subir 0,25 (https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml) (Folha)
+- Caso Master: relatório da PF deixou de fora voto de Moraes favorável a Vorcaro; Fachin dá 10 dias (https://timesbrasil.com.br/brasil/caso-master-relatorio-da-pf-deixou-de-fora-voto-de-moraes-favoravel-aos-interesses-de-vorcaro/) (Times Brasil / Folha)
+- Valdemar viaja a Miami para encontrar Eduardo Bolsonaro e apaziguar crise no PL (https://www.infomoney.com.br/politica/valdemar-viaja-aos-eua-para-encontrar-eduardo-bolsonaro-e-apaziguar-crise-no-pl/) (O Globo / InfoMoney)
+- Anvisa afasta diretor de fiscalização investigado pela PF no caso das canetas GLP-1 (https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas) (Agência Brasil)
+- Mubadala eleva OPA pela Kepler Weber a R$ 8 por ação; leilão em 17/12 (https://oglobo.globo.com/blogs/capital/post/2026/12/fundo-ligado-ao-mubadala-sobe-oferta-pela-kepler-em-meio-a-questionamentos-da-cvm.ghtml) (O Globo / Brazil Journal)
+- Chuva e vento deixam mais de 853 mil clientes da Enel sem luz na Grande SP (https://www.infomoney.com.br/brasil/grande-sp-tem-alerta-para-vento-forte-e-chuva-ao-menos-850-mil-casas-estao-sem-luz/) (InfoMoney)
+- Pix bate recorde: 330,5 milhões de transações em um dia (https://www.cnnbrasil.com.br/economia/money/macroeconomia/pix-bate-recorde-diario-com-3305-milhoes-de-transacoes/) (CNN Brasil / Estadão Conteúdo)
+- Eisenkot tenta ampliar coalizão; voto de confiança até 14/12 (https://www.bbc.com/news/articles/cmp3e89w1k08o) (BBC / NYT)
+- Zelensky em Londres alerta para ataques híbridos russos; Reino Unido enviará mísseis de longo alcance (https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems) (Al Jazeera / AP)
+- Tesla e SpaceX encerram negociações de fusão; Tesla cai 11,8% (https://www.bbc.com/news/articles/cmq5v9qpz638o) (BBC / Reuters / NYT)
+
+## Bloco 2 — VC e startups
+- Rivio passa de R$ 1 bi de avaliação e contrata ex-CTO da Wildlife (https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/) (Bloomberg Línea)
+- AmFi recebe Série A coliderada por Bradesco e Volpe (https://valor.globo.com/financas/noticia/2026/12/03/bradesco-e-volpe-apostam-na-tokenizao-com-investimento-na-amfi.ghtml) (Valor / Let's Money)
+- Justoken capta US$ 10 mi com Ripple e Vox Capital (https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml) (Pipeline / Valor)
+- trii capta R$ 50 mi em Série A liderada pela L4 (https://www.dealflowbrasil.com.br/noticia/l4-lidera-rodada-de-r-50m-na-plataforma-de-investimentos-trii) (Dealflow Brasil)
+- Viktor capta US$ 100 mi a US$ 2 bi de avaliação (https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/) (SiliconANGLE)
+- DatologyAI levanta US$ 100 mi a US$ 1 bi (https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305) (Reuters)
+- Method Security capta US$ 140 mi a US$ 1,4 bi (https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/) (SecurityWeek)
+
+## Bloco 3 — Inteligência artificial
+- NSA estuda restrições a trabalho de criptografia com IA (https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) (Reuters / CNBC)
+- Amodei: EUA só devem pausar a IA se a China também pausar (https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329) (Reuters)
+- Advogado da Nvidia contradiz Huang e governo sobre bloqueio da Megaspeed (https://www.politico.com/news/2026/12/07/nvidia-lawyer-disputes-commerce-doj-account-of-when-it-cut-off-megaspeed-01196749) (Reuters / Politico)
+- Agentes da Jabuti AGI elevam recuperação de dívidas de grande banco a 48% (https://tiinside.com.br/04/12/2026/agentes-de-ia-elevam-para-48-a-recuperacao-de-dividas-acima-da-media-historica-de-44/) (TI Inside)
+- Casas Bahia: crédito chega a 25% das vendas por IA conversacional (https://www.ecommercebrasil.com.br/noticias/credito-sai-de-11-para-25-das-vendas-com-ia-conversacional-na-casas-bahia) (E-Commerce Brasil)
+- Riachuelo resolve 84% das demandas no WhatsApp com IA agêntica da Genesys (https://agentrix.com.br/artigo/riachuelo-adota-ia-agentica-genesys) (Agentrix)
+
+## Bloco 4 — Mídia, software e plataformas
+- New York Times compra o Letterboxd por US$ 330 mi (https://www.nytco.com/press/letterboxd/) (NYT Co. / g1 / Tiny)
+- Globo: cotas da Copa feminina acima de R$ 150 mi; Michelob Ultra, Omo e Bradesco (https://www.meioemensagem.com.br/midia/globo-confirma-michelob-ultra-e-omo-na-copa-feminina-de-2027) (Meio &amp; Mensagem)
+- Hapvida lança o Hapvida Ads, com meta de 3 mil telas (https://www.meioemensagem.com.br/midia/como-funciona-o-novo-negocio-de-midia-da-hapvida) (Meio &amp; Mensagem)
+- Show do Drake no Fortnite reúne 19 milhões (https://www.morningbrew.com/stories/virtual-drake-sets-a-musical-metaverse-record) (Morning Brew / the news)
+- Consórcio com Bezos e Saverin recebe aval para comprar fatia do Liverpool (https://deadline.com/2026/12/liverpool-fc-deal-close-jeff-bezos-eduardo-saverin-1237030021/) (Deadline)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;O governo detalha a segunda rodada do ajuste fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real para os gastos quando a dívida subir e corte de 30% em emendas, fundos eleitoral e partidário e custeio; economistas veem avanço insuficiente e o Ibovespa cai 0,83%. Copom deve manter a Selic em 13,75% na superquarta, com o Fed devendo subir juros. Relatório da PF no caso Master omitiu voto de Moraes favorável a Vorcaro; Valdemar vai a Miami encontrar Eduardo Bolsonaro; Anvisa afasta diretor; Mubadala sobe OPA pela Kepler Weber; apagão em SP e recorde do Pix. No mundo, Eisenkot corre para ampliar a coalizão em Israel, Zelensky alerta para ataques híbridos em Londres e Tesla e SpaceX desistem da fusão. No VC, a Rivio passa de R$ 1 bi de avaliação, AmFi, Justoken e trii captam; lá fora, Viktor, DatologyAI e Method Security. Na IA, a NSA estuda restrições à criptografia com IA, Amodei fala em pausa só com a China, o advogado da Nvidia contradiz Huang, e Jabuti AGI, Casas Bahia e Riachuelo mostram ganhos medidos. Na mídia, o NYT compra o Letterboxd por US$ 330 mi, a Globo vende cotas da Copa feminina, a Hapvida lança o Hapvida Ads, o Drake reúne 19 milhões no Fortnite e Bezos e Saverin recebem aval no Liverpool.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/segunda-rodada-do-ajuste-fiscal-tera-impacto-de-r-1004-bilhoes-em-2027/"&gt;Pacote fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real, corte de 30% em emendas, fundos eleitoral/partidário e custeio&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/pacote-sinaliza-ajuste-mas-nao-corrige-desequilibrio-das-contas-avaliam-economistas.shtml"&gt;Economistas: pacote avança, mas não estabiliza a dívida; Ibovespa -0,83%&lt;/a&gt; (Folha / Brazil Journal / the news)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml"&gt;Copom deve manter Selic em 13,75% na quarta (9); Focus eleva IPCA 2027 a 5,32%; Fed deve subir 0,25&lt;/a&gt; (Folha)&lt;br/&gt;
+- &lt;a href="https://timesbrasil.com.br/brasil/caso-master-relatorio-da-pf-deixou-de-fora-voto-de-moraes-favoravel-aos-interesses-de-vorcaro/"&gt;Caso Master: relatório da PF deixou de fora voto de Moraes favorável a Vorcaro; Fachin dá 10 dias&lt;/a&gt; (Times Brasil / Folha)&lt;br/&gt;
+- &lt;a href="https://www.infomoney.com.br/politica/valdemar-viaja-aos-eua-para-encontrar-eduardo-bolsonaro-e-apaziguar-crise-no-pl/"&gt;Valdemar viaja a Miami para encontrar Eduardo Bolsonaro e apaziguar crise no PL&lt;/a&gt; (O Globo / InfoMoney)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas"&gt;Anvisa afasta diretor de fiscalização investigado pela PF no caso das canetas GLP-1&lt;/a&gt; (Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/blogs/capital/post/2026/12/fundo-ligado-ao-mubadala-sobe-oferta-pela-kepler-em-meio-a-questionamentos-da-cvm.ghtml"&gt;Mubadala eleva OPA pela Kepler Weber a R$ 8 por ação; leilão em 17/12&lt;/a&gt; (O Globo / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.infomoney.com.br/brasil/grande-sp-tem-alerta-para-vento-forte-e-chuva-ao-menos-850-mil-casas-estao-sem-luz/"&gt;Chuva e vento deixam mais de 853 mil clientes da Enel sem luz na Grande SP&lt;/a&gt; (InfoMoney)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/pix-bate-recorde-diario-com-3305-milhoes-de-transacoes/"&gt;Pix bate recorde: 330,5 milhões de transações em um dia&lt;/a&gt; (CNN Brasil / Estadão Conteúdo)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cmp3e89w1k08o"&gt;Eisenkot tenta ampliar coalizão; voto de confiança até 14/12&lt;/a&gt; (BBC / NYT)&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"&gt;Zelensky em Londres alerta para ataques híbridos russos; Reino Unido enviará mísseis de longo alcance&lt;/a&gt; (Al Jazeera / AP)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cmq5v9qpz638o"&gt;Tesla e SpaceX encerram negociações de fusão; Tesla cai 11,8%&lt;/a&gt; (BBC / Reuters / NYT)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/"&gt;Rivio passa de R$ 1 bi de avaliação e contrata ex-CTO da Wildlife&lt;/a&gt; (Bloomberg Línea)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/financas/noticia/2026/12/03/bradesco-e-volpe-apostam-na-tokenizao-com-investimento-na-amfi.ghtml"&gt;AmFi recebe Série A coliderada por Bradesco e Volpe&lt;/a&gt; (Valor / Let&amp;#x27;s Money)&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml"&gt;Justoken capta US$ 10 mi com Ripple e Vox Capital&lt;/a&gt; (Pipeline / Valor)&lt;br/&gt;
+- &lt;a href="https://www.dealflowbrasil.com.br/noticia/l4-lidera-rodada-de-r-50m-na-plataforma-de-investimentos-trii"&gt;trii capta R$ 50 mi em Série A liderada pela L4&lt;/a&gt; (Dealflow Brasil)&lt;br/&gt;
+- &lt;a href="https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/"&gt;Viktor capta US$ 100 mi a US$ 2 bi de avaliação&lt;/a&gt; (SiliconANGLE)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"&gt;DatologyAI levanta US$ 100 mi a US$ 1 bi&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"&gt;Method Security capta US$ 140 mi a US$ 1,4 bi&lt;/a&gt; (SecurityWeek)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"&gt;NSA estuda restrições a trabalho de criptografia com IA&lt;/a&gt; (Reuters / CNBC)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329"&gt;Amodei: EUA só devem pausar a IA se a China também pausar&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.politico.com/news/2026/12/07/nvidia-lawyer-disputes-commerce-doj-account-of-when-it-cut-off-megaspeed-01196749"&gt;Advogado da Nvidia contradiz Huang e governo sobre bloqueio da Megaspeed&lt;/a&gt; (Reuters / Politico)&lt;br/&gt;
+- &lt;a href="https://tiinside.com.br/04/12/2026/agentes-de-ia-elevam-para-48-a-recuperacao-de-dividas-acima-da-media-historica-de-44/"&gt;Agentes da Jabuti AGI elevam recuperação de dívidas de grande banco a 48%&lt;/a&gt; (TI Inside)&lt;br/&gt;
+- &lt;a href="https://www.ecommercebrasil.com.br/noticias/credito-sai-de-11-para-25-das-vendas-com-ia-conversacional-na-casas-bahia"&gt;Casas Bahia: crédito chega a 25% das vendas por IA conversacional&lt;/a&gt; (E-Commerce Brasil)&lt;br/&gt;
+- &lt;a href="https://agentrix.com.br/artigo/riachuelo-adota-ia-agentica-genesys"&gt;Riachuelo resolve 84% das demandas no WhatsApp com IA agêntica da Genesys&lt;/a&gt; (Agentrix)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.nytco.com/press/letterboxd/"&gt;New York Times compra o Letterboxd por US$ 330 mi&lt;/a&gt; (NYT Co. / g1 / Tiny)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/globo-confirma-michelob-ultra-e-omo-na-copa-feminina-de-2027"&gt;Globo: cotas da Copa feminina acima de R$ 150 mi; Michelob Ultra, Omo e Bradesco&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/como-funciona-o-novo-negocio-de-midia-da-hapvida"&gt;Hapvida lança o Hapvida Ads, com meta de 3 mil telas&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.morningbrew.com/stories/virtual-drake-sets-a-musical-metaverse-record"&gt;Show do Drake no Fortnite reúne 19 milhões&lt;/a&gt; (Morning Brew / the news)&lt;br/&gt;
+- &lt;a href="https://deadline.com/2026/12/liverpool-fc-deal-close-jeff-bezos-eduardo-saverin-1237030021/"&gt;Consórcio com Bezos e Saverin recebe aval para comprar fatia do Liverpool&lt;/a&gt; (Deadline)&lt;/p&gt;
+&lt;p&gt;Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-08/entreouvido-por-ai-2026-12-08.mp3" length="43562883" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — terça-feira, 8 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+O governo detalha a segunda rodada do ajuste fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real para os gastos quando a dívida subir e corte de 30% em emendas, fundos eleitoral e partidário e custeio; economistas veem avanço insuficiente e o Ibovespa cai 0,83%. Copom deve manter a Selic em 13,75% na superquarta, com o Fed devendo subir juros. Relatório da PF no caso Master omitiu voto de Moraes favorável a Vorcaro; Valdemar vai a Miami encontrar Eduardo Bolsonaro; Anvisa afasta diretor; Mubadala sobe OPA pela Kepler Weber; apagão em SP e recorde do Pix. No mundo, Eisenkot corre para ampliar a coalizão em Israel, Zelensky alerta para ataques híbridos em Londres e Tesla e SpaceX desistem da fusão. No VC, a Rivio passa de R$ 1 bi de avaliação, AmFi, Justoken e trii captam; lá fora, Viktor, DatologyAI e Method Security. Na IA, a NSA estuda restrições à criptografia com IA, Amodei fala em pausa só com a China, o advogado da Nvidia contradiz Huang, e Jabuti AGI, Casas Bahia e Riachuelo mostram ganhos medidos. Na mídia, o NYT compra o Letterboxd por US$ 330 mi, a Globo vende cotas da Copa feminina, a Hapvida lança o Hapvida Ads, o Drake reúne 19 milhões no Fortnite e Bezos e Saverin recebem aval no Liverpool.
+
+## Bloco 1 — Política, geopolítica e economia
+- Pacote fiscal: R$ 100,4 bi em 2027, gatilho de 1,8% real, corte de 30% em emendas, fundos eleitoral/partidário e custeio (https://www.cnnbrasil.com.br/economia/money/macroeconomia/segunda-rodada-do-ajuste-fiscal-tera-impacto-de-r-1004-bilhoes-em-2027/) (CNN Brasil)
+- Economistas: pacote avança, mas não estabiliza a dívida; Ibovespa -0,83% (https://www1.folha.uol.com.br/mercado/2026/12/pacote-sinaliza-ajuste-mas-nao-corrige-desequilibrio-das-contas-avaliam-economistas.shtml) (Folha / Brazil Journal / the news)
+- Copom deve manter Selic em 13,75% na quarta (9); Focus eleva IPCA 2027 a 5,32%; Fed deve subir 0,25 (https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml) (Folha)
+- Caso Master: relatório da PF deixou de fora voto de Moraes favorável a Vorcaro; Fachin dá 10 dias (https://timesbrasil.com.br/brasil/caso-master-relatorio-da-pf-deixou-de-fora-voto-de-moraes-favoravel-aos-interesses-de-vorcaro/) (Times Brasil / Folha)
+- Valdemar viaja a Miami para encontrar Eduardo Bolsonaro e apaziguar crise no PL (https://www.infomoney.com.br/politica/valdemar-viaja-aos-eua-para-encontrar-eduardo-bolsonaro-e-apaziguar-crise-no-pl/) (O Globo / InfoMoney)
+- Anvisa afasta diretor de fiscalização investigado pela PF no caso das canetas GLP-1 (https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas) (Agência Brasil)
+- Mubadala eleva OPA pela Kepler Weber a R$ 8 por ação; leilão em 17/12 (https://oglobo.globo.com/blogs/capital/post/2026/12/fundo-ligado-ao-mubadala-sobe-oferta-pela-kepler-em-meio-a-questionamentos-da-cvm.ghtml) (O Globo / Brazil Journal)
+- Chuva e vento deixam mais de 853 mil clientes da Enel sem luz na Grande SP (https://www.infomoney.com.br/brasil/grande-sp-tem-alerta-para-vento-forte-e-chuva-ao-menos-850-mil-casas-estao-sem-luz/) (InfoMoney)
+- Pix bate recorde: 330,5 milhões de transações em um dia (https://www.cnnbrasil.com.br/economia/money/macroeconomia/pix-bate-recorde-diario-com-3305-milhoes-de-transacoes/) (CNN Brasil / Estadão Conteúdo)
+- Eisenkot tenta ampliar coalizão; voto de confiança até 14/12 (https://www.bbc.com/news/articles/cmp3e89w1k08o) (BBC / NYT)
+- Zelensky em Londres alerta para ataques híbridos russos; Reino Unido enviará mísseis de longo alcance (https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems) (Al Jazeera / AP)
+- Tesla e SpaceX encerram negociações de fusão; Tesla cai 11,8% (https://www.bbc.com/news/articles/cmq5v9qpz638o) (BBC / Reuters / NYT)
+
+## Bloco 2 — VC e startups
+- Rivio passa de R$ 1 bi de avaliação e contrata ex-CTO da Wildlife (https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/) (Bloomberg Línea)
+- AmFi recebe Série A coliderada por Bradesco e Volpe (https://valor.globo.com/financas/noticia/2026/12/03/bradesco-e-volpe-apostam-na-tokenizao-com-investimento-na-amfi.ghtml) (Valor / Let's Money)
+- Justoken capta US$ 10 mi com Ripple e Vox Capital (https://pipelinevalor.globo.com/startups/noticia/justoken-capta-com-ripple-e-bb-para-tokenizacao-de-commodities.ghtml) (Pipeline / Valor)
+- trii capta R$ 50 mi em Série A liderada pela L4 (https://www.dealflowbrasil.com.br/noticia/l4-lidera-rodada-de-r-50m-na-plataforma-de-investimentos-trii) (Dealflow Brasil)
+- Viktor capta US$ 100 mi a US$ 2 bi de avaliação (https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/) (SiliconANGLE)
+- DatologyAI levanta US$ 100 mi a US$ 1 bi (https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305) (Reuters)
+- Method Security capta US$ 140 mi a US$ 1,4 bi (https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/) (SecurityWeek)
+
+## Bloco 3 — Inteligência artificial
+- NSA estuda restrições a trabalho de criptografia com IA (https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) (Reuters / CNBC)
+- Amodei: EUA só devem pausar a IA se a China também pausar (https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329) (Reuters)
+- Advogado da Nvidia contradiz Huang e governo sobre bloqueio da Megaspeed (https://www.politico.com/news/2026/12/07/nvidia-lawyer-disputes-commerce-doj-account-of-when-it-cut-off-megaspeed-01196749) (Reuters / Politico)
+- Agentes da Jabuti AGI elevam recuperação de dívidas de grande banco a 48% (https://tiinside.com.br/04/12/2026/agentes-de-ia-elevam-para-48-a-recuperacao-de-dividas-acima-da-media-historica-de-44/) (TI Inside)
+- Casas Bahia: crédito chega a 25% das vendas por IA conversacional (https://www.ecommercebrasil.com.br/noticias/credito-sai-de-11-para-25-das-vendas-com-ia-conversacional-na-casas-bahia) (E-Commerce Brasil)
+- Riachuelo resolve 84% das demandas no WhatsApp com IA agêntica da Genesys (https://agentrix.com.br/artigo/riachuelo-adota-ia-agentica-genesys) (Agentrix)
+
+## Bloco 4 — Mídia, software e plataformas
+- New York Times compra o Letterboxd por US$ 330 mi (https://www.nytco.com/press/letterboxd/) (NYT Co. / g1 / Tiny)
+- Globo: cotas da Copa feminina acima de R$ 150 mi; Michelob Ultra, Omo e Bradesco (https://www.meioemensagem.com.br/midia/globo-confirma-michelob-ultra-e-omo-na-copa-feminina-de-2027) (Meio &amp; Mensagem)
+- Hapvida lança o Hapvida Ads, com meta de 3 mil telas (https://www.meioemensagem.com.br/midia/como-funciona-o-novo-negocio-de-midia-da-hapvida) (Meio &amp; Mensagem)
+- Show do Drake no Fortnite reúne 19 milhões (https://www.morningbrew.com/stories/virtual-drake-sets-a-musical-metaverse-record) (Morning Brew / the news)
+- Consórcio com Bezos e Saverin recebe aval para comprar fatia do Liverpool (https://deadline.com/2026/12/liverpool-fc-deal-close-jeff-bezos-eduardo-saverin-1237030021/) (Deadline)
+
+Roteiro e narração gerados com IA a partir de fontes abertas e newsletters. Links das matérias originais acima.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:15</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — segunda-feira, 7 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
