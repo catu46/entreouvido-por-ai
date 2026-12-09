@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 08:28:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:21:46 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,119 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — quarta-feira, 9 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-09:entreouvido-por-ai/ep-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Superquarta: o Copom deve manter a Selic em 13,75% e o Fed deve subir os juros, depois de Trump escrever direto aos diretores do banco central americano. O pacote fiscal começa a ser votado, com uma Cide de 5% sobre a receita das big techs, e o Senado discute a alíquota da CBS. A AfD assume o primeiro governo estadual da extrema direita na Alemanha desde a Segunda Guerra. No VC, a Mottu vira unicórnio com o Uber; Blue Origin e A24 captam. Na IA, NSA, Microsoft pedindo lei e a denúncia da Megaspeed, mais o caso medido da Bradesco Seguros. Na mídia, o fim do Extra, os Batista no rádio, o fim da Vevo, a projeção da Madison &amp; Wall e os Agentes Patrocinados do ChatGPT.
+
+## Bloco 1 — Política, geopolítica e economia
+- Copom deve manter Selic em 13,75% hoje; 115 instituições esperam estabilidade; Focus IPCA 2027 5,32%, PIB 0,71% (https://oglobo.globo.com/economia/financas/noticia/2026/12/09/mesmo-com-novo-pacote-fiscal-bc-deve-manter-hoje-selic-em-1375percent.ghtml) (O Globo / Valor Pro / Bora Investir)
+- PL do pacote fiscal votado hoje na Câmara (relator Cajado); PEC no Senado nesta semana (Camilo Santana) (https://www.poder360.com.br/poder-congresso/pl-do-pacote-fiscal-sera-votado-na-4a-e-pec-nesta-semana-diz-motta/) (Poder360)
+- PL cria Cide de 5% sobre receita bruta de big techs no Brasil; R$ 7 bi em 2027 (https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-imposto-de-5-sobre-a-receita-de-big-techs-no-brasil/) (CNN Brasil)
+- CBS: governo defende 11,3% e rejeita adiar; Braga apresenta proposta hoje; Senado decide até 15/12 (https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml) (Folha / Brazil Journal)
+- UE adia para hoje decisão sobre frango e mel do Brasil (https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml) (g1)
+- BYD deve assinar protocolo para fábrica de baterias de R$ 11,4 bi em MG (https://economia.uol.com.br/noticias/reuters/2026/12/07/byd-assinara-protocolo-de-intencoes-para-fabrica-de-baterias-em-minas-gerais-diz-futuro-secretario.htm) (Reuters / UOL)
+- Homem ameaça explodir carro em frente ao Itamaraty e se entrega após negociação (https://www.cnnbrasil.com.br/politica/pm-interdita-via-em-frente-ao-itamaraty-apos-homem-ameacar-explodir-carro/) (CNN Brasil)
+- Cientistas mapeiam em Abrolhos a maior floresta marinha tropical do mundo (14,5 mil km²) (https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cientistas-brasileiros-descobrem-na-regiao-de-abrolhos-a-maior-floresta-marinha-tropical-do-mundo.ghtml) (g1 / Jornal Nacional)
+- Trump escreveu direto aos diretores do Fed pedindo juros menores; Fed deve subir 0,25 hoje (https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html) (NYT / CNBC / AP)
+- AfD assume governo da Saxônia-Anhalt, primeiro da extrema direita desde a 2ª Guerra (https://www.bbc.com/news/articles/cj5y177legd0o) (Reuters / BBC)
+- Ocasio-Cortez vai disputar o Senado por NY e abre mão da corrida presidencial de 2028 (https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297) (NBC / NPR)
+
+## Bloco 2 — VC e startups
+- Mottu vira unicórnio: US$ 125 mi liderados pelo Uber, avaliação de US$ 1,2 bi (https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/) (TechCrunch / Brazil Journal)
+- KHAL capta R$ 10 mi (big_bets, Vivo Ventures); ozav levanta R$ 18 mi pré-semente (SaaSholic) (https://vcbrazil.com/2026/12/brazil-vc-deals-nov-30-dec-6-2026-ozav-agent-shop-khal/) (VC Brazil)
+- Blue Origin capta mais de US$ 10 bi a mais de US$ 140 bi de avaliação (https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a) (Blue Origin / CNBC)
+- A24 capta US$ 400 mi liderados pela XN e passa a valer US$ 5 bi (https://variety.com/2026/film/news/a24-raises-400-million-studio-valued-5-billion-1236967541/) (Variety / LA Times / tns business)
+
+## Bloco 3 — Inteligência artificial
+- NSA diz colaborar com empresas de IA contra espiões e nega frear a tecnologia (https://ca.finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647041.html) (Reuters / NYT)
+- Brad Smith, da Microsoft: IA 'escapando do controle'; pede lei de segurança no 1º semestre de 2027 (https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC / Guardian)
+- EUA denunciam empresário chinês por desviar servidores com chips Nvidia via Megaspeed (https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) (Departamento de Justiça / Reuters)
+- Bradesco Seguros corta reclamações em mais de 30% e economiza US$ 3,6 mi/ano com IA no atendimento (https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/bradesco-seguros-reclamacoes-economia-ia-atendimento/) (Times Brasil)
+
+## Bloco 4 — Mídia, software e plataformas
+- Globo encerra o jornal Extra após 28 anos; última edição em 13/12; mais de 50 demitidos (https://www.metropoles.com/colunas/lucas-pasin/grupo-globo-confirma-fim-do-extra-e-cortes-no-jornal-o-globo) (Metrópoles / Brazil Journal)
+- Irmãos Batista compram 49,71% da rede de rádios TMC, de João Camargo (https://www.poder360.com.br/poder-midia/irmaos-batistas-compram-4971-da-rede-de-radios-tmc/) (Poder360 / Brazil Journal)
+- Vevo encerra operações após 17 anos; Sony e Universal assumem (https://billboard.com.br/vevo-encerra-atividades-17-anos/) (Billboard Brasil)
+- Madison &amp; Wall: receita publicitária no Brasil chega a R$ 113 bi em 2026 (+11%), desacelera em 2027 (https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi) (Meio &amp; Mensagem)
+- ChatGPT testa Agentes Patrocinados com 7 marcas no Brasil (https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil) (Meio &amp; Mensagem)</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Superquarta: o Copom deve manter a Selic em 13,75% e o Fed deve subir os juros, depois de Trump escrever direto aos diretores do banco central americano. O pacote fiscal começa a ser votado, com uma Cide de 5% sobre a receita das big techs, e o Senado discute a alíquota da CBS. A AfD assume o primeiro governo estadual da extrema direita na Alemanha desde a Segunda Guerra. No VC, a Mottu vira unicórnio com o Uber; Blue Origin e A24 captam. Na IA, NSA, Microsoft pedindo lei e a denúncia da Megaspeed, mais o caso medido da Bradesco Seguros. Na mídia, o fim do Extra, os Batista no rádio, o fim da Vevo, a projeção da Madison &amp;amp; Wall e os Agentes Patrocinados do ChatGPT.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/financas/noticia/2026/12/09/mesmo-com-novo-pacote-fiscal-bc-deve-manter-hoje-selic-em-1375percent.ghtml"&gt;Copom deve manter Selic em 13,75% hoje; 115 instituições esperam estabilidade; Focus IPCA 2027 5,32%, PIB 0,71%&lt;/a&gt; (O Globo / Valor Pro / Bora Investir)&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-congresso/pl-do-pacote-fiscal-sera-votado-na-4a-e-pec-nesta-semana-diz-motta/"&gt;PL do pacote fiscal votado hoje na Câmara (relator Cajado); PEC no Senado nesta semana (Camilo Santana)&lt;/a&gt; (Poder360)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-imposto-de-5-sobre-a-receita-de-big-techs-no-brasil/"&gt;PL cria Cide de 5% sobre receita bruta de big techs no Brasil; R$ 7 bi em 2027&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml"&gt;CBS: governo defende 11,3% e rejeita adiar; Braga apresenta proposta hoje; Senado decide até 15/12&lt;/a&gt; (Folha / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml"&gt;UE adia para hoje decisão sobre frango e mel do Brasil&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://economia.uol.com.br/noticias/reuters/2026/12/07/byd-assinara-protocolo-de-intencoes-para-fabrica-de-baterias-em-minas-gerais-diz-futuro-secretario.htm"&gt;BYD deve assinar protocolo para fábrica de baterias de R$ 11,4 bi em MG&lt;/a&gt; (Reuters / UOL)&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/politica/pm-interdita-via-em-frente-ao-itamaraty-apos-homem-ameacar-explodir-carro/"&gt;Homem ameaça explodir carro em frente ao Itamaraty e se entrega após negociação&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cientistas-brasileiros-descobrem-na-regiao-de-abrolhos-a-maior-floresta-marinha-tropical-do-mundo.ghtml"&gt;Cientistas mapeiam em Abrolhos a maior floresta marinha tropical do mundo (14,5 mil km²)&lt;/a&gt; (g1 / Jornal Nacional)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"&gt;Trump escreveu direto aos diretores do Fed pedindo juros menores; Fed deve subir 0,25 hoje&lt;/a&gt; (NYT / CNBC / AP)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cj5y177legd0o"&gt;AfD assume governo da Saxônia-Anhalt, primeiro da extrema direita desde a 2ª Guerra&lt;/a&gt; (Reuters / BBC)&lt;br/&gt;
+- &lt;a href="https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297"&gt;Ocasio-Cortez vai disputar o Senado por NY e abre mão da corrida presidencial de 2028&lt;/a&gt; (NBC / NPR)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"&gt;Mottu vira unicórnio: US$ 125 mi liderados pelo Uber, avaliação de US$ 1,2 bi&lt;/a&gt; (TechCrunch / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://vcbrazil.com/2026/12/brazil-vc-deals-nov-30-dec-6-2026-ozav-agent-shop-khal/"&gt;KHAL capta R$ 10 mi (big_bets, Vivo Ventures); ozav levanta R$ 18 mi pré-semente (SaaSholic)&lt;/a&gt; (VC Brazil)&lt;br/&gt;
+- &lt;a href="https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"&gt;Blue Origin capta mais de US$ 10 bi a mais de US$ 140 bi de avaliação&lt;/a&gt; (Blue Origin / CNBC)&lt;br/&gt;
+- &lt;a href="https://variety.com/2026/film/news/a24-raises-400-million-studio-valued-5-billion-1236967541/"&gt;A24 capta US$ 400 mi liderados pela XN e passa a valer US$ 5 bi&lt;/a&gt; (Variety / LA Times / tns business)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://ca.finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647041.html"&gt;NSA diz colaborar com empresas de IA contra espiões e nega frear a tecnologia&lt;/a&gt; (Reuters / NYT)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"&gt;Brad Smith, da Microsoft: IA &amp;#x27;escapando do controle&amp;#x27;; pede lei de segurança no 1º semestre de 2027&lt;/a&gt; (CNBC / Guardian)&lt;br/&gt;
+- &lt;a href="https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"&gt;EUA denunciam empresário chinês por desviar servidores com chips Nvidia via Megaspeed&lt;/a&gt; (Departamento de Justiça / Reuters)&lt;br/&gt;
+- &lt;a href="https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/bradesco-seguros-reclamacoes-economia-ia-atendimento/"&gt;Bradesco Seguros corta reclamações em mais de 30% e economiza US$ 3,6 mi/ano com IA no atendimento&lt;/a&gt; (Times Brasil)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.metropoles.com/colunas/lucas-pasin/grupo-globo-confirma-fim-do-extra-e-cortes-no-jornal-o-globo"&gt;Globo encerra o jornal Extra após 28 anos; última edição em 13/12; mais de 50 demitidos&lt;/a&gt; (Metrópoles / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-midia/irmaos-batistas-compram-4971-da-rede-de-radios-tmc/"&gt;Irmãos Batista compram 49,71% da rede de rádios TMC, de João Camargo&lt;/a&gt; (Poder360 / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://billboard.com.br/vevo-encerra-atividades-17-anos/"&gt;Vevo encerra operações após 17 anos; Sony e Universal assumem&lt;/a&gt; (Billboard Brasil)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi"&gt;Madison &amp;amp; Wall: receita publicitária no Brasil chega a R$ 113 bi em 2026 (+11%), desacelera em 2027&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;br/&gt;
+- &lt;a href="https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil"&gt;ChatGPT testa Agentes Patrocinados com 7 marcas no Brasil&lt;/a&gt; (Meio &amp;amp; Mensagem)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-09/entreouvido-por-ai-2026-12-09.mp3" length="43490159" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — quarta-feira, 9 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Superquarta: o Copom deve manter a Selic em 13,75% e o Fed deve subir os juros, depois de Trump escrever direto aos diretores do banco central americano. O pacote fiscal começa a ser votado, com uma Cide de 5% sobre a receita das big techs, e o Senado discute a alíquota da CBS. A AfD assume o primeiro governo estadual da extrema direita na Alemanha desde a Segunda Guerra. No VC, a Mottu vira unicórnio com o Uber; Blue Origin e A24 captam. Na IA, NSA, Microsoft pedindo lei e a denúncia da Megaspeed, mais o caso medido da Bradesco Seguros. Na mídia, o fim do Extra, os Batista no rádio, o fim da Vevo, a projeção da Madison &amp; Wall e os Agentes Patrocinados do ChatGPT.
+
+## Bloco 1 — Política, geopolítica e economia
+- Copom deve manter Selic em 13,75% hoje; 115 instituições esperam estabilidade; Focus IPCA 2027 5,32%, PIB 0,71% (https://oglobo.globo.com/economia/financas/noticia/2026/12/09/mesmo-com-novo-pacote-fiscal-bc-deve-manter-hoje-selic-em-1375percent.ghtml) (O Globo / Valor Pro / Bora Investir)
+- PL do pacote fiscal votado hoje na Câmara (relator Cajado); PEC no Senado nesta semana (Camilo Santana) (https://www.poder360.com.br/poder-congresso/pl-do-pacote-fiscal-sera-votado-na-4a-e-pec-nesta-semana-diz-motta/) (Poder360)
+- PL cria Cide de 5% sobre receita bruta de big techs no Brasil; R$ 7 bi em 2027 (https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-imposto-de-5-sobre-a-receita-de-big-techs-no-brasil/) (CNN Brasil)
+- CBS: governo defende 11,3% e rejeita adiar; Braga apresenta proposta hoje; Senado decide até 15/12 (https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml) (Folha / Brazil Journal)
+- UE adia para hoje decisão sobre frango e mel do Brasil (https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml) (g1)
+- BYD deve assinar protocolo para fábrica de baterias de R$ 11,4 bi em MG (https://economia.uol.com.br/noticias/reuters/2026/12/07/byd-assinara-protocolo-de-intencoes-para-fabrica-de-baterias-em-minas-gerais-diz-futuro-secretario.htm) (Reuters / UOL)
+- Homem ameaça explodir carro em frente ao Itamaraty e se entrega após negociação (https://www.cnnbrasil.com.br/politica/pm-interdita-via-em-frente-ao-itamaraty-apos-homem-ameacar-explodir-carro/) (CNN Brasil)
+- Cientistas mapeiam em Abrolhos a maior floresta marinha tropical do mundo (14,5 mil km²) (https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cientistas-brasileiros-descobrem-na-regiao-de-abrolhos-a-maior-floresta-marinha-tropical-do-mundo.ghtml) (g1 / Jornal Nacional)
+- Trump escreveu direto aos diretores do Fed pedindo juros menores; Fed deve subir 0,25 hoje (https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html) (NYT / CNBC / AP)
+- AfD assume governo da Saxônia-Anhalt, primeiro da extrema direita desde a 2ª Guerra (https://www.bbc.com/news/articles/cj5y177legd0o) (Reuters / BBC)
+- Ocasio-Cortez vai disputar o Senado por NY e abre mão da corrida presidencial de 2028 (https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297) (NBC / NPR)
+
+## Bloco 2 — VC e startups
+- Mottu vira unicórnio: US$ 125 mi liderados pelo Uber, avaliação de US$ 1,2 bi (https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/) (TechCrunch / Brazil Journal)
+- KHAL capta R$ 10 mi (big_bets, Vivo Ventures); ozav levanta R$ 18 mi pré-semente (SaaSholic) (https://vcbrazil.com/2026/12/brazil-vc-deals-nov-30-dec-6-2026-ozav-agent-shop-khal/) (VC Brazil)
+- Blue Origin capta mais de US$ 10 bi a mais de US$ 140 bi de avaliação (https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a) (Blue Origin / CNBC)
+- A24 capta US$ 400 mi liderados pela XN e passa a valer US$ 5 bi (https://variety.com/2026/film/news/a24-raises-400-million-studio-valued-5-billion-1236967541/) (Variety / LA Times / tns business)
+
+## Bloco 3 — Inteligência artificial
+- NSA diz colaborar com empresas de IA contra espiões e nega frear a tecnologia (https://ca.finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647041.html) (Reuters / NYT)
+- Brad Smith, da Microsoft: IA 'escapando do controle'; pede lei de segurança no 1º semestre de 2027 (https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC / Guardian)
+- EUA denunciam empresário chinês por desviar servidores com chips Nvidia via Megaspeed (https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) (Departamento de Justiça / Reuters)
+- Bradesco Seguros corta reclamações em mais de 30% e economiza US$ 3,6 mi/ano com IA no atendimento (https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/bradesco-seguros-reclamacoes-economia-ia-atendimento/) (Times Brasil)
+
+## Bloco 4 — Mídia, software e plataformas
+- Globo encerra o jornal Extra após 28 anos; última edição em 13/12; mais de 50 demitidos (https://www.metropoles.com/colunas/lucas-pasin/grupo-globo-confirma-fim-do-extra-e-cortes-no-jornal-o-globo) (Metrópoles / Brazil Journal)
+- Irmãos Batista compram 49,71% da rede de rádios TMC, de João Camargo (https://www.poder360.com.br/poder-midia/irmaos-batistas-compram-4971-da-rede-de-radios-tmc/) (Poder360 / Brazil Journal)
+- Vevo encerra operações após 17 anos; Sony e Universal assumem (https://billboard.com.br/vevo-encerra-atividades-17-anos/) (Billboard Brasil)
+- Madison &amp; Wall: receita publicitária no Brasil chega a R$ 113 bi em 2026 (+11%), desacelera em 2027 (https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi) (Meio &amp; Mensagem)
+- ChatGPT testa Agentes Patrocinados com 7 marcas no Brasil (https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil) (Meio &amp; Mensagem)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:12</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — terça-feira, 8 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
