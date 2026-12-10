@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 08:21:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:40:32 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,134 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — quinta-feira, 10 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-10:entreouvido-por-ai/ep-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Depois da superquarta, o Copom mantém a Selic em 13,75% com tom duro e o Fed sobe os juros americanos contra a vontade de Trump. A Câmara aprova o projeto do pacote fiscal com a Cide Digital das big techs, a PEC trava no Senado e volta hoje, e a CAE aprova CBS de 10,5%. A UE deixa o frango brasileiro de fora de novo, e a Cosan vende 10% da Rumo à Cofco. Israel vota hoje o governo de Eisenkot. No VC, Turbi levanta R$ 750 milhões e o acordo da Mottu com o Uber; Exa, Valkai e Odoo lá fora. Na IA, a falha de criptografia achada por modelos de IA, a pesquisa Reuters/Ipsos, a investigação britânica sobre a Meta no WhatsApp e casos de Mater Dei e Bradesco. Na mídia, cortes no Spotify, fim do Cartola FC, Apple contra a multa europeia, a primeira multa ao TikTok na Austrália e o iFood Envios.
+
+## Bloco 1 — Política, geopolítica e economia
+- Copom mantém Selic em 13,75% por unanimidade; projeção para 2028 sobe a 3,6% (https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml) (Banco Central / g1)
+- Câmara aprova PL do pacote fiscal: Cide Digital de 5%, vapes rejeitados, 361 x 122 (https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos) (Agência Câmara / Agência Brasil / g1)
+- Senado adia a PEC do ajuste; votação retomada às 10h desta quinta (https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira) (Agência Senado / O Globo / O Tempo)
+- CAE aprova CBS de 10,5% para 2027; plenário até 15/12 (https://timesbrasil.com.br/brasil/comissao-do-senado-aprova-aliquota-de-105-da-cbs-para-2027/) (Times Brasil)
+- UE não aprova volta do frango e do mel do Brasil; comitê de apelação em janeiro (https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml) (g1 / Ministério da Agricultura)
+- Cosan vende 10% da Rumo à Cofco por R$ 3,42 bi (https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml) (Valor / g1)
+- Fed sobe juros para 4%-4,25% e projeta mais altas em 2027 (https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188) (Reuters / NYT)
+- Knesset vota hoje o governo de Eisenkot, que tiraria Netanyahu (https://www.bbc.com/news/articles/ck868dxzxpgyo) (BBC)
+- Projétil houthi atinge a Kingdom Tower, em Riad; 13 feridos (https://www.bbc.com/news/articles/cr782q4gv2glo) (BBC)
+- Irã decreta feriado por falta de gás e surto de gripe (https://www.bbc.com/news/articles/cm04w2vdw7d0o) (BBC)
+- Suprema Corte dos EUA questiona deportações para terceiros países com 24 horas de aviso (https://www.latimes.com/politics/story/2026-12-09/justices-question-24-hour-notice-for-migrants-being-deported-to-third-countries) (NYT / LA Times)
+
+## Bloco 2 — VC e startups
+- Turbi levanta R$ 750 mi entre FIDC e equity e negocia JV de autônomos (https://pipelinevalor.globo.com/negocios/noticia/turbi-levanta-r-750-milhoes-e-negocia-jv-com-montadoras.ghtml) (Pipeline, Valor)
+- Mottu: acordo comercial com o Uber Moto acompanha a rodada (https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber) (Startups)
+- Agent.Shop capta US$ 2 mi liderados pela Caravela Capital (https://startups.com.br/negocios/agent-shop-capta-us-2m-para-levar-agentic-commerce-ao-exterior/) (Startups / Capital Editorial)
+- Exa capta US$ 500 mi a US$ 7 bi (https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) (TechCrunch)
+- Valkai chega a US$ 1,5 bi em série B liderada pela Index (https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) (TechCrunch)
+- Odoo vira decacórnio com secundária de € 300 mi (https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/) (General Atlantic)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI e Anthropic: fraquezas em criptografia achadas por modelos de IA (https://openai.com/index/joint-statement-recent-advances-cryptography/) (The New York Times / OpenAI)
+- Reuters/Ipsos: 52% dos americanos veem a IA como ruim para a humanidade (https://www.investing.com/news/world-news/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds-5076007) (Reuters)
+- CMA investiga a Meta por barrar agentes de IA rivais no WhatsApp (https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp) (CMA)
+- Canva lança o agente Cora (https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/) (Startups / TechCrunch)
+- Rede Mater Dei: agentes de IA no ciclo de receita (https://aws.amazon.com/pt/solutions/case-studies/rede-mater-dei-case-study/) (AWS, estudo de caso)
+- Bradesco: BIA e mais de mil casos de uso de IA (https://itforum.com.br/noticias/francesco-di-marcello-acelera-a-ia-no-bradesco/) (IT Forum)
+- Estudo do inovabra sobre IA chinesa (https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber) (Startups)
+
+## Bloco 4 — Mídia, software e plataformas
+- Spotify demite 400 e concentra equipes em hubs, incluindo São Paulo (https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/) (TechCrunch / Reuters)
+- Globo encerra o Cartola FC após 21 anos (https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/) (Exame / Estadão)
+- Apple contesta multa de € 1,84 bi da UE no caso Spotify (https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046) (Reuters)
+- Austrália multa o TikTok na primeira punição da lei de redes para menores de 16 (https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112) (ABC News)
+- iFood Envios passa de 1 milhão de pedidos (https://startups.com.br/negocios/ifood-bate-1m-de-pedidos-com-o-envios-e-mira-10m-por-mes-com-frota-ociosa/) (Startups)</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Depois da superquarta, o Copom mantém a Selic em 13,75% com tom duro e o Fed sobe os juros americanos contra a vontade de Trump. A Câmara aprova o projeto do pacote fiscal com a Cide Digital das big techs, a PEC trava no Senado e volta hoje, e a CAE aprova CBS de 10,5%. A UE deixa o frango brasileiro de fora de novo, e a Cosan vende 10% da Rumo à Cofco. Israel vota hoje o governo de Eisenkot. No VC, Turbi levanta R$ 750 milhões e o acordo da Mottu com o Uber; Exa, Valkai e Odoo lá fora. Na IA, a falha de criptografia achada por modelos de IA, a pesquisa Reuters/Ipsos, a investigação britânica sobre a Meta no WhatsApp e casos de Mater Dei e Bradesco. Na mídia, cortes no Spotify, fim do Cartola FC, Apple contra a multa europeia, a primeira multa ao TikTok na Austrália e o iFood Envios.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml"&gt;Copom mantém Selic em 13,75% por unanimidade; projeção para 2028 sobe a 3,6%&lt;/a&gt; (Banco Central / g1)&lt;br/&gt;
+- &lt;a href="https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"&gt;Câmara aprova PL do pacote fiscal: Cide Digital de 5%, vapes rejeitados, 361 x 122&lt;/a&gt; (Agência Câmara / Agência Brasil / g1)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira"&gt;Senado adia a PEC do ajuste; votação retomada às 10h desta quinta&lt;/a&gt; (Agência Senado / O Globo / O Tempo)&lt;br/&gt;
+- &lt;a href="https://timesbrasil.com.br/brasil/comissao-do-senado-aprova-aliquota-de-105-da-cbs-para-2027/"&gt;CAE aprova CBS de 10,5% para 2027; plenário até 15/12&lt;/a&gt; (Times Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml"&gt;UE não aprova volta do frango e do mel do Brasil; comitê de apelação em janeiro&lt;/a&gt; (g1 / Ministério da Agricultura)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml"&gt;Cosan vende 10% da Rumo à Cofco por R$ 3,42 bi&lt;/a&gt; (Valor / g1)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"&gt;Fed sobe juros para 4%-4,25% e projeta mais altas em 2027&lt;/a&gt; (Reuters / NYT)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/ck868dxzxpgyo"&gt;Knesset vota hoje o governo de Eisenkot, que tiraria Netanyahu&lt;/a&gt; (BBC)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cr782q4gv2glo"&gt;Projétil houthi atinge a Kingdom Tower, em Riad; 13 feridos&lt;/a&gt; (BBC)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cm04w2vdw7d0o"&gt;Irã decreta feriado por falta de gás e surto de gripe&lt;/a&gt; (BBC)&lt;br/&gt;
+- &lt;a href="https://www.latimes.com/politics/story/2026-12-09/justices-question-24-hour-notice-for-migrants-being-deported-to-third-countries"&gt;Suprema Corte dos EUA questiona deportações para terceiros países com 24 horas de aviso&lt;/a&gt; (NYT / LA Times)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/negocios/noticia/turbi-levanta-r-750-milhoes-e-negocia-jv-com-montadoras.ghtml"&gt;Turbi levanta R$ 750 mi entre FIDC e equity e negocia JV de autônomos&lt;/a&gt; (Pipeline, Valor)&lt;br/&gt;
+- &lt;a href="https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber"&gt;Mottu: acordo comercial com o Uber Moto acompanha a rodada&lt;/a&gt; (Startups)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/agent-shop-capta-us-2m-para-levar-agentic-commerce-ao-exterior/"&gt;Agent.Shop capta US$ 2 mi liderados pela Caravela Capital&lt;/a&gt; (Startups / Capital Editorial)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"&gt;Exa capta US$ 500 mi a US$ 7 bi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"&gt;Valkai chega a US$ 1,5 bi em série B liderada pela Index&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/"&gt;Odoo vira decacórnio com secundária de € 300 mi&lt;/a&gt; (General Atlantic)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography/"&gt;OpenAI e Anthropic: fraquezas em criptografia achadas por modelos de IA&lt;/a&gt; (The New York Times / OpenAI)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/world-news/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds-5076007"&gt;Reuters/Ipsos: 52% dos americanos veem a IA como ruim para a humanidade&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"&gt;CMA investiga a Meta por barrar agentes de IA rivais no WhatsApp&lt;/a&gt; (CMA)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"&gt;Canva lança o agente Cora&lt;/a&gt; (Startups / TechCrunch)&lt;br/&gt;
+- &lt;a href="https://aws.amazon.com/pt/solutions/case-studies/rede-mater-dei-case-study/"&gt;Rede Mater Dei: agentes de IA no ciclo de receita&lt;/a&gt; (AWS, estudo de caso)&lt;br/&gt;
+- &lt;a href="https://itforum.com.br/noticias/francesco-di-marcello-acelera-a-ia-no-bradesco/"&gt;Bradesco: BIA e mais de mil casos de uso de IA&lt;/a&gt; (IT Forum)&lt;br/&gt;
+- &lt;a href="https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber"&gt;Estudo do inovabra sobre IA chinesa&lt;/a&gt; (Startups)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"&gt;Spotify demite 400 e concentra equipes em hubs, incluindo São Paulo&lt;/a&gt; (TechCrunch / Reuters)&lt;br/&gt;
+- &lt;a href="https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/"&gt;Globo encerra o Cartola FC após 21 anos&lt;/a&gt; (Exame / Estadão)&lt;br/&gt;
+- &lt;a href="https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046"&gt;Apple contesta multa de € 1,84 bi da UE no caso Spotify&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112"&gt;Austrália multa o TikTok na primeira punição da lei de redes para menores de 16&lt;/a&gt; (ABC News)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/ifood-bate-1m-de-pedidos-com-o-envios-e-mira-10m-por-mes-com-frota-ociosa/"&gt;iFood Envios passa de 1 milhão de pedidos&lt;/a&gt; (Startups)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-10/entreouvido-por-ai-2026-12-10.mp3" length="43377310" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — quinta-feira, 10 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Depois da superquarta, o Copom mantém a Selic em 13,75% com tom duro e o Fed sobe os juros americanos contra a vontade de Trump. A Câmara aprova o projeto do pacote fiscal com a Cide Digital das big techs, a PEC trava no Senado e volta hoje, e a CAE aprova CBS de 10,5%. A UE deixa o frango brasileiro de fora de novo, e a Cosan vende 10% da Rumo à Cofco. Israel vota hoje o governo de Eisenkot. No VC, Turbi levanta R$ 750 milhões e o acordo da Mottu com o Uber; Exa, Valkai e Odoo lá fora. Na IA, a falha de criptografia achada por modelos de IA, a pesquisa Reuters/Ipsos, a investigação britânica sobre a Meta no WhatsApp e casos de Mater Dei e Bradesco. Na mídia, cortes no Spotify, fim do Cartola FC, Apple contra a multa europeia, a primeira multa ao TikTok na Austrália e o iFood Envios.
+
+## Bloco 1 — Política, geopolítica e economia
+- Copom mantém Selic em 13,75% por unanimidade; projeção para 2028 sobe a 3,6% (https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml) (Banco Central / g1)
+- Câmara aprova PL do pacote fiscal: Cide Digital de 5%, vapes rejeitados, 361 x 122 (https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos) (Agência Câmara / Agência Brasil / g1)
+- Senado adia a PEC do ajuste; votação retomada às 10h desta quinta (https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira) (Agência Senado / O Globo / O Tempo)
+- CAE aprova CBS de 10,5% para 2027; plenário até 15/12 (https://timesbrasil.com.br/brasil/comissao-do-senado-aprova-aliquota-de-105-da-cbs-para-2027/) (Times Brasil)
+- UE não aprova volta do frango e do mel do Brasil; comitê de apelação em janeiro (https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml) (g1 / Ministério da Agricultura)
+- Cosan vende 10% da Rumo à Cofco por R$ 3,42 bi (https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml) (Valor / g1)
+- Fed sobe juros para 4%-4,25% e projeta mais altas em 2027 (https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188) (Reuters / NYT)
+- Knesset vota hoje o governo de Eisenkot, que tiraria Netanyahu (https://www.bbc.com/news/articles/ck868dxzxpgyo) (BBC)
+- Projétil houthi atinge a Kingdom Tower, em Riad; 13 feridos (https://www.bbc.com/news/articles/cr782q4gv2glo) (BBC)
+- Irã decreta feriado por falta de gás e surto de gripe (https://www.bbc.com/news/articles/cm04w2vdw7d0o) (BBC)
+- Suprema Corte dos EUA questiona deportações para terceiros países com 24 horas de aviso (https://www.latimes.com/politics/story/2026-12-09/justices-question-24-hour-notice-for-migrants-being-deported-to-third-countries) (NYT / LA Times)
+
+## Bloco 2 — VC e startups
+- Turbi levanta R$ 750 mi entre FIDC e equity e negocia JV de autônomos (https://pipelinevalor.globo.com/negocios/noticia/turbi-levanta-r-750-milhoes-e-negocia-jv-com-montadoras.ghtml) (Pipeline, Valor)
+- Mottu: acordo comercial com o Uber Moto acompanha a rodada (https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber) (Startups)
+- Agent.Shop capta US$ 2 mi liderados pela Caravela Capital (https://startups.com.br/negocios/agent-shop-capta-us-2m-para-levar-agentic-commerce-ao-exterior/) (Startups / Capital Editorial)
+- Exa capta US$ 500 mi a US$ 7 bi (https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) (TechCrunch)
+- Valkai chega a US$ 1,5 bi em série B liderada pela Index (https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) (TechCrunch)
+- Odoo vira decacórnio com secundária de € 300 mi (https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/) (General Atlantic)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI e Anthropic: fraquezas em criptografia achadas por modelos de IA (https://openai.com/index/joint-statement-recent-advances-cryptography/) (The New York Times / OpenAI)
+- Reuters/Ipsos: 52% dos americanos veem a IA como ruim para a humanidade (https://www.investing.com/news/world-news/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds-5076007) (Reuters)
+- CMA investiga a Meta por barrar agentes de IA rivais no WhatsApp (https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp) (CMA)
+- Canva lança o agente Cora (https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/) (Startups / TechCrunch)
+- Rede Mater Dei: agentes de IA no ciclo de receita (https://aws.amazon.com/pt/solutions/case-studies/rede-mater-dei-case-study/) (AWS, estudo de caso)
+- Bradesco: BIA e mais de mil casos de uso de IA (https://itforum.com.br/noticias/francesco-di-marcello-acelera-a-ia-no-bradesco/) (IT Forum)
+- Estudo do inovabra sobre IA chinesa (https://startupscombr.beehiiv.com/p/temos-um-novo-unico-rnio-brasileiro-e-investido-pela-uber) (Startups)
+
+## Bloco 4 — Mídia, software e plataformas
+- Spotify demite 400 e concentra equipes em hubs, incluindo São Paulo (https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/) (TechCrunch / Reuters)
+- Globo encerra o Cartola FC após 21 anos (https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/) (Exame / Estadão)
+- Apple contesta multa de € 1,84 bi da UE no caso Spotify (https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046) (Reuters)
+- Austrália multa o TikTok na primeira punição da lei de redes para menores de 16 (https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112) (ABC News)
+- iFood Envios passa de 1 milhão de pedidos (https://startups.com.br/negocios/ifood-bate-1m-de-pedidos-com-o-envios-e-mira-10m-por-mes-com-frota-ociosa/) (Startups)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:07</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — quarta-feira, 9 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
