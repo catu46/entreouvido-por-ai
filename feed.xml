@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 08:40:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:37 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,155 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — sexta-feira, 11 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-11:entreouvido-por-ai/ep-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Maratona em Brasília: o Senado aprova a PEC do ajuste fiscal sem o pré-sal no fundo e com corte de emendas desidratado, e a Câmara aprova o texto-base em primeiro turno (356 x 116) depois de apensá-la à PEC da Previdência de Temer. O Senado também aprova o projeto que taxa big techs e bancos, com desconto na Cide-Digital por essencialidade, e o texto volta à Câmara. Dólar a R$ 5,78. PF vê indícios de crimes de três ministros do STF e Fachin envia os relatórios à PGR. Lá fora, Eisenkot assume em Israel, Wall Street cai quase 3% com medo do financiamento da IA, e Putin exalta o arsenal nuclear. No VC, AmFi, Goldman e iugu, Nubank; DeepSeek mira US$ 250 bi, Nscale pausa data center, Rogo, Runlayer, Conduct e Samsung-Modexus. Na IA, Dario Amodei é Pessoa do Ano da Time, Brad Smith pede freio, Capgemini sobre ciberdefesa e os agentes da Algar e do iFood Benefícios. Na mídia, Mercado Livre e iFood contra a Cide-Digital, TF1 x M6, derrota da Meta na UE, recuo da Índia no WhatsApp e o Beast Games no Coliseu.
+
+## Bloco 1 — Política, geopolítica e economia
+- Senado aprova PEC do ajuste fiscal (68 x 7 e 66 x 8); texto vai à Câmara (https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara) (Agência Senado)
+- Relator retira receitas do pré-sal do fundo (https://g1.globo.com/politica/noticia/2026/12/10/para-viabilizar-aprovacao-da-pec-do-ajuste-fiscal-relator-retira-previsao-de-uso-de-receitas-do-pre-sal-em-fundo.ghtml) (g1 / Brazil Journal)
+- Motta apensa a PEC à reforma da Previdência de Temer (https://valor.globo.com/politica/noticia/2026/12/10/motta-determina-que-pec-do-ajuste-fiscal-seja-apensada-da-reforma-da-previdncia-de-temer-para-acelerar-tramitao.ghtml) (Valor)
+- Câmara aprova texto-base da PEC em 1º turno, 356 x 116 (https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe) (Agência Câmara / Valor / Folha)
+- Senado aprova PL que taxa big techs e bancos, 47 x 25; texto volta à Câmara (https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara) (Agência Senado / Agência Brasil / Estadão)
+- Dólar sobe a R$ 5,78; Ibovespa cai 1,51% (https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml) (g1 / InfoMoney)
+- Correção: Senado já aprovou CBS de 10,5% para 2027 (https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027) (Agência Senado)
+- PF vê indícios de crimes de Moraes, Toffoli e Kassio; Mendonça isento (https://valor.globo.com/politica/noticia/2026/12/09/pf-envia-a-fachin-relatrios-ampliados-sobre-ministros-do-stf-citados-no-caso-master.ghtml) (Valor) · Fachin envia relatórios à PGR (https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-envia-a-pgr-relatorios-da-pf-com-indicios-de-crimes-de-ministros-do-stf/) (Estadão)
+- Einstein confirma novo ataque hacker (https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/einstein-e-alvo-de-novo-ataque-hacker-e-confirma-acesso-indevido-a-dados-pessoais-e-de-saude.ghtml) (g1)
+- Eisenkot toma posse como 15º premiê de Israel, 58 x 50 (https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/) (Times of Israel / NYT)
+- Wall Street cai cerca de 3% com medo do financiamento da IA (https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748) (Reuters)
+- CPI dos EUA cai 0,1% em novembro; anual em 3,7% (https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) (CNBC)
+- Nvidia corta salário de Huang para US$ 1 (https://www.bbc.com/news/articles/cw62pd2vdv0go) (BBC / Reuters)
+- Putin não dá prazo para fim da guerra e exalta arsenal nuclear (https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference) (France 24 / The Guardian / AP)
+
+## Bloco 2 — VC e startups
+- AmFi capta até US$ 25 mi com Volpe e Bradesco (https://exame.com/insight/apos-aquisicao-de-dtvm-amfi-capta-ate-us-25-milhoes-em-rodada-liderada-por-volpe-e-bradesco/p/) (Exame)
+- Goldman Sachs busca venda de fatia na iugu (https://exame.com/insight/goldman-sachs-busca-venda-da-iugu-apos-desgaste-com-a-oncoclinicas/p/) (Exame)
+- Nubank projeta ROE acima de 40% e recompra de US$ 2 bi (https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara) (Brazil Journal)
+- Grana.ai capta R$ 2,1 mi em pré-seed (https://www.dealflowbrasil.com.br/noticia/granaai-levanta-preseed-e-mira-r-3-bi-em-recebiveis-em-2027) (Startups / Dealflow Brasil)
+- DeepSeek mira US$ 250 bi em IPO em Xangai (https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482) (Reuters)
+- Nscale pausa data center da Anthropic (https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) (TechCrunch)
+- Rogo levanta US$ 400 mi a US$ 3,75 bi (https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/) (TechCrunch)
+- Runlayer capta US$ 90 mi (https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/) (TechCrunch)
+- Conduct capta US$ 100 mi a US$ 1,35 bi (https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) (TechCrunch)
+- Samsung compra a Modexus por US$ 14,5 bi (https://apnews.com/article/korea-samsung-modexus-data-cooling-6f897850e8d41fbd6f91d18fe3371768) (Reuters / AP)
+
+## Bloco 3 — Inteligência artificial
+- Dario Amodei é a Pessoa do Ano da Time (https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic) (Time / The Guardian)
+- Brad Smith: IA está escapando do controle humano (https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/) (Tecnoblog / Brazil Journal)
+- Capgemini: só 1 em 10 grandes empresas usa IA de fronteira na ciberdefesa (https://www.investing.com/news/stock-market-news/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-fears-survey-shows-5078574) (Reuters)
+- Algar tem 142 agentes de IA em operação (https://www.mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia/) (Mobile Time)
+- Agentes de IA já são 30% dos resultados do iFood Benefícios (https://agentrix.com.br/artigo/agentes-ia-ifood-beneficios) (Agentrix)
+- Getty perde recurso contra a Stability AI no Reino Unido (https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html) (Finnegan)
+
+## Bloco 4 — Mídia, software e plataformas
+- Cide é "bomba atômica" nos marketplaces, diz chefe do MELI (https://braziljournal.com/cide-e-bomba-atomica-nos-marketplaces-diz-chefe-do-meli) (Brazil Journal)
+- CEO do iFood fala em impacto sobre 100 mil postos com a Cide (https://valor.globo.com/empresas/noticia/2026/12/10/ceo-do-ifood-fala-em-impacto-sobre-100-mil-postos-de-trabalho-com-nova-cide.ghtml) (Valor)
+- TF1 faz nova oferta de € 1,9 bi pela M6 (https://live.euronext.com/en/financial-news/tf1-makes-fresh-eu19-billion-bid-m6-betting-easier-antitrust-path) (Reuters)
+- Meta perde no tribunal da UE (https://live.euronext.com/en/financial-news/meta-loses-fight-eu-data-dispute-court-confirms-eu-regulatory-power) (Reuters)
+- Índia desiste de regra do chip para o WhatsApp (https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece) (Reuters / The Hindu)
+- Beast Games no Coliseu vira briga em Roma (https://apnews.com/article/italy-rome-colosseum-mrbeast-1d5647e8d91ce676d55bf09df38b9529) (AP)</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Maratona em Brasília: o Senado aprova a PEC do ajuste fiscal sem o pré-sal no fundo e com corte de emendas desidratado, e a Câmara aprova o texto-base em primeiro turno (356 x 116) depois de apensá-la à PEC da Previdência de Temer. O Senado também aprova o projeto que taxa big techs e bancos, com desconto na Cide-Digital por essencialidade, e o texto volta à Câmara. Dólar a R$ 5,78. PF vê indícios de crimes de três ministros do STF e Fachin envia os relatórios à PGR. Lá fora, Eisenkot assume em Israel, Wall Street cai quase 3% com medo do financiamento da IA, e Putin exalta o arsenal nuclear. No VC, AmFi, Goldman e iugu, Nubank; DeepSeek mira US$ 250 bi, Nscale pausa data center, Rogo, Runlayer, Conduct e Samsung-Modexus. Na IA, Dario Amodei é Pessoa do Ano da Time, Brad Smith pede freio, Capgemini sobre ciberdefesa e os agentes da Algar e do iFood Benefícios. Na mídia, Mercado Livre e iFood contra a Cide-Digital, TF1 x M6, derrota da Meta na UE, recuo da Índia no WhatsApp e o Beast Games no Coliseu.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"&gt;Senado aprova PEC do ajuste fiscal (68 x 7 e 66 x 8); texto vai à Câmara&lt;/a&gt; (Agência Senado)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/10/para-viabilizar-aprovacao-da-pec-do-ajuste-fiscal-relator-retira-previsao-de-uso-de-receitas-do-pre-sal-em-fundo.ghtml"&gt;Relator retira receitas do pré-sal do fundo&lt;/a&gt; (g1 / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/10/motta-determina-que-pec-do-ajuste-fiscal-seja-apensada-da-reforma-da-previdncia-de-temer-para-acelerar-tramitao.ghtml"&gt;Motta apensa a PEC à reforma da Previdência de Temer&lt;/a&gt; (Valor)&lt;br/&gt;
+- &lt;a href="https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe"&gt;Câmara aprova texto-base da PEC em 1º turno, 356 x 116&lt;/a&gt; (Agência Câmara / Valor / Folha)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"&gt;Senado aprova PL que taxa big techs e bancos, 47 x 25; texto volta à Câmara&lt;/a&gt; (Agência Senado / Agência Brasil / Estadão)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml"&gt;Dólar sobe a R$ 5,78; Ibovespa cai 1,51%&lt;/a&gt; (g1 / InfoMoney)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"&gt;Correção: Senado já aprovou CBS de 10,5% para 2027&lt;/a&gt; (Agência Senado)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/09/pf-envia-a-fachin-relatrios-ampliados-sobre-ministros-do-stf-citados-no-caso-master.ghtml"&gt;PF vê indícios de crimes de Moraes, Toffoli e Kassio; Mendonça isento&lt;/a&gt; (Valor) · &lt;a href="https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-envia-a-pgr-relatorios-da-pf-com-indicios-de-crimes-de-ministros-do-stf/"&gt;Fachin envia relatórios à PGR&lt;/a&gt; (Estadão)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/einstein-e-alvo-de-novo-ataque-hacker-e-confirma-acesso-indevido-a-dados-pessoais-e-de-saude.ghtml"&gt;Einstein confirma novo ataque hacker&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"&gt;Eisenkot toma posse como 15º premiê de Israel, 58 x 50&lt;/a&gt; (Times of Israel / NYT)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"&gt;Wall Street cai cerca de 3% com medo do financiamento da IA&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"&gt;CPI dos EUA cai 0,1% em novembro; anual em 3,7%&lt;/a&gt; (CNBC)&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/news/articles/cw62pd2vdv0go"&gt;Nvidia corta salário de Huang para US$ 1&lt;/a&gt; (BBC / Reuters)&lt;br/&gt;
+- &lt;a href="https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"&gt;Putin não dá prazo para fim da guerra e exalta arsenal nuclear&lt;/a&gt; (France 24 / The Guardian / AP)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://exame.com/insight/apos-aquisicao-de-dtvm-amfi-capta-ate-us-25-milhoes-em-rodada-liderada-por-volpe-e-bradesco/p/"&gt;AmFi capta até US$ 25 mi com Volpe e Bradesco&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://exame.com/insight/goldman-sachs-busca-venda-da-iugu-apos-desgaste-com-a-oncoclinicas/p/"&gt;Goldman Sachs busca venda de fatia na iugu&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara"&gt;Nubank projeta ROE acima de 40% e recompra de US$ 2 bi&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.dealflowbrasil.com.br/noticia/granaai-levanta-preseed-e-mira-r-3-bi-em-recebiveis-em-2027"&gt;Grana.ai capta R$ 2,1 mi em pré-seed&lt;/a&gt; (Startups / Dealflow Brasil)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"&gt;DeepSeek mira US$ 250 bi em IPO em Xangai&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"&gt;Nscale pausa data center da Anthropic&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"&gt;Rogo levanta US$ 400 mi a US$ 3,75 bi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"&gt;Runlayer capta US$ 90 mi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"&gt;Conduct capta US$ 100 mi a US$ 1,35 bi&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/korea-samsung-modexus-data-cooling-6f897850e8d41fbd6f91d18fe3371768"&gt;Samsung compra a Modexus por US$ 14,5 bi&lt;/a&gt; (Reuters / AP)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"&gt;Dario Amodei é a Pessoa do Ano da Time&lt;/a&gt; (Time / The Guardian)&lt;br/&gt;
+- &lt;a href="https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/"&gt;Brad Smith: IA está escapando do controle humano&lt;/a&gt; (Tecnoblog / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/stock-market-news/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-fears-survey-shows-5078574"&gt;Capgemini: só 1 em 10 grandes empresas usa IA de fronteira na ciberdefesa&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia/"&gt;Algar tem 142 agentes de IA em operação&lt;/a&gt; (Mobile Time)&lt;br/&gt;
+- &lt;a href="https://agentrix.com.br/artigo/agentes-ia-ifood-beneficios"&gt;Agentes de IA já são 30% dos resultados do iFood Benefícios&lt;/a&gt; (Agentrix)&lt;br/&gt;
+- &lt;a href="https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html"&gt;Getty perde recurso contra a Stability AI no Reino Unido&lt;/a&gt; (Finnegan)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://braziljournal.com/cide-e-bomba-atomica-nos-marketplaces-diz-chefe-do-meli"&gt;Cide é &amp;quot;bomba atômica&amp;quot; nos marketplaces, diz chefe do MELI&lt;/a&gt; (Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/empresas/noticia/2026/12/10/ceo-do-ifood-fala-em-impacto-sobre-100-mil-postos-de-trabalho-com-nova-cide.ghtml"&gt;CEO do iFood fala em impacto sobre 100 mil postos com a Cide&lt;/a&gt; (Valor)&lt;br/&gt;
+- &lt;a href="https://live.euronext.com/en/financial-news/tf1-makes-fresh-eu19-billion-bid-m6-betting-easier-antitrust-path"&gt;TF1 faz nova oferta de € 1,9 bi pela M6&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://live.euronext.com/en/financial-news/meta-loses-fight-eu-data-dispute-court-confirms-eu-regulatory-power"&gt;Meta perde no tribunal da UE&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece"&gt;Índia desiste de regra do chip para o WhatsApp&lt;/a&gt; (Reuters / The Hindu)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/italy-rome-colosseum-mrbeast-1d5647e8d91ce676d55bf09df38b9529"&gt;Beast Games no Coliseu vira briga em Roma&lt;/a&gt; (AP)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-11/entreouvido-por-ai-2026-12-11.mp3" length="44407997" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — sexta-feira, 11 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Maratona em Brasília: o Senado aprova a PEC do ajuste fiscal sem o pré-sal no fundo e com corte de emendas desidratado, e a Câmara aprova o texto-base em primeiro turno (356 x 116) depois de apensá-la à PEC da Previdência de Temer. O Senado também aprova o projeto que taxa big techs e bancos, com desconto na Cide-Digital por essencialidade, e o texto volta à Câmara. Dólar a R$ 5,78. PF vê indícios de crimes de três ministros do STF e Fachin envia os relatórios à PGR. Lá fora, Eisenkot assume em Israel, Wall Street cai quase 3% com medo do financiamento da IA, e Putin exalta o arsenal nuclear. No VC, AmFi, Goldman e iugu, Nubank; DeepSeek mira US$ 250 bi, Nscale pausa data center, Rogo, Runlayer, Conduct e Samsung-Modexus. Na IA, Dario Amodei é Pessoa do Ano da Time, Brad Smith pede freio, Capgemini sobre ciberdefesa e os agentes da Algar e do iFood Benefícios. Na mídia, Mercado Livre e iFood contra a Cide-Digital, TF1 x M6, derrota da Meta na UE, recuo da Índia no WhatsApp e o Beast Games no Coliseu.
+
+## Bloco 1 — Política, geopolítica e economia
+- Senado aprova PEC do ajuste fiscal (68 x 7 e 66 x 8); texto vai à Câmara (https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara) (Agência Senado)
+- Relator retira receitas do pré-sal do fundo (https://g1.globo.com/politica/noticia/2026/12/10/para-viabilizar-aprovacao-da-pec-do-ajuste-fiscal-relator-retira-previsao-de-uso-de-receitas-do-pre-sal-em-fundo.ghtml) (g1 / Brazil Journal)
+- Motta apensa a PEC à reforma da Previdência de Temer (https://valor.globo.com/politica/noticia/2026/12/10/motta-determina-que-pec-do-ajuste-fiscal-seja-apensada-da-reforma-da-previdncia-de-temer-para-acelerar-tramitao.ghtml) (Valor)
+- Câmara aprova texto-base da PEC em 1º turno, 356 x 116 (https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal-acompanhe) (Agência Câmara / Valor / Folha)
+- Senado aprova PL que taxa big techs e bancos, 47 x 25; texto volta à Câmara (https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara) (Agência Senado / Agência Brasil / Estadão)
+- Dólar sobe a R$ 5,78; Ibovespa cai 1,51% (https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml) (g1 / InfoMoney)
+- Correção: Senado já aprovou CBS de 10,5% para 2027 (https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027) (Agência Senado)
+- PF vê indícios de crimes de Moraes, Toffoli e Kassio; Mendonça isento (https://valor.globo.com/politica/noticia/2026/12/09/pf-envia-a-fachin-relatrios-ampliados-sobre-ministros-do-stf-citados-no-caso-master.ghtml) (Valor) · Fachin envia relatórios à PGR (https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-envia-a-pgr-relatorios-da-pf-com-indicios-de-crimes-de-ministros-do-stf/) (Estadão)
+- Einstein confirma novo ataque hacker (https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/einstein-e-alvo-de-novo-ataque-hacker-e-confirma-acesso-indevido-a-dados-pessoais-e-de-saude.ghtml) (g1)
+- Eisenkot toma posse como 15º premiê de Israel, 58 x 50 (https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/) (Times of Israel / NYT)
+- Wall Street cai cerca de 3% com medo do financiamento da IA (https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748) (Reuters)
+- CPI dos EUA cai 0,1% em novembro; anual em 3,7% (https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) (CNBC)
+- Nvidia corta salário de Huang para US$ 1 (https://www.bbc.com/news/articles/cw62pd2vdv0go) (BBC / Reuters)
+- Putin não dá prazo para fim da guerra e exalta arsenal nuclear (https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference) (France 24 / The Guardian / AP)
+
+## Bloco 2 — VC e startups
+- AmFi capta até US$ 25 mi com Volpe e Bradesco (https://exame.com/insight/apos-aquisicao-de-dtvm-amfi-capta-ate-us-25-milhoes-em-rodada-liderada-por-volpe-e-bradesco/p/) (Exame)
+- Goldman Sachs busca venda de fatia na iugu (https://exame.com/insight/goldman-sachs-busca-venda-da-iugu-apos-desgaste-com-a-oncoclinicas/p/) (Exame)
+- Nubank projeta ROE acima de 40% e recompra de US$ 2 bi (https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara) (Brazil Journal)
+- Grana.ai capta R$ 2,1 mi em pré-seed (https://www.dealflowbrasil.com.br/noticia/granaai-levanta-preseed-e-mira-r-3-bi-em-recebiveis-em-2027) (Startups / Dealflow Brasil)
+- DeepSeek mira US$ 250 bi em IPO em Xangai (https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482) (Reuters)
+- Nscale pausa data center da Anthropic (https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) (TechCrunch)
+- Rogo levanta US$ 400 mi a US$ 3,75 bi (https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/) (TechCrunch)
+- Runlayer capta US$ 90 mi (https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/) (TechCrunch)
+- Conduct capta US$ 100 mi a US$ 1,35 bi (https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) (TechCrunch)
+- Samsung compra a Modexus por US$ 14,5 bi (https://apnews.com/article/korea-samsung-modexus-data-cooling-6f897850e8d41fbd6f91d18fe3371768) (Reuters / AP)
+
+## Bloco 3 — Inteligência artificial
+- Dario Amodei é a Pessoa do Ano da Time (https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic) (Time / The Guardian)
+- Brad Smith: IA está escapando do controle humano (https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/) (Tecnoblog / Brazil Journal)
+- Capgemini: só 1 em 10 grandes empresas usa IA de fronteira na ciberdefesa (https://www.investing.com/news/stock-market-news/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-fears-survey-shows-5078574) (Reuters)
+- Algar tem 142 agentes de IA em operação (https://www.mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia/) (Mobile Time)
+- Agentes de IA já são 30% dos resultados do iFood Benefícios (https://agentrix.com.br/artigo/agentes-ia-ifood-beneficios) (Agentrix)
+- Getty perde recurso contra a Stability AI no Reino Unido (https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html) (Finnegan)
+
+## Bloco 4 — Mídia, software e plataformas
+- Cide é "bomba atômica" nos marketplaces, diz chefe do MELI (https://braziljournal.com/cide-e-bomba-atomica-nos-marketplaces-diz-chefe-do-meli) (Brazil Journal)
+- CEO do iFood fala em impacto sobre 100 mil postos com a Cide (https://valor.globo.com/empresas/noticia/2026/12/10/ceo-do-ifood-fala-em-impacto-sobre-100-mil-postos-de-trabalho-com-nova-cide.ghtml) (Valor)
+- TF1 faz nova oferta de € 1,9 bi pela M6 (https://live.euronext.com/en/financial-news/tf1-makes-fresh-eu19-billion-bid-m6-betting-easier-antitrust-path) (Reuters)
+- Meta perde no tribunal da UE (https://live.euronext.com/en/financial-news/meta-loses-fight-eu-data-dispute-court-confirms-eu-regulatory-power) (Reuters)
+- Índia desiste de regra do chip para o WhatsApp (https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece) (Reuters / The Hindu)
+- Beast Games no Coliseu vira briga em Roma (https://apnews.com/article/italy-rome-colosseum-mrbeast-1d5647e8d91ce676d55bf09df38b9529) (AP)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>30:50</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — quinta-feira, 10 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
