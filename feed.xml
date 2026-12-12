@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:07:36 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,131 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — sábado, 12 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-12:entreouvido-por-ai/ep-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Fim da maratona fiscal: a Câmara aprova a PEC do ajuste em segundo turno (362 x 121), derruba a trava de repasses a estados e municípios e o teto para doações de empresas a campanhas, e o Congresso promulga a Emenda Constitucional 143 no mesmo dia. O projeto que taxa big techs e bancos vai à sanção, sem o desconto da Cide-Digital para serviços essenciais. Dólar a R$ 5,75; Ibovespa perde 3% na semana. Lá fora, Putin aceita trégua de fim de ano na Ucrânia no dia de um carro-bomba em Kiev, a Câmara dos EUA vota para frear a guerra no Irã e o petróleo cai quase 6%, o Senado americano evita a paralisação do governo e Eisenkot tem o primeiro dia no cargo. No VC, Valor Capital e DFC, Factorial, Karman, ZaiNar e Prime Minute. Na IA, GPT-6.3 Astra, o novo alerta de risco da Anthropic, os agentes da Northway e drones russos com IA. Na mídia, a Cide-Digital final, a "quarta janela" da Reuters, a Skydance unificando streaming e a venda de anúncios em canais FAST.
+
+## Bloco 1 — Política, geopolítica e economia
+- Câmara aprova PEC do ajuste fiscal em dois turnos; texto promulgado como EC 143 (https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira) (Agência Câmara) · 362 x 121 no 2º turno (https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml) (g1)
+- Trechos retirados: trava do FPE/FPM/Fundeb, teto de doações de empresas e precatórios (https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao) (Agência Senado) · CNN Brasil (https://www.cnnbrasil.com.br/politica/camara-aprova-em-2-turno-pec-do-ajuste-fiscal/)
+- Câmara reverte mudanças do Senado e PL do ajuste vai à sanção (https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao) (JOTA) · O que diz o texto final (https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao) (Agência Senado)
+- Dólar cai a R$ 5,75, mas sobe 0,74% na semana; Ibovespa -3% na semana (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana) (Agência Brasil)
+- Fachin devolve a Mendonça o comando do caso Master (https://www.jota.info/newsletters/jota-principal/aprovacao-pacote-fiscal-governabilidade-lula-4) (JOTA)
+- Pesqueiro afunda no RS; 15 desaparecidos (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+- Putin aceita trégua de Ano-Novo e Natal ortodoxo na Ucrânia (https://www.investing.com/news/world-news/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine-5082538) (Reuters)
+- Carro-bomba em Kiev mata general; ataques a ônibus matam 25 (https://www.reuters.com/3fec1b0a85a0/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/) (Reuters)
+- Câmara dos EUA aprova resolução para frear a guerra no Irã, 213 x 208 (https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html) (CNBC) · Petróleo cai ao menor nível desde agosto (https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html) (Reuters)
+- Senado dos EUA evita paralisação do governo até 19 de março (https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74) (AP)
+- Eisenkot promete reforçar o Exército no primeiro dia (https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/) (Reuters)
+- Houthis ameaçam Riad e Jidá; FMI e a dívida da Ucrânia (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+
+## Bloco 2 — VC e startups
+- Valor Capital levanta US$ 400 mi com a DFC para IA na América Latina (https://pipelinevalor.globo.com/mercado/noticia/valor-capital-levanta-us-400-mi-com-governo-dos-eua-para-ia-na-america-latina.ghtml) (Pipeline / Valor)
+- Factorial faz duas aquisições e abre laboratório de agentes de IA (https://startupscombr.beehiiv.com/p/factorial-faz-duas-aquisic-o-es-e-abre-laborato-rio-de-agentes-de-ia) (Startups)
+- Rodadas de dezembro no Brasil (https://signals.getkrest.app/funding/brazil/2026-12) (Krest Signal)
+- Karman Industries levanta US$ 320 mi para resfriar data centers (https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) (TechCrunch)
+- ZaiNar levanta US$ 190 mi; as rodadas do dia (https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more/) (Tech Startups)
+- Prime Minute soma US$ 24,5 mi contra incêndios florestais (https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/) (TechCrunch)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI lança o GPT-6.3 Astra (https://openai.com/index/introducing-gpt-6-3-astra) (OpenAI)
+- Anthropic eleva para "incerto" o risco de IA automatizar pesquisa de IA (https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain) (Reuters / The Straits Times) · Relatório da Anthropic (https://www.anthropic.com/news/risk-report-updates)
+- Northway resolve 82% dos atendimentos sem humanos (https://revistapegn.globo.com/startups/noticia/2026/12/startup-brasileira-que-chamou-atencao-da-openai-ja-resolve-82percent-dos-atendimentos-sem-humanos.ghtml) (PEGN)
+- Drones russos com reconhecimento de alvo por IA (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+- Gemini ganha novos apps conectados (https://metarix.io/news/2026-12-11) (Metarix)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara derruba desconto da Cide-Digital para serviços essenciais (https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao) (JOTA) · IAB Brasil defende teto de 2% (https://economia.uol.com.br/noticias/redacao/2026/12/09/iab-brasil-rejeita-cide-digital-de-5-e-propoe-aliquota-maxima-de-2.ghtm) (UOL)
+- Reuters cria mercado para o jornalismo em IA corporativa (https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/) (Digiday)
+- Paramount+ e HBO Max vão virar um só serviço (https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/) (Polygon)
+- Canal+ Áustria inclui HBO Max no pacote de TV paga (https://www.mediaplaynews.com/frances-canal-brings-hbo-max-into-its-austrian-pay-tv-package/) (Media Play News)
+- AMC Global Media vai vender anúncios dos canais FAST da Lionsgate (https://tvnewscheck.com/business/article/amc-global-media-to-manage-advertising-sales-for-lionsgates-free-streaming-channels/) (Hollywood Reporter / TV News Check)</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Fim da maratona fiscal: a Câmara aprova a PEC do ajuste em segundo turno (362 x 121), derruba a trava de repasses a estados e municípios e o teto para doações de empresas a campanhas, e o Congresso promulga a Emenda Constitucional 143 no mesmo dia. O projeto que taxa big techs e bancos vai à sanção, sem o desconto da Cide-Digital para serviços essenciais. Dólar a R$ 5,75; Ibovespa perde 3% na semana. Lá fora, Putin aceita trégua de fim de ano na Ucrânia no dia de um carro-bomba em Kiev, a Câmara dos EUA vota para frear a guerra no Irã e o petróleo cai quase 6%, o Senado americano evita a paralisação do governo e Eisenkot tem o primeiro dia no cargo. No VC, Valor Capital e DFC, Factorial, Karman, ZaiNar e Prime Minute. Na IA, GPT-6.3 Astra, o novo alerta de risco da Anthropic, os agentes da Northway e drones russos com IA. Na mídia, a Cide-Digital final, a &amp;quot;quarta janela&amp;quot; da Reuters, a Skydance unificando streaming e a venda de anúncios em canais FAST.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"&gt;Câmara aprova PEC do ajuste fiscal em dois turnos; texto promulgado como EC 143&lt;/a&gt; (Agência Câmara) · &lt;a href="https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml"&gt;362 x 121 no 2º turno&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao"&gt;Trechos retirados: trava do FPE/FPM/Fundeb, teto de doações de empresas e precatórios&lt;/a&gt; (Agência Senado) · &lt;a href="https://www.cnnbrasil.com.br/politica/camara-aprova-em-2-turno-pec-do-ajuste-fiscal/"&gt;CNN Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao"&gt;Câmara reverte mudanças do Senado e PL do ajuste vai à sanção&lt;/a&gt; (JOTA) · &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"&gt;O que diz o texto final&lt;/a&gt; (Agência Senado)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"&gt;Dólar cai a R$ 5,75, mas sobe 0,74% na semana; Ibovespa -3% na semana&lt;/a&gt; (Agência Brasil)&lt;br/&gt;
+- &lt;a href="https://www.jota.info/newsletters/jota-principal/aprovacao-pacote-fiscal-governabilidade-lula-4"&gt;Fachin devolve a Mendonça o comando do caso Master&lt;/a&gt; (JOTA)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary"&gt;Pesqueiro afunda no RS; 15 desaparecidos&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/world-news/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine-5082538"&gt;Putin aceita trégua de Ano-Novo e Natal ortodoxo na Ucrânia&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/3fec1b0a85a0/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"&gt;Carro-bomba em Kiev mata general; ataques a ônibus matam 25&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"&gt;Câmara dos EUA aprova resolução para frear a guerra no Irã, 213 x 208&lt;/a&gt; (CNBC) · &lt;a href="https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"&gt;Petróleo cai ao menor nível desde agosto&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74"&gt;Senado dos EUA evita paralisação do governo até 19 de março&lt;/a&gt; (AP)&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/"&gt;Eisenkot promete reforçar o Exército no primeiro dia&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary"&gt;Houthis ameaçam Riad e Jidá; FMI e a dívida da Ucrânia&lt;/a&gt; (Reuters)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/mercado/noticia/valor-capital-levanta-us-400-mi-com-governo-dos-eua-para-ia-na-america-latina.ghtml"&gt;Valor Capital levanta US$ 400 mi com a DFC para IA na América Latina&lt;/a&gt; (Pipeline / Valor)&lt;br/&gt;
+- &lt;a href="https://startupscombr.beehiiv.com/p/factorial-faz-duas-aquisic-o-es-e-abre-laborato-rio-de-agentes-de-ia"&gt;Factorial faz duas aquisições e abre laboratório de agentes de IA&lt;/a&gt; (Startups)&lt;br/&gt;
+- &lt;a href="https://signals.getkrest.app/funding/brazil/2026-12"&gt;Rodadas de dezembro no Brasil&lt;/a&gt; (Krest Signal)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"&gt;Karman Industries levanta US$ 320 mi para resfriar data centers&lt;/a&gt; (TechCrunch)&lt;br/&gt;
+- &lt;a href="https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more/"&gt;ZaiNar levanta US$ 190 mi; as rodadas do dia&lt;/a&gt; (Tech Startups)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"&gt;Prime Minute soma US$ 24,5 mi contra incêndios florestais&lt;/a&gt; (TechCrunch)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://openai.com/index/introducing-gpt-6-3-astra"&gt;OpenAI lança o GPT-6.3 Astra&lt;/a&gt; (OpenAI)&lt;br/&gt;
+- &lt;a href="https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain"&gt;Anthropic eleva para &amp;quot;incerto&amp;quot; o risco de IA automatizar pesquisa de IA&lt;/a&gt; (Reuters / The Straits Times) · &lt;a href="https://www.anthropic.com/news/risk-report-updates"&gt;Relatório da Anthropic&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://revistapegn.globo.com/startups/noticia/2026/12/startup-brasileira-que-chamou-atencao-da-openai-ja-resolve-82percent-dos-atendimentos-sem-humanos.ghtml"&gt;Northway resolve 82% dos atendimentos sem humanos&lt;/a&gt; (PEGN)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary"&gt;Drones russos com reconhecimento de alvo por IA&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://metarix.io/news/2026-12-11"&gt;Gemini ganha novos apps conectados&lt;/a&gt; (Metarix)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao"&gt;Câmara derruba desconto da Cide-Digital para serviços essenciais&lt;/a&gt; (JOTA) · &lt;a href="https://economia.uol.com.br/noticias/redacao/2026/12/09/iab-brasil-rejeita-cide-digital-de-5-e-propoe-aliquota-maxima-de-2.ghtm"&gt;IAB Brasil defende teto de 2%&lt;/a&gt; (UOL)&lt;br/&gt;
+- &lt;a href="https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/"&gt;Reuters cria mercado para o jornalismo em IA corporativa&lt;/a&gt; (Digiday)&lt;br/&gt;
+- &lt;a href="https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/"&gt;Paramount+ e HBO Max vão virar um só serviço&lt;/a&gt; (Polygon)&lt;br/&gt;
+- &lt;a href="https://www.mediaplaynews.com/frances-canal-brings-hbo-max-into-its-austrian-pay-tv-package/"&gt;Canal+ Áustria inclui HBO Max no pacote de TV paga&lt;/a&gt; (Media Play News)&lt;br/&gt;
+- &lt;a href="https://tvnewscheck.com/business/article/amc-global-media-to-manage-advertising-sales-for-lionsgates-free-streaming-channels/"&gt;AMC Global Media vai vender anúncios dos canais FAST da Lionsgate&lt;/a&gt; (Hollywood Reporter / TV News Check)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-12/entreouvido-por-ai-2026-12-12.mp3" length="42696454" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — sábado, 12 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Fim da maratona fiscal: a Câmara aprova a PEC do ajuste em segundo turno (362 x 121), derruba a trava de repasses a estados e municípios e o teto para doações de empresas a campanhas, e o Congresso promulga a Emenda Constitucional 143 no mesmo dia. O projeto que taxa big techs e bancos vai à sanção, sem o desconto da Cide-Digital para serviços essenciais. Dólar a R$ 5,75; Ibovespa perde 3% na semana. Lá fora, Putin aceita trégua de fim de ano na Ucrânia no dia de um carro-bomba em Kiev, a Câmara dos EUA vota para frear a guerra no Irã e o petróleo cai quase 6%, o Senado americano evita a paralisação do governo e Eisenkot tem o primeiro dia no cargo. No VC, Valor Capital e DFC, Factorial, Karman, ZaiNar e Prime Minute. Na IA, GPT-6.3 Astra, o novo alerta de risco da Anthropic, os agentes da Northway e drones russos com IA. Na mídia, a Cide-Digital final, a "quarta janela" da Reuters, a Skydance unificando streaming e a venda de anúncios em canais FAST.
+
+## Bloco 1 — Política, geopolítica e economia
+- Câmara aprova PEC do ajuste fiscal em dois turnos; texto promulgado como EC 143 (https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira) (Agência Câmara) · 362 x 121 no 2º turno (https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml) (g1)
+- Trechos retirados: trava do FPE/FPM/Fundeb, teto de doações de empresas e precatórios (https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao) (Agência Senado) · CNN Brasil (https://www.cnnbrasil.com.br/politica/camara-aprova-em-2-turno-pec-do-ajuste-fiscal/)
+- Câmara reverte mudanças do Senado e PL do ajuste vai à sanção (https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao) (JOTA) · O que diz o texto final (https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao) (Agência Senado)
+- Dólar cai a R$ 5,75, mas sobe 0,74% na semana; Ibovespa -3% na semana (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana) (Agência Brasil)
+- Fachin devolve a Mendonça o comando do caso Master (https://www.jota.info/newsletters/jota-principal/aprovacao-pacote-fiscal-governabilidade-lula-4) (JOTA)
+- Pesqueiro afunda no RS; 15 desaparecidos (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+- Putin aceita trégua de Ano-Novo e Natal ortodoxo na Ucrânia (https://www.investing.com/news/world-news/russias-putin-agrees-to-a-holiday-ceasefire-in-ukraine-5082538) (Reuters)
+- Carro-bomba em Kiev mata general; ataques a ônibus matam 25 (https://www.reuters.com/3fec1b0a85a0/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/) (Reuters)
+- Câmara dos EUA aprova resolução para frear a guerra no Irã, 213 x 208 (https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html) (CNBC) · Petróleo cai ao menor nível desde agosto (https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html) (Reuters)
+- Senado dos EUA evita paralisação do governo até 19 de março (https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74) (AP)
+- Eisenkot promete reforçar o Exército no primeiro dia (https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/) (Reuters)
+- Houthis ameaçam Riad e Jidá; FMI e a dívida da Ucrânia (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+
+## Bloco 2 — VC e startups
+- Valor Capital levanta US$ 400 mi com a DFC para IA na América Latina (https://pipelinevalor.globo.com/mercado/noticia/valor-capital-levanta-us-400-mi-com-governo-dos-eua-para-ia-na-america-latina.ghtml) (Pipeline / Valor)
+- Factorial faz duas aquisições e abre laboratório de agentes de IA (https://startupscombr.beehiiv.com/p/factorial-faz-duas-aquisic-o-es-e-abre-laborato-rio-de-agentes-de-ia) (Startups)
+- Rodadas de dezembro no Brasil (https://signals.getkrest.app/funding/brazil/2026-12) (Krest Signal)
+- Karman Industries levanta US$ 320 mi para resfriar data centers (https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) (TechCrunch)
+- ZaiNar levanta US$ 190 mi; as rodadas do dia (https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more/) (Tech Startups)
+- Prime Minute soma US$ 24,5 mi contra incêndios florestais (https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/) (TechCrunch)
+
+## Bloco 3 — Inteligência artificial
+- OpenAI lança o GPT-6.3 Astra (https://openai.com/index/introducing-gpt-6-3-astra) (OpenAI)
+- Anthropic eleva para "incerto" o risco de IA automatizar pesquisa de IA (https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain) (Reuters / The Straits Times) · Relatório da Anthropic (https://www.anthropic.com/news/risk-report-updates)
+- Northway resolve 82% dos atendimentos sem humanos (https://revistapegn.globo.com/startups/noticia/2026/12/startup-brasileira-que-chamou-atencao-da-openai-ja-resolve-82percent-dos-atendimentos-sem-humanos.ghtml) (PEGN)
+- Drones russos com reconhecimento de alvo por IA (https://www.devdiscourse.com/article/international/4020307-reuters-world-news-summary) (Reuters)
+- Gemini ganha novos apps conectados (https://metarix.io/news/2026-12-11) (Metarix)
+
+## Bloco 4 — Mídia, software e plataformas
+- Câmara derruba desconto da Cide-Digital para serviços essenciais (https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao) (JOTA) · IAB Brasil defende teto de 2% (https://economia.uol.com.br/noticias/redacao/2026/12/09/iab-brasil-rejeita-cide-digital-de-5-e-propoe-aliquota-maxima-de-2.ghtm) (UOL)
+- Reuters cria mercado para o jornalismo em IA corporativa (https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/) (Digiday)
+- Paramount+ e HBO Max vão virar um só serviço (https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/) (Polygon)
+- Canal+ Áustria inclui HBO Max no pacote de TV paga (https://www.mediaplaynews.com/frances-canal-brings-hbo-max-into-its-austrian-pay-tv-package/) (Media Play News)
+- AMC Global Media vai vender anúncios dos canais FAST da Lionsgate (https://tvnewscheck.com/business/article/amc-global-media-to-manage-advertising-sales-for-lionsgates-free-streaming-channels/) (Hollywood Reporter / TV News Check)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:39</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — sexta-feira, 11 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
