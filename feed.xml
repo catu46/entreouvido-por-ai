@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 08:07:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:09:43 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,116 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — domingo, 13 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-13:entreouvido-por-ai/ep-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+A três dias da primeira etapa da escala 5x2, a PGR pede ao STF que adie a redução para 42 horas; o julgamento virtual é nesta segunda e terça, e Lula defende manter a data. Lula adia os novos ministros para depois do G20 e promete um projeto contra supersalários; o salário mínimo de 2027 fica em R$ 1.743; o STF pode retomar na quarta a discussão sobre investigar Moraes no caso Master; e a Aneel aprova a tarifa de energia por horário. Lá fora, G20 em Miami com jantar entre Trump e Xi, explosões numa fábrica na Sérvia, ataque a uma mesquita em Milwaukee, Suprema Corte dos EUA e os procuradores de Trump, bombardeio na Colômbia, garimpo no Peru e a invasão de sistemas de imigração em seis países. No VC, o melhor ano de unicórnios no Brasil desde 2021, a Pixel AI com a Rebels Ventures e os US$ 10 bilhões da Blue Origin. Na IA, os agentes da Azos, a matemática transformada pela IA, xadrez, Alice Huang e a Megaspeed, e as ações de Tom Brown. Na mídia, a Netflix leva a Copa nos EUA, a tese do plano gratuito, a BuzzFeed TV e o novo aperto da Índia sobre o WhatsApp.
+
+## Bloco 1 — Política, geopolítica e economia
+- PGR pede que STF adie a primeira etapa da 5x2 (https://oglobo.globo.com/economia/noticia/2026/12/11/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada-prevista-para-16-de-dezembro.ghtml) (O Globo) · Julgamento em 14 e 15/12 e a fala de Lula (https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/pgr-pede-adiamento-do-inicio-da-escala-5x2-antes-de-julgamento-do-stf) (TV Brasil)
+- Lula fala em reformas política e do Judiciário e adia novos ministros (https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml) (g1)
+- Salário mínimo de R$ 1.743 em 2027 (https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/) (InfoMoney / Agência O Globo)
+- Semana que vem promete novas emoções no caso Master (https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/semana-que-vem-promete-emocoes-no-caso-master.ghtml) (O Globo — Lauro Jardim)
+- Aneel aprova a Tarifa Hora Certa (https://economia.uol.com.br/noticias/reuters/2026/12/11/aneel-aprova-introducao-da-tarifa-horaria-de-energia-para-milhoes-de-consumidores.htm) (Reuters / UOL)
+- Trump recebe Xi para jantar no G20; trégua vence em 10/1 (https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda) (Reuters / The Business Times) · Anadolu (https://aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960) · China confirma viagem de Xi (https://apnews.com/article/china-xi-jinping-g20-trump-94e8982d64faf43f20c6ef1e95e9efc1) (AP)
+- Explosões em fábrica na Sérvia matam 11 e ferem mais de 1.700 (https://www.reuters.com/3fec1b0a85a0/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/) (Reuters)
+- Ataque a mesquita em Milwaukee; garimpo informal no Peru (https://www.devdiscourse.com/article/international/4020398-reuters-world-news-summary) (Reuters) · Peru (https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary) (Reuters)
+- Suprema Corte vai julgar procuradores interinos de Trump (https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290) (NBC News) · CNN (https://www.cnn.com/2026/12/11/politics/supreme-court-prosecutors-trump-senate-confirmation-us-attorneys)
+- Bombardeio na Colômbia deixa ao menos 20 mortos (https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/) (CNN Brasil)
+- Invasão de sistemas de imigração em seis países (https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354) (DW)
+
+## Bloco 2 — VC e startups
+- Brasil tem a melhor safra de unicórnios desde 2021 com a Mottu (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-brasil-tem-a-melhor-safra-de-unicornios-desde-2021-com-aporte-na-mottu/) (Bloomberg Línea)
+- Rebels Ventures investe na Pixel AI (https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/) (NeoFeed)
+- As 10 maiores rodadas da semana: Blue Origin, Amca, Atom Computing, Overland AI, Kaon, Giga Energy (https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/) (Crunchbase News)
+
+## Bloco 3 — Inteligência artificial
+- Na Azos, agentes de IA já fazem parte do organograma (https://www.sonhoseguro.com.br/2026/12/na-azos-agentes-de-inteligencia-artificial-ja-fazem-parte-do-organograma/) (Sonho Seguro)
+- A IA vira de cabeça para baixo a matemática (https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462) (Reuters)
+- Sindarov, campeão mundial de xadrez aos 21 (https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e) (Wall Street Journal)
+- Alice Huang seguiu comandando negócios ligados à Megaspeed (https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters / CNBC)
+- Tom Brown, da Anthropic, doa ações via Trump Accounts (https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html) (CNBC)
+- Dario Amodei no 60 Minutes (https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
+
+## Bloco 4 — Mídia, software e plataformas
+- Netflix leva os direitos das Copas de 2030 e 2034 nos EUA (https://apnews.com/article/netflix-world-cup-a6b8a97a87f50a16f09a32ae26b90735) (AP) · Axios (https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034) · BBC (https://www.bbc.com/sport/football/articles/cw30g4lge94lo) · The Guardian (https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups)
+- Netflix Catches Its Breath; BuzzFeed TV (https://www.linkedin.com/pulse/netflix-catches-its-breath-19-reasons-youll-love-buzzfeed-alan-wolk-qszyc) (Alan Wolk / TVREV)
+- Índia aperta regras de vínculo ao chip para WhatsApp (https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096) (Reuters / CNA)</description>
+      <content:encoded>&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;A três dias da primeira etapa da escala 5x2, a PGR pede ao STF que adie a redução para 42 horas; o julgamento virtual é nesta segunda e terça, e Lula defende manter a data. Lula adia os novos ministros para depois do G20 e promete um projeto contra supersalários; o salário mínimo de 2027 fica em R$ 1.743; o STF pode retomar na quarta a discussão sobre investigar Moraes no caso Master; e a Aneel aprova a tarifa de energia por horário. Lá fora, G20 em Miami com jantar entre Trump e Xi, explosões numa fábrica na Sérvia, ataque a uma mesquita em Milwaukee, Suprema Corte dos EUA e os procuradores de Trump, bombardeio na Colômbia, garimpo no Peru e a invasão de sistemas de imigração em seis países. No VC, o melhor ano de unicórnios no Brasil desde 2021, a Pixel AI com a Rebels Ventures e os US$ 10 bilhões da Blue Origin. Na IA, os agentes da Azos, a matemática transformada pela IA, xadrez, Alice Huang e a Megaspeed, e as ações de Tom Brown. Na mídia, a Netflix leva a Copa nos EUA, a tese do plano gratuito, a BuzzFeed TV e o novo aperto da Índia sobre o WhatsApp.&lt;/p&gt;
+&lt;p&gt;## Bloco 1 — Política, geopolítica e economia&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/11/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada-prevista-para-16-de-dezembro.ghtml"&gt;PGR pede que STF adie a primeira etapa da 5x2&lt;/a&gt; (O Globo) · &lt;a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/pgr-pede-adiamento-do-inicio-da-escala-5x2-antes-de-julgamento-do-stf"&gt;Julgamento em 14 e 15/12 e a fala de Lula&lt;/a&gt; (TV Brasil)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"&gt;Lula fala em reformas política e do Judiciário e adia novos ministros&lt;/a&gt; (g1)&lt;br/&gt;
+- &lt;a href="https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/"&gt;Salário mínimo de R$ 1.743 em 2027&lt;/a&gt; (InfoMoney / Agência O Globo)&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/semana-que-vem-promete-emocoes-no-caso-master.ghtml"&gt;Semana que vem promete novas emoções no caso Master&lt;/a&gt; (O Globo — Lauro Jardim)&lt;br/&gt;
+- &lt;a href="https://economia.uol.com.br/noticias/reuters/2026/12/11/aneel-aprova-introducao-da-tarifa-horaria-de-energia-para-milhoes-de-consumidores.htm"&gt;Aneel aprova a Tarifa Hora Certa&lt;/a&gt; (Reuters / UOL)&lt;br/&gt;
+- &lt;a href="https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda"&gt;Trump recebe Xi para jantar no G20; trégua vence em 10/1&lt;/a&gt; (Reuters / The Business Times) · &lt;a href="https://aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"&gt;Anadolu&lt;/a&gt; · &lt;a href="https://apnews.com/article/china-xi-jinping-g20-trump-94e8982d64faf43f20c6ef1e95e9efc1"&gt;China confirma viagem de Xi&lt;/a&gt; (AP)&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/3fec1b0a85a0/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"&gt;Explosões em fábrica na Sérvia matam 11 e ferem mais de 1.700&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.devdiscourse.com/article/international/4020398-reuters-world-news-summary"&gt;Ataque a mesquita em Milwaukee; garimpo informal no Peru&lt;/a&gt; (Reuters) · &lt;a href="https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary"&gt;Peru&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"&gt;Suprema Corte vai julgar procuradores interinos de Trump&lt;/a&gt; (NBC News) · &lt;a href="https://www.cnn.com/2026/12/11/politics/supreme-court-prosecutors-trump-senate-confirmation-us-attorneys"&gt;CNN&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/"&gt;Bombardeio na Colômbia deixa ao menos 20 mortos&lt;/a&gt; (CNN Brasil)&lt;br/&gt;
+- &lt;a href="https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354"&gt;Invasão de sistemas de imigração em seis países&lt;/a&gt; (DW)&lt;/p&gt;
+&lt;p&gt;## Bloco 2 — VC e startups&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/startups/rodadas-da-semana-brasil-tem-a-melhor-safra-de-unicornios-desde-2021-com-aporte-na-mottu/"&gt;Brasil tem a melhor safra de unicórnios desde 2021 com a Mottu&lt;/a&gt; (Bloomberg Línea)&lt;br/&gt;
+- &lt;a href="https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/"&gt;Rebels Ventures investe na Pixel AI&lt;/a&gt; (NeoFeed)&lt;br/&gt;
+- &lt;a href="https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"&gt;As 10 maiores rodadas da semana: Blue Origin, Amca, Atom Computing, Overland AI, Kaon, Giga Energy&lt;/a&gt; (Crunchbase News)&lt;/p&gt;
+&lt;p&gt;## Bloco 3 — Inteligência artificial&lt;br/&gt;
+- &lt;a href="https://www.sonhoseguro.com.br/2026/12/na-azos-agentes-de-inteligencia-artificial-ja-fazem-parte-do-organograma/"&gt;Na Azos, agentes de IA já fazem parte do organograma&lt;/a&gt; (Sonho Seguro)&lt;br/&gt;
+- &lt;a href="https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462"&gt;A IA vira de cabeça para baixo a matemática&lt;/a&gt; (Reuters)&lt;br/&gt;
+- &lt;a href="https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e"&gt;Sindarov, campeão mundial de xadrez aos 21&lt;/a&gt; (Wall Street Journal)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html"&gt;Alice Huang seguiu comandando negócios ligados à Megaspeed&lt;/a&gt; (Reuters / CNBC)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"&gt;Tom Brown, da Anthropic, doa ações via Trump Accounts&lt;/a&gt; (CNBC)&lt;br/&gt;
+- &lt;a href="https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"&gt;Dario Amodei no 60 Minutes&lt;/a&gt; (CBS News)&lt;/p&gt;
+&lt;p&gt;## Bloco 4 — Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://apnews.com/article/netflix-world-cup-a6b8a97a87f50a16f09a32ae26b90735"&gt;Netflix leva os direitos das Copas de 2030 e 2034 nos EUA&lt;/a&gt; (AP) · &lt;a href="https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034"&gt;Axios&lt;/a&gt; · &lt;a href="https://www.bbc.com/sport/football/articles/cw30g4lge94lo"&gt;BBC&lt;/a&gt; · &lt;a href="https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups"&gt;The Guardian&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.linkedin.com/pulse/netflix-catches-its-breath-19-reasons-youll-love-buzzfeed-alan-wolk-qszyc"&gt;Netflix Catches Its Breath; BuzzFeed TV&lt;/a&gt; (Alan Wolk / TVREV)&lt;br/&gt;
+- &lt;a href="https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096"&gt;Índia aperta regras de vínculo ao chip para WhatsApp&lt;/a&gt; (Reuters / CNA)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-13/entreouvido-por-ai-2026-12-13.mp3" length="42977950" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — domingo, 13 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+A três dias da primeira etapa da escala 5x2, a PGR pede ao STF que adie a redução para 42 horas; o julgamento virtual é nesta segunda e terça, e Lula defende manter a data. Lula adia os novos ministros para depois do G20 e promete um projeto contra supersalários; o salário mínimo de 2027 fica em R$ 1.743; o STF pode retomar na quarta a discussão sobre investigar Moraes no caso Master; e a Aneel aprova a tarifa de energia por horário. Lá fora, G20 em Miami com jantar entre Trump e Xi, explosões numa fábrica na Sérvia, ataque a uma mesquita em Milwaukee, Suprema Corte dos EUA e os procuradores de Trump, bombardeio na Colômbia, garimpo no Peru e a invasão de sistemas de imigração em seis países. No VC, o melhor ano de unicórnios no Brasil desde 2021, a Pixel AI com a Rebels Ventures e os US$ 10 bilhões da Blue Origin. Na IA, os agentes da Azos, a matemática transformada pela IA, xadrez, Alice Huang e a Megaspeed, e as ações de Tom Brown. Na mídia, a Netflix leva a Copa nos EUA, a tese do plano gratuito, a BuzzFeed TV e o novo aperto da Índia sobre o WhatsApp.
+
+## Bloco 1 — Política, geopolítica e economia
+- PGR pede que STF adie a primeira etapa da 5x2 (https://oglobo.globo.com/economia/noticia/2026/12/11/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada-prevista-para-16-de-dezembro.ghtml) (O Globo) · Julgamento em 14 e 15/12 e a fala de Lula (https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/pgr-pede-adiamento-do-inicio-da-escala-5x2-antes-de-julgamento-do-stf) (TV Brasil)
+- Lula fala em reformas política e do Judiciário e adia novos ministros (https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml) (g1)
+- Salário mínimo de R$ 1.743 em 2027 (https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/) (InfoMoney / Agência O Globo)
+- Semana que vem promete novas emoções no caso Master (https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/semana-que-vem-promete-emocoes-no-caso-master.ghtml) (O Globo — Lauro Jardim)
+- Aneel aprova a Tarifa Hora Certa (https://economia.uol.com.br/noticias/reuters/2026/12/11/aneel-aprova-introducao-da-tarifa-horaria-de-energia-para-milhoes-de-consumidores.htm) (Reuters / UOL)
+- Trump recebe Xi para jantar no G20; trégua vence em 10/1 (https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda) (Reuters / The Business Times) · Anadolu (https://aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960) · China confirma viagem de Xi (https://apnews.com/article/china-xi-jinping-g20-trump-94e8982d64faf43f20c6ef1e95e9efc1) (AP)
+- Explosões em fábrica na Sérvia matam 11 e ferem mais de 1.700 (https://www.reuters.com/3fec1b0a85a0/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/) (Reuters)
+- Ataque a mesquita em Milwaukee; garimpo informal no Peru (https://www.devdiscourse.com/article/international/4020398-reuters-world-news-summary) (Reuters) · Peru (https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary) (Reuters)
+- Suprema Corte vai julgar procuradores interinos de Trump (https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290) (NBC News) · CNN (https://www.cnn.com/2026/12/11/politics/supreme-court-prosecutors-trump-senate-confirmation-us-attorneys)
+- Bombardeio na Colômbia deixa ao menos 20 mortos (https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/) (CNN Brasil)
+- Invasão de sistemas de imigração em seis países (https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354) (DW)
+
+## Bloco 2 — VC e startups
+- Brasil tem a melhor safra de unicórnios desde 2021 com a Mottu (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-brasil-tem-a-melhor-safra-de-unicornios-desde-2021-com-aporte-na-mottu/) (Bloomberg Línea)
+- Rebels Ventures investe na Pixel AI (https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/) (NeoFeed)
+- As 10 maiores rodadas da semana: Blue Origin, Amca, Atom Computing, Overland AI, Kaon, Giga Energy (https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/) (Crunchbase News)
+
+## Bloco 3 — Inteligência artificial
+- Na Azos, agentes de IA já fazem parte do organograma (https://www.sonhoseguro.com.br/2026/12/na-azos-agentes-de-inteligencia-artificial-ja-fazem-parte-do-organograma/) (Sonho Seguro)
+- A IA vira de cabeça para baixo a matemática (https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462) (Reuters)
+- Sindarov, campeão mundial de xadrez aos 21 (https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e) (Wall Street Journal)
+- Alice Huang seguiu comandando negócios ligados à Megaspeed (https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters / CNBC)
+- Tom Brown, da Anthropic, doa ações via Trump Accounts (https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html) (CNBC)
+- Dario Amodei no 60 Minutes (https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
+
+## Bloco 4 — Mídia, software e plataformas
+- Netflix leva os direitos das Copas de 2030 e 2034 nos EUA (https://apnews.com/article/netflix-world-cup-a6b8a97a87f50a16f09a32ae26b90735) (AP) · Axios (https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034) · BBC (https://www.bbc.com/sport/football/articles/cw30g4lge94lo) · The Guardian (https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups)
+- Netflix Catches Its Breath; BuzzFeed TV (https://www.linkedin.com/pulse/netflix-catches-its-breath-19-reasons-youll-love-buzzfeed-alan-wolk-qszyc) (Alan Wolk / TVREV)
+- Índia aperta regras de vínculo ao chip para WhatsApp (https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096) (Reuters / CNA)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>29:51</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — sábado, 12 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
