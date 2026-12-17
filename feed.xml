@@ -5,11 +5,11 @@
     <link>https://catu46.github.io/entreouvido-por-ai/</link>
     <language>pt-br</language>
     <copyright>© 2026 Artur Ururahy</copyright>
-    <description>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</description>
+    <description>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 08:24:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:50:48 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
-    <itunes:summary>Boletim diário em português sobre política, geopolítica e economia, capital de risco e startups, inteligência artificial, e mídia, software e plataformas.</itunes:summary>
+    <itunes:summary>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
@@ -26,6 +26,71 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — VC e IA: quinta-feira, 17 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-17:entreouvido-por-ai/ep-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Edição curta de VC e IA. No Brasil, a Avenia, emissora da stablecoin BRLA, pede ao Banco Central o controle integral da Woovi, instituição de pagamento ligada ao Pix; a Jumpad, do cofundador do Mercado Bitcoin, capta US$ 2,6 milhões em seed; e a Cervello compra a WTI com caixa próprio. Lá fora, a Ramp capta US$ 3 bilhões a US$ 78 bilhões e a Databricks levanta US$ 4 bilhões a US$ 236 bilhões. Na IA, a VIC, da BBTS, já negociou quase R$ 200 milhões em dívidas do Banco do Brasil pelo WhatsApp; a Nuvemshop soma R$ 50 milhões em vendas iniciadas por agentes de IA; e Nubank e BTG abrem as contas a assistentes de IA.
+
+## VC Brasil
+- Avenia quer comprar a Woovi (https://startupdrops.com.br/rodadas/avenia-quer-comprar-a-woovi/) (StartupDrops / Valor Econômico)
+- Jumpad, do fundador do MB, capta US$ 2,6 mi (https://startupdrops.com.br/rodadas/jumpad-fundador-mb-capta-2-6-mi/) (StartupDrops / Brazil Journal)
+- Cervello compra a WTI sem earn-out (https://startupdrops.com.br/rodadas/cervello-compra-a-wti-sem-earn-out/) (StartupDrops / Exame)
+
+## VC global
+- Ramp's valuation soars to $78 billion as investors bet big on AI fintech (https://www.reuters.com/technology/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-2026-12-16/) (Reuters) · TechCrunch (https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
+- Databricks' valuation soars to $236 billion as investors chase AI growth (https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/) (Reuters)
+
+## IA
+- IA da BBTS já negociou quase R$ 200 mi em dívidas no BB (https://www.letsmoney.com.br/credito/bbts-vic-ia-acordos-dividas-banco-do-brasil/) (Let's Money / Baguete)
+- Nuvemshop diz que vendas por agentes de IA chegaram a R$ 50 milhões em 2026 (https://bpmoney.com.br/inovacao/inteligencia-artificial/nuvemshop-agentes-ia-50-milhoes-vendas-2026/) (BPMoney)
+- Depois do Nubank, BTG Pactual também libera acesso de agentes (https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/) (Tecnoblog) · Nubank deixa ChatGPT e Claude consultarem a conta e prepararem Pix (https://www.mobilebit.com.br/tecnologia/2026/12/14/nubank-agentes-ia-conta/) (Mobile Bit)</description>
+      <content:encoded>&lt;p&gt;Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Edição curta de VC e IA. No Brasil, a Avenia, emissora da stablecoin BRLA, pede ao Banco Central o controle integral da Woovi, instituição de pagamento ligada ao Pix; a Jumpad, do cofundador do Mercado Bitcoin, capta US$ 2,6 milhões em seed; e a Cervello compra a WTI com caixa próprio. Lá fora, a Ramp capta US$ 3 bilhões a US$ 78 bilhões e a Databricks levanta US$ 4 bilhões a US$ 236 bilhões. Na IA, a VIC, da BBTS, já negociou quase R$ 200 milhões em dívidas do Banco do Brasil pelo WhatsApp; a Nuvemshop soma R$ 50 milhões em vendas iniciadas por agentes de IA; e Nubank e BTG abrem as contas a assistentes de IA.&lt;/p&gt;
+&lt;p&gt;## VC Brasil&lt;br/&gt;
+- &lt;a href="https://startupdrops.com.br/rodadas/avenia-quer-comprar-a-woovi/"&gt;Avenia quer comprar a Woovi&lt;/a&gt; (StartupDrops / Valor Econômico)&lt;br/&gt;
+- &lt;a href="https://startupdrops.com.br/rodadas/jumpad-fundador-mb-capta-2-6-mi/"&gt;Jumpad, do fundador do MB, capta US$ 2,6 mi&lt;/a&gt; (StartupDrops / Brazil Journal)&lt;br/&gt;
+- &lt;a href="https://startupdrops.com.br/rodadas/cervello-compra-a-wti-sem-earn-out/"&gt;Cervello compra a WTI sem earn-out&lt;/a&gt; (StartupDrops / Exame)&lt;/p&gt;
+&lt;p&gt;## VC global&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/technology/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-2026-12-16/"&gt;Ramp&amp;#x27;s valuation soars to $78 billion as investors bet big on AI fintech&lt;/a&gt; (Reuters) · &lt;a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"&gt;TechCrunch&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/"&gt;Databricks&amp;#x27; valuation soars to $236 billion as investors chase AI growth&lt;/a&gt; (Reuters)&lt;/p&gt;
+&lt;p&gt;## IA&lt;br/&gt;
+- &lt;a href="https://www.letsmoney.com.br/credito/bbts-vic-ia-acordos-dividas-banco-do-brasil/"&gt;IA da BBTS já negociou quase R$ 200 mi em dívidas no BB&lt;/a&gt; (Let&amp;#x27;s Money / Baguete)&lt;br/&gt;
+- &lt;a href="https://bpmoney.com.br/inovacao/inteligencia-artificial/nuvemshop-agentes-ia-50-milhoes-vendas-2026/"&gt;Nuvemshop diz que vendas por agentes de IA chegaram a R$ 50 milhões em 2026&lt;/a&gt; (BPMoney)&lt;br/&gt;
+- &lt;a href="https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/"&gt;Depois do Nubank, BTG Pactual também libera acesso de agentes&lt;/a&gt; (Tecnoblog) · &lt;a href="https://www.mobilebit.com.br/tecnologia/2026/12/14/nubank-agentes-ia-conta/"&gt;Nubank deixa ChatGPT e Claude consultarem a conta e prepararem Pix&lt;/a&gt; (Mobile Bit)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-17/entreouvido-por-ai-2026-12-17.mp3" length="14010870" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — VC e IA: quinta-feira, 17 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Edição curta de VC e IA. No Brasil, a Avenia, emissora da stablecoin BRLA, pede ao Banco Central o controle integral da Woovi, instituição de pagamento ligada ao Pix; a Jumpad, do cofundador do Mercado Bitcoin, capta US$ 2,6 milhões em seed; e a Cervello compra a WTI com caixa próprio. Lá fora, a Ramp capta US$ 3 bilhões a US$ 78 bilhões e a Databricks levanta US$ 4 bilhões a US$ 236 bilhões. Na IA, a VIC, da BBTS, já negociou quase R$ 200 milhões em dívidas do Banco do Brasil pelo WhatsApp; a Nuvemshop soma R$ 50 milhões em vendas iniciadas por agentes de IA; e Nubank e BTG abrem as contas a assistentes de IA.
+
+## VC Brasil
+- Avenia quer comprar a Woovi (https://startupdrops.com.br/rodadas/avenia-quer-comprar-a-woovi/) (StartupDrops / Valor Econômico)
+- Jumpad, do fundador do MB, capta US$ 2,6 mi (https://startupdrops.com.br/rodadas/jumpad-fundador-mb-capta-2-6-mi/) (StartupDrops / Brazil Journal)
+- Cervello compra a WTI sem earn-out (https://startupdrops.com.br/rodadas/cervello-compra-a-wti-sem-earn-out/) (StartupDrops / Exame)
+
+## VC global
+- Ramp's valuation soars to $78 billion as investors bet big on AI fintech (https://www.reuters.com/technology/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-2026-12-16/) (Reuters) · TechCrunch (https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
+- Databricks' valuation soars to $236 billion as investors chase AI growth (https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/) (Reuters)
+
+## IA
+- IA da BBTS já negociou quase R$ 200 mi em dívidas no BB (https://www.letsmoney.com.br/credito/bbts-vic-ia-acordos-dividas-banco-do-brasil/) (Let's Money / Baguete)
+- Nuvemshop diz que vendas por agentes de IA chegaram a R$ 50 milhões em 2026 (https://bpmoney.com.br/inovacao/inteligencia-artificial/nuvemshop-agentes-ia-50-milhoes-vendas-2026/) (BPMoney)
+- Depois do Nubank, BTG Pactual também libera acesso de agentes (https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/) (Tecnoblog) · Nubank deixa ChatGPT e Claude consultarem a conta e prepararem Pix (https://www.mobilebit.com.br/tecnologia/2026/12/14/nubank-agentes-ia-conta/) (Mobile Bit)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>9:44</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — segunda-feira, 14 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
