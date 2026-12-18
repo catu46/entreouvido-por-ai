@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 07:50:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:46:28 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,71 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — VC e IA: sexta-feira, 18 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-18:entreouvido-por-ai/ep-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Edição curta de VC e IA. No Brasil, levantamento da MSW Capital mostra recorde de R$ 3,27 bilhões captados por startups brasileiras de IA em 2026; a insurtech Avla, que tem o Brasil como maior mercado, levanta US$ 47 milhões; e a Bondy compra a Botnicks por troca de ações. Lá fora, Physical Intelligence capta US$ 1,5 bilhão a US$ 20,6 bilhões e a Cyera levanta US$ 1 bilhão a US$ 20 bilhões. Em IA, dados da Clara revelam que o gasto de empresas brasileiras com a tecnologia mais que quadruplicou com liderança da Anthropic; o JPMorgan libera mais de 25 agentes de IA para quase 11 mil assessores; e a CVM reserva R$ 120 milhões em 2027 para usar IA contra insider trading.
+
+## VC Brasil
+- Startups brasileiras de IA levantam volume recorde no ano (https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml) (Pipeline / Valor Econômico)
+- Insurtech Avla capta US$ 47 milhões com apoio da DEG para ampliar operação nos EUA (https://exame.com/insight/com-apoio-da-deg-seguradora-avla-capta-us-47-milhoes-para-ampliar-operacao-nos-eua/p/) (Exame)
+- Com caixa reforçado pela Gupy, Bondy compra Botnicks (https://startups.com.br/?p=344989) (Startups)
+
+## VC global
+- Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B (https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/) (SiliconANGLE)
+- Cyera, a cybersecurity startup focused on agent safety, raises $1B (https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/) (TechCrunch)
+
+## IA
+- Gasto de empresas brasileiras com IA quadruplica em 2026, e Anthropic supera OpenAI (https://valor.globo.com/inovacao/noticia/2026/12/16/gasto-de-empresas-brasileiras-com-ia-quadruplica-em-2026-e-anthropic-supera-openai.ghtml) (Valor Econômico)
+- JPMorgan wealth management advisors get small army of AI agents (https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html) (CNBC)
+- CVM quer usar IA para flagrar insider trading na Bolsa (https://finsidersbrasil.com.br/ia/cvm-prepara-supermaquina-para-flagrar-crimes-na-bolsa/) (Finsiders Brasil)</description>
+      <content:encoded>&lt;p&gt;Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Edição curta de VC e IA. No Brasil, levantamento da MSW Capital mostra recorde de R$ 3,27 bilhões captados por startups brasileiras de IA em 2026; a insurtech Avla, que tem o Brasil como maior mercado, levanta US$ 47 milhões; e a Bondy compra a Botnicks por troca de ações. Lá fora, Physical Intelligence capta US$ 1,5 bilhão a US$ 20,6 bilhões e a Cyera levanta US$ 1 bilhão a US$ 20 bilhões. Em IA, dados da Clara revelam que o gasto de empresas brasileiras com a tecnologia mais que quadruplicou com liderança da Anthropic; o JPMorgan libera mais de 25 agentes de IA para quase 11 mil assessores; e a CVM reserva R$ 120 milhões em 2027 para usar IA contra insider trading.&lt;/p&gt;
+&lt;p&gt;## VC Brasil&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml"&gt;Startups brasileiras de IA levantam volume recorde no ano&lt;/a&gt; (Pipeline / Valor Econômico)&lt;br/&gt;
+- &lt;a href="https://exame.com/insight/com-apoio-da-deg-seguradora-avla-capta-us-47-milhoes-para-ampliar-operacao-nos-eua/p/"&gt;Insurtech Avla capta US$ 47 milhões com apoio da DEG para ampliar operação nos EUA&lt;/a&gt; (Exame)&lt;br/&gt;
+- &lt;a href="https://startups.com.br/?p=344989"&gt;Com caixa reforçado pela Gupy, Bondy compra Botnicks&lt;/a&gt; (Startups)&lt;/p&gt;
+&lt;p&gt;## VC global&lt;br/&gt;
+- &lt;a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"&gt;Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B&lt;/a&gt; (SiliconANGLE)&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"&gt;Cyera, a cybersecurity startup focused on agent safety, raises $1B&lt;/a&gt; (TechCrunch)&lt;/p&gt;
+&lt;p&gt;## IA&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/inovacao/noticia/2026/12/16/gasto-de-empresas-brasileiras-com-ia-quadruplica-em-2026-e-anthropic-supera-openai.ghtml"&gt;Gasto de empresas brasileiras com IA quadruplica em 2026, e Anthropic supera OpenAI&lt;/a&gt; (Valor Econômico)&lt;br/&gt;
+- &lt;a href="https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"&gt;JPMorgan wealth management advisors get small army of AI agents&lt;/a&gt; (CNBC)&lt;br/&gt;
+- &lt;a href="https://finsidersbrasil.com.br/ia/cvm-prepara-supermaquina-para-flagrar-crimes-na-bolsa/"&gt;CVM quer usar IA para flagrar insider trading na Bolsa&lt;/a&gt; (Finsiders Brasil)&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-18/entreouvido-por-ai-2026-12-18.mp3" length="12432239" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — VC e IA: sexta-feira, 18 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Edição curta de VC e IA. No Brasil, levantamento da MSW Capital mostra recorde de R$ 3,27 bilhões captados por startups brasileiras de IA em 2026; a insurtech Avla, que tem o Brasil como maior mercado, levanta US$ 47 milhões; e a Bondy compra a Botnicks por troca de ações. Lá fora, Physical Intelligence capta US$ 1,5 bilhão a US$ 20,6 bilhões e a Cyera levanta US$ 1 bilhão a US$ 20 bilhões. Em IA, dados da Clara revelam que o gasto de empresas brasileiras com a tecnologia mais que quadruplicou com liderança da Anthropic; o JPMorgan libera mais de 25 agentes de IA para quase 11 mil assessores; e a CVM reserva R$ 120 milhões em 2027 para usar IA contra insider trading.
+
+## VC Brasil
+- Startups brasileiras de IA levantam volume recorde no ano (https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml) (Pipeline / Valor Econômico)
+- Insurtech Avla capta US$ 47 milhões com apoio da DEG para ampliar operação nos EUA (https://exame.com/insight/com-apoio-da-deg-seguradora-avla-capta-us-47-milhoes-para-ampliar-operacao-nos-eua/p/) (Exame)
+- Com caixa reforçado pela Gupy, Bondy compra Botnicks (https://startups.com.br/?p=344989) (Startups)
+
+## VC global
+- Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B (https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/) (SiliconANGLE)
+- Cyera, a cybersecurity startup focused on agent safety, raises $1B (https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/) (TechCrunch)
+
+## IA
+- Gasto de empresas brasileiras com IA quadruplica em 2026, e Anthropic supera OpenAI (https://valor.globo.com/inovacao/noticia/2026/12/16/gasto-de-empresas-brasileiras-com-ia-quadruplica-em-2026-e-anthropic-supera-openai.ghtml) (Valor Econômico)
+- JPMorgan wealth management advisors get small army of AI agents (https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html) (CNBC)
+- CVM quer usar IA para flagrar insider trading na Bolsa (https://finsidersbrasil.com.br/ia/cvm-prepara-supermaquina-para-flagrar-crimes-na-bolsa/) (Finsiders Brasil)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>8:38</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — VC e IA: quinta-feira, 17 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
