@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 07:46:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:10:26 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,194 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — Resumo da semana: segunda-feira, 21 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-21:entreouvido-por-ai/ep-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Resumo da semana: edição de segunda-feira, de cerca de 30 minutos, com os fatos mais relevantes de terça a domingo e seus desdobramentos — política, geopolítica e economia; VC e startups; inteligência artificial; e mídia, software e plataformas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Resumo aprofundado da semana de 15 a 21 de dezembro de 2026. No Brasil, o STF manteve o início da reforma tributária em 1º de janeiro por 7 a 3, mas o governo protocolou acordo no sábado para adiar a cobrança da CBS e do IBS para 1º de março; o Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas, a LDO e a derrubada de 18 vetos, enquanto o governo desistiu do PL dos supersalários em 2026; o caso Banco Master teve bloqueio de bens de Ibaneis Rocha e Antonio Rueda e acordo homologado por Fux para salvar o BRB; a escala 5x2 entrou em vigor em 16/12, o BC cortou pela metade a projeção do PIB de 2027 para 0,7%, e a diplomação de Deltan Dallagnol virou guerra de liminares. Lá fora, o Brasil ficou fora da Declaração de Doral no G20 de Miami e lançou parceria com México e Canadá; a cúpula militar dos EUA discute planos para Cuba; houve relato de incêndio em petroleiros em Ormuz e protestos violentos em Israel; e o Congresso americano derrubou o veto de Trump aos arquivos Epstein. Em VC, a SKF comprou a Dynamox por US$ 110 milhões, a OAB-RJ notificou a Enter, Allugg, Soutag e Pragma captaram no Brasil, e lá fora a Sequoia monta fundo só para a Stripe, a Halter levantou US$ 255 milhões mirando o Brasil, a Replit comprou a Cline e a Teamworks captou US$ 390 milhões. Em IA, casos reais de Localiza, QuintoAndar, Bradesco, TOTVS, Azul, Anthropic, Google DeepMind (Gemini Titanium) e Warner Bros. Discovery. Em mídia e plataformas, o choque de demissões na TV brasileira após o fim das bets, streaming passando a Globo no Ibope de 24h, anúncios nas respostas de IA do Google no Brasil, ação da AGU contra Meta e TikTok, Cide-Digital sancionada, PL das big techs no Cade, Marco Legal da IA em pauta hoje, multa de € 1,91 bilhão ao TikTok na UE, oferta da AppLovin pela Criteo e Skydance passando o YouTube na Nielsen.
+
+## Política, geopolítica e economia — Nacional
+- Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026 — Estadão (https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/)
+- Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas — g1 (https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml)
+- Governo desiste de enviar projeto contra supersalários neste ano, diz Durigan — O Globo (https://oglobo.globo.com/economia/noticia/2026/12/17/governo-desiste-de-enviar-projeto-contra-supersalarios-neste-ano-apos-alerta-de-lideres-do-congresso-diz-ministro-da-fazenda.ghtml)
+- Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda — g1 (https://g1.globo.com/jornal-nacional/noticia/2026/12/18/caso-master-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-ex-governador-do-df-e-do-presidente-do-uniao-brasil.ghtml)
+- Fux homologa acordo para salvar o BRB e manter banco público — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico)
+- STF conclui julgamento sobre escala 5x2 com flexibilização de regra — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra)
+- Banco Central revisa projeção de crescimento do PIB de 2027 para 0,7% — Valor Econômico (https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml)
+- Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan — ConJur (https://conjur.com.br/2026-dez-17/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/)
+
+## Política, geopolítica e economia — Internacional
+- Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Exército dos EUA discute operação militar em Cuba, diz TV; Havana reforça defesas — g1 (https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml)
+- Irã diz que quatro petroleiros pegaram fogo após explosões no Estreito de Ormuz — Reuters via Irish Times (https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/)
+- Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian (https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
+- Congresso americano derruba veto de Trump à divulgação dos arquivos Epstein — O Globo (https://oglobo.globo.com/mundo/noticia/2026/12/17/congresso-americano-derruba-veto-de-trump-a-divulgacao-dos-arquivos-de-jeffrey-epstein.ghtml)
+
+## VC e Startups — Brasil
+- SKF compra catarinense Dynamox por US$ 110 milhões (cerca de R$ 637 milhões) — Startups (https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/)
+- OAB-RJ notifica Enter com 24 solicitações de adequação — OAB-RJ (https://oabrj.org.br/noticias/oabrj-notifica-empresa-tecnologia-garantir-respeito-as-prerrogativas-advocacia)
+- Allugg capta R$ 30 milhões em nova emissão de FIDC ancorada pela Polo Capital — Exame (https://exame.com/negocios/startup-capta-r-30-milhoes-para-equipar-empresas-brasileiras-para-a-era-da-ia/)
+- Rodadas da semana: Allugg capta R$ 30 mi em FIDC e Soutag R$ 20 mi em pré-Série A — Bloomberg Línea (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-allugg-capta-r-30-mi-em-fidc-e-soutag-r-20-mi-em-pre-serie-a/)
+- Caravela lidera seed de US$ 1,75 milhão na Pragma — NeoFeed (https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/)
+- Startups brasileiras de IA levantam recorde de R$ 3,27 bilhões em 2026 — Pipeline / Valor (https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml)
+
+## VC e Startups — Global
+- Sequoia levanta fundo exclusivo para a Stripe, avaliada em US$ 159 bilhões — TechCrunch (https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
+- Halter levanta US$ 255 milhões na Série F a US$ 5,3 bilhões — Crunchbase News (https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/)
+- Replit anuncia aquisição da Cline — Replit (https://replit.com/news/replit-acquires-cline)
+- Teamworks capta US$ 390 milhões, passa de US$ 2,1 bilhões e compra Synergy Sports — Dealroom (https://dealroom.co/news/182521-teamworks-hits-2-1b-valuation-on-390m-raise-buys-synergy-sports/)
+
+## Inovação e IA
+- Localiza soma mais de 20 mil agentes criados por colaboradores e 92% de resolução na Liza Aluguéis — IT Forum (https://itforum.com.br/noticias/andre-petenussi-localizaco-executivo-de-ti-do-ano/)
+- QuintoAndar usa IA contra bypass e recupera R$ 25 milhões em dois anos — Pipeline / Valor (https://pipelinevalor.globo.com/startups/noticia/quintoandar-usa-ia-contra-bypass-de-vendedores-em-imobiliarias.ghtml)
+- Bradesco usa agentes de IA para criar em três dias simulador da reforma tributária — IT Forum (https://itforum.com.br/noticias/bradesco-agentes-ia-simulador-reforma-tributaria/)
+- TOTVS: 98% das reuniões de vendas terminam com próximos passos definidos pela IA — TI Inside (https://tiinside.com.br/16/12/2026/totvs-eleva-a-qualidade-de-suas-negociacoes-com-ia-98-das-reunioes-da-forca-de-vendas-encerram-com-proximos-passos-definidos-automaticamente/)
+- Azul usou IA para definir preços em cerca de 70% da malha em 2025 — Reuters via Analytics Insight (https://www.analyticsinsight.net/news/airlines-expand-ai-powered-pricing-as-regulators-question-passenger-data-use)
+- Anthropic: cerca de 43 mil agentes rodando simultaneamente na plataforma interna — Anthropic Institute (https://www.anthropic.com/institute/scaling-agents)
+- Google DeepMind lança Gemini Titanium, modelo de defesa cibernética — Help Net Security (https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/)
+- Warner Bros. Discovery usa sete agentes de IA para investigar faturas com erro — Let's Money / AWS (https://www.letsmoney.com.br/ia/warner-bros-discovery-agentes-ia-faturas/)
+
+## Mídia, software e plataformas
+- Veículos de comunicação demitem ao menos 769 profissionais no fim de 2026 — Poder360 (https://www.poder360.com.br/poder-midia/veiculos-jornalisticos-demitem-ao-menos-769-final-de-2026/)
+- Paulo Marinho nega crise na Globo e prevê 2027 difícil e PLR menor — Portal da TV / F5 (https://portaldatv.com.br/paulo-marinho-nega-crise-globo-plr-2027/)
+- SBT divulga carta aberta sobre cortes e mudanças estruturais — Poder360 (https://www.poder360.com.br/poder-midia/sbt-diz-que-cortes-nao-apagam-historia-e-defende-mudanca-na-estrutura/)
+- Streaming e outros vídeos passam a Globo pela primeira vez no Ibope nacional — Sopa Cultural (https://sopacultural.com/streaming-globo-ibope-novembro-2026/)
+- Google começa a exibir anúncios nas respostas de IA da Busca no Brasil — Estadão / Tecmundo (https://www.estadao.com.br/tecmundo/big-techs/google-comeca-a-exibir-anuncios-nas-respostas-de-ia-da-busca-no-brasil/)
+- AGU processa Meta e TikTok por lucros com anúncios de bets — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets)
+- Publicada a Lei 15.588 que institui a Cide-Digital de 5% sobre big techs — Agência Brasil (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs)
+- Senado aprova PL dos mercados digitais que cria superintendência no Cade — Cade (https://www.gov.br/cade/pt-br/assuntos/noticias/senado-aprova-pl-dos-mercados-digitais-que-cria-nova-superintendencia-no-cade-1)
+- Câmara e Senado pautam votação do Marco Legal da IA — Valor Econômico (https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml)
+- UE multa TikTok em € 1,91 bilhão por design viciante — g1 / Reuters (https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml)
+- Autoridade da Concorrência francesa multa Meta em € 275 milhões — Autorité de la concurrence (https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent)
+- AppLovin faz oferta vinculante de US$ 1,5 bilhão pela Criteo — SEC (https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843dex991.htm)
+- Nielsen Gauge: Skydance ultrapassa YouTube entre distribuidores de mídia — Sports Business Journal (https://www.sportsbusinessjournal.com/Articles/2026/12/15/nielsen-gauge-skydance-passes-youtube-as-media-distributor/)</description>
+      <content:encoded>&lt;p&gt;Resumo da semana: edição de segunda-feira, de cerca de 30 minutos, com os fatos mais relevantes de terça a domingo e seus desdobramentos — política, geopolítica e economia; VC e startups; inteligência artificial; e mídia, software e plataformas.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Resumo aprofundado da semana de 15 a 21 de dezembro de 2026. No Brasil, o STF manteve o início da reforma tributária em 1º de janeiro por 7 a 3, mas o governo protocolou acordo no sábado para adiar a cobrança da CBS e do IBS para 1º de março; o Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas, a LDO e a derrubada de 18 vetos, enquanto o governo desistiu do PL dos supersalários em 2026; o caso Banco Master teve bloqueio de bens de Ibaneis Rocha e Antonio Rueda e acordo homologado por Fux para salvar o BRB; a escala 5x2 entrou em vigor em 16/12, o BC cortou pela metade a projeção do PIB de 2027 para 0,7%, e a diplomação de Deltan Dallagnol virou guerra de liminares. Lá fora, o Brasil ficou fora da Declaração de Doral no G20 de Miami e lançou parceria com México e Canadá; a cúpula militar dos EUA discute planos para Cuba; houve relato de incêndio em petroleiros em Ormuz e protestos violentos em Israel; e o Congresso americano derrubou o veto de Trump aos arquivos Epstein. Em VC, a SKF comprou a Dynamox por US$ 110 milhões, a OAB-RJ notificou a Enter, Allugg, Soutag e Pragma captaram no Brasil, e lá fora a Sequoia monta fundo só para a Stripe, a Halter levantou US$ 255 milhões mirando o Brasil, a Replit comprou a Cline e a Teamworks captou US$ 390 milhões. Em IA, casos reais de Localiza, QuintoAndar, Bradesco, TOTVS, Azul, Anthropic, Google DeepMind (Gemini Titanium) e Warner Bros. Discovery. Em mídia e plataformas, o choque de demissões na TV brasileira após o fim das bets, streaming passando a Globo no Ibope de 24h, anúncios nas respostas de IA do Google no Brasil, ação da AGU contra Meta e TikTok, Cide-Digital sancionada, PL das big techs no Cade, Marco Legal da IA em pauta hoje, multa de € 1,91 bilhão ao TikTok na UE, oferta da AppLovin pela Criteo e Skydance passando o YouTube na Nielsen.&lt;/p&gt;
+&lt;p&gt;## Política, geopolítica e economia — Nacional&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"&gt;Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026 — Estadão&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"&gt;Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas — g1&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/17/governo-desiste-de-enviar-projeto-contra-supersalarios-neste-ano-apos-alerta-de-lideres-do-congresso-diz-ministro-da-fazenda.ghtml"&gt;Governo desiste de enviar projeto contra supersalários neste ano, diz Durigan — O Globo&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/jornal-nacional/noticia/2026/12/18/caso-master-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-ex-governador-do-df-e-do-presidente-do-uniao-brasil.ghtml"&gt;Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda — g1&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico"&gt;Fux homologa acordo para salvar o BRB e manter banco público — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"&gt;STF conclui julgamento sobre escala 5x2 com flexibilização de regra — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml"&gt;Banco Central revisa projeção de crescimento do PIB de 2027 para 0,7% — Valor Econômico&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://conjur.com.br/2026-dez-17/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/"&gt;Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan — ConJur&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Política, geopolítica e economia — Internacional&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"&gt;Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml"&gt;Exército dos EUA discute operação militar em Cuba, diz TV; Havana reforça defesas — g1&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"&gt;Irã diz que quatro petroleiros pegaram fogo após explosões no Estreito de Ormuz — Reuters via Irish Times&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"&gt;Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/mundo/noticia/2026/12/17/congresso-americano-derruba-veto-de-trump-a-divulgacao-dos-arquivos-de-jeffrey-epstein.ghtml"&gt;Congresso americano derruba veto de Trump à divulgação dos arquivos Epstein — O Globo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## VC e Startups — Brasil&lt;br/&gt;
+- &lt;a href="https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/"&gt;SKF compra catarinense Dynamox por US$ 110 milhões (cerca de R$ 637 milhões) — Startups&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://oabrj.org.br/noticias/oabrj-notifica-empresa-tecnologia-garantir-respeito-as-prerrogativas-advocacia"&gt;OAB-RJ notifica Enter com 24 solicitações de adequação — OAB-RJ&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://exame.com/negocios/startup-capta-r-30-milhoes-para-equipar-empresas-brasileiras-para-a-era-da-ia/"&gt;Allugg capta R$ 30 milhões em nova emissão de FIDC ancorada pela Polo Capital — Exame&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.bloomberglinea.com.br/startups/rodadas-da-semana-allugg-capta-r-30-mi-em-fidc-e-soutag-r-20-mi-em-pre-serie-a/"&gt;Rodadas da semana: Allugg capta R$ 30 mi em FIDC e Soutag R$ 20 mi em pré-Série A — Bloomberg Línea&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/"&gt;Caravela lidera seed de US$ 1,75 milhão na Pragma — NeoFeed&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml"&gt;Startups brasileiras de IA levantam recorde de R$ 3,27 bilhões em 2026 — Pipeline / Valor&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## VC e Startups — Global&lt;br/&gt;
+- &lt;a href="https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"&gt;Sequoia levanta fundo exclusivo para a Stripe, avaliada em US$ 159 bilhões — TechCrunch&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/"&gt;Halter levanta US$ 255 milhões na Série F a US$ 5,3 bilhões — Crunchbase News&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://replit.com/news/replit-acquires-cline"&gt;Replit anuncia aquisição da Cline — Replit&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://dealroom.co/news/182521-teamworks-hits-2-1b-valuation-on-390m-raise-buys-synergy-sports/"&gt;Teamworks capta US$ 390 milhões, passa de US$ 2,1 bilhões e compra Synergy Sports — Dealroom&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Inovação e IA&lt;br/&gt;
+- &lt;a href="https://itforum.com.br/noticias/andre-petenussi-localizaco-executivo-de-ti-do-ano/"&gt;Localiza soma mais de 20 mil agentes criados por colaboradores e 92% de resolução na Liza Aluguéis — IT Forum&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://pipelinevalor.globo.com/startups/noticia/quintoandar-usa-ia-contra-bypass-de-vendedores-em-imobiliarias.ghtml"&gt;QuintoAndar usa IA contra bypass e recupera R$ 25 milhões em dois anos — Pipeline / Valor&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://itforum.com.br/noticias/bradesco-agentes-ia-simulador-reforma-tributaria/"&gt;Bradesco usa agentes de IA para criar em três dias simulador da reforma tributária — IT Forum&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://tiinside.com.br/16/12/2026/totvs-eleva-a-qualidade-de-suas-negociacoes-com-ia-98-das-reunioes-da-forca-de-vendas-encerram-com-proximos-passos-definidos-automaticamente/"&gt;TOTVS: 98% das reuniões de vendas terminam com próximos passos definidos pela IA — TI Inside&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.analyticsinsight.net/news/airlines-expand-ai-powered-pricing-as-regulators-question-passenger-data-use"&gt;Azul usou IA para definir preços em cerca de 70% da malha em 2025 — Reuters via Analytics Insight&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.anthropic.com/institute/scaling-agents"&gt;Anthropic: cerca de 43 mil agentes rodando simultaneamente na plataforma interna — Anthropic Institute&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/"&gt;Google DeepMind lança Gemini Titanium, modelo de defesa cibernética — Help Net Security&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.letsmoney.com.br/ia/warner-bros-discovery-agentes-ia-faturas/"&gt;Warner Bros. Discovery usa sete agentes de IA para investigar faturas com erro — Let&amp;#x27;s Money / AWS&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Mídia, software e plataformas&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-midia/veiculos-jornalisticos-demitem-ao-menos-769-final-de-2026/"&gt;Veículos de comunicação demitem ao menos 769 profissionais no fim de 2026 — Poder360&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://portaldatv.com.br/paulo-marinho-nega-crise-globo-plr-2027/"&gt;Paulo Marinho nega crise na Globo e prevê 2027 difícil e PLR menor — Portal da TV / F5&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.poder360.com.br/poder-midia/sbt-diz-que-cortes-nao-apagam-historia-e-defende-mudanca-na-estrutura/"&gt;SBT divulga carta aberta sobre cortes e mudanças estruturais — Poder360&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://sopacultural.com/streaming-globo-ibope-novembro-2026/"&gt;Streaming e outros vídeos passam a Globo pela primeira vez no Ibope nacional — Sopa Cultural&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/tecmundo/big-techs/google-comeca-a-exibir-anuncios-nas-respostas-de-ia-da-busca-no-brasil/"&gt;Google começa a exibir anúncios nas respostas de IA da Busca no Brasil — Estadão / Tecmundo&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"&gt;AGU processa Meta e TikTok por lucros com anúncios de bets — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"&gt;Publicada a Lei 15.588 que institui a Cide-Digital de 5% sobre big techs — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.gov.br/cade/pt-br/assuntos/noticias/senado-aprova-pl-dos-mercados-digitais-que-cria-nova-superintendencia-no-cade-1"&gt;Senado aprova PL dos mercados digitais que cria superintendência no Cade — Cade&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml"&gt;Câmara e Senado pautam votação do Marco Legal da IA — Valor Econômico&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml"&gt;UE multa TikTok em € 1,91 bilhão por design viciante — g1 / Reuters&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent"&gt;Autoridade da Concorrência francesa multa Meta em € 275 milhões — Autorité de la concurrence&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843dex991.htm"&gt;AppLovin faz oferta vinculante de US$ 1,5 bilhão pela Criteo — SEC&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.sportsbusinessjournal.com/Articles/2026/12/15/nielsen-gauge-skydance-passes-youtube-as-media-distributor/"&gt;Nielsen Gauge: Skydance ultrapassa YouTube entre distribuidores de mídia — Sports Business Journal&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-21/entreouvido-por-ai-2026-12-21.mp3" length="39439507" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — Resumo da semana: segunda-feira, 21 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Resumo da semana: edição de segunda-feira, de cerca de 30 minutos, com os fatos mais relevantes de terça a domingo e seus desdobramentos — política, geopolítica e economia; VC e startups; inteligência artificial; e mídia, software e plataformas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Resumo aprofundado da semana de 15 a 21 de dezembro de 2026. No Brasil, o STF manteve o início da reforma tributária em 1º de janeiro por 7 a 3, mas o governo protocolou acordo no sábado para adiar a cobrança da CBS e do IBS para 1º de março; o Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas, a LDO e a derrubada de 18 vetos, enquanto o governo desistiu do PL dos supersalários em 2026; o caso Banco Master teve bloqueio de bens de Ibaneis Rocha e Antonio Rueda e acordo homologado por Fux para salvar o BRB; a escala 5x2 entrou em vigor em 16/12, o BC cortou pela metade a projeção do PIB de 2027 para 0,7%, e a diplomação de Deltan Dallagnol virou guerra de liminares. Lá fora, o Brasil ficou fora da Declaração de Doral no G20 de Miami e lançou parceria com México e Canadá; a cúpula militar dos EUA discute planos para Cuba; houve relato de incêndio em petroleiros em Ormuz e protestos violentos em Israel; e o Congresso americano derrubou o veto de Trump aos arquivos Epstein. Em VC, a SKF comprou a Dynamox por US$ 110 milhões, a OAB-RJ notificou a Enter, Allugg, Soutag e Pragma captaram no Brasil, e lá fora a Sequoia monta fundo só para a Stripe, a Halter levantou US$ 255 milhões mirando o Brasil, a Replit comprou a Cline e a Teamworks captou US$ 390 milhões. Em IA, casos reais de Localiza, QuintoAndar, Bradesco, TOTVS, Azul, Anthropic, Google DeepMind (Gemini Titanium) e Warner Bros. Discovery. Em mídia e plataformas, o choque de demissões na TV brasileira após o fim das bets, streaming passando a Globo no Ibope de 24h, anúncios nas respostas de IA do Google no Brasil, ação da AGU contra Meta e TikTok, Cide-Digital sancionada, PL das big techs no Cade, Marco Legal da IA em pauta hoje, multa de € 1,91 bilhão ao TikTok na UE, oferta da AppLovin pela Criteo e Skydance passando o YouTube na Nielsen.
+
+## Política, geopolítica e economia — Nacional
+- Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026 — Estadão (https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/)
+- Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas — g1 (https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml)
+- Governo desiste de enviar projeto contra supersalários neste ano, diz Durigan — O Globo (https://oglobo.globo.com/economia/noticia/2026/12/17/governo-desiste-de-enviar-projeto-contra-supersalarios-neste-ano-apos-alerta-de-lideres-do-congresso-diz-ministro-da-fazenda.ghtml)
+- Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda — g1 (https://g1.globo.com/jornal-nacional/noticia/2026/12/18/caso-master-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-ex-governador-do-df-e-do-presidente-do-uniao-brasil.ghtml)
+- Fux homologa acordo para salvar o BRB e manter banco público — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico)
+- STF conclui julgamento sobre escala 5x2 com flexibilização de regra — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra)
+- Banco Central revisa projeção de crescimento do PIB de 2027 para 0,7% — Valor Econômico (https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml)
+- Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan — ConJur (https://conjur.com.br/2026-dez-17/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/)
+
+## Política, geopolítica e economia — Internacional
+- Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Exército dos EUA discute operação militar em Cuba, diz TV; Havana reforça defesas — g1 (https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml)
+- Irã diz que quatro petroleiros pegaram fogo após explosões no Estreito de Ormuz — Reuters via Irish Times (https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/)
+- Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian (https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
+- Congresso americano derruba veto de Trump à divulgação dos arquivos Epstein — O Globo (https://oglobo.globo.com/mundo/noticia/2026/12/17/congresso-americano-derruba-veto-de-trump-a-divulgacao-dos-arquivos-de-jeffrey-epstein.ghtml)
+
+## VC e Startups — Brasil
+- SKF compra catarinense Dynamox por US$ 110 milhões (cerca de R$ 637 milhões) — Startups (https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/)
+- OAB-RJ notifica Enter com 24 solicitações de adequação — OAB-RJ (https://oabrj.org.br/noticias/oabrj-notifica-empresa-tecnologia-garantir-respeito-as-prerrogativas-advocacia)
+- Allugg capta R$ 30 milhões em nova emissão de FIDC ancorada pela Polo Capital — Exame (https://exame.com/negocios/startup-capta-r-30-milhoes-para-equipar-empresas-brasileiras-para-a-era-da-ia/)
+- Rodadas da semana: Allugg capta R$ 30 mi em FIDC e Soutag R$ 20 mi em pré-Série A — Bloomberg Línea (https://www.bloomberglinea.com.br/startups/rodadas-da-semana-allugg-capta-r-30-mi-em-fidc-e-soutag-r-20-mi-em-pre-serie-a/)
+- Caravela lidera seed de US$ 1,75 milhão na Pragma — NeoFeed (https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/)
+- Startups brasileiras de IA levantam recorde de R$ 3,27 bilhões em 2026 — Pipeline / Valor (https://pipelinevalor.globo.com/startups/noticia/startups-brasileiras-de-ia-levantam-volume-recorde-no-ano.ghtml)
+
+## VC e Startups — Global
+- Sequoia levanta fundo exclusivo para a Stripe, avaliada em US$ 159 bilhões — TechCrunch (https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
+- Halter levanta US$ 255 milhões na Série F a US$ 5,3 bilhões — Crunchbase News (https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/)
+- Replit anuncia aquisição da Cline — Replit (https://replit.com/news/replit-acquires-cline)
+- Teamworks capta US$ 390 milhões, passa de US$ 2,1 bilhões e compra Synergy Sports — Dealroom (https://dealroom.co/news/182521-teamworks-hits-2-1b-valuation-on-390m-raise-buys-synergy-sports/)
+
+## Inovação e IA
+- Localiza soma mais de 20 mil agentes criados por colaboradores e 92% de resolução na Liza Aluguéis — IT Forum (https://itforum.com.br/noticias/andre-petenussi-localizaco-executivo-de-ti-do-ano/)
+- QuintoAndar usa IA contra bypass e recupera R$ 25 milhões em dois anos — Pipeline / Valor (https://pipelinevalor.globo.com/startups/noticia/quintoandar-usa-ia-contra-bypass-de-vendedores-em-imobiliarias.ghtml)
+- Bradesco usa agentes de IA para criar em três dias simulador da reforma tributária — IT Forum (https://itforum.com.br/noticias/bradesco-agentes-ia-simulador-reforma-tributaria/)
+- TOTVS: 98% das reuniões de vendas terminam com próximos passos definidos pela IA — TI Inside (https://tiinside.com.br/16/12/2026/totvs-eleva-a-qualidade-de-suas-negociacoes-com-ia-98-das-reunioes-da-forca-de-vendas-encerram-com-proximos-passos-definidos-automaticamente/)
+- Azul usou IA para definir preços em cerca de 70% da malha em 2025 — Reuters via Analytics Insight (https://www.analyticsinsight.net/news/airlines-expand-ai-powered-pricing-as-regulators-question-passenger-data-use)
+- Anthropic: cerca de 43 mil agentes rodando simultaneamente na plataforma interna — Anthropic Institute (https://www.anthropic.com/institute/scaling-agents)
+- Google DeepMind lança Gemini Titanium, modelo de defesa cibernética — Help Net Security (https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/)
+- Warner Bros. Discovery usa sete agentes de IA para investigar faturas com erro — Let's Money / AWS (https://www.letsmoney.com.br/ia/warner-bros-discovery-agentes-ia-faturas/)
+
+## Mídia, software e plataformas
+- Veículos de comunicação demitem ao menos 769 profissionais no fim de 2026 — Poder360 (https://www.poder360.com.br/poder-midia/veiculos-jornalisticos-demitem-ao-menos-769-final-de-2026/)
+- Paulo Marinho nega crise na Globo e prevê 2027 difícil e PLR menor — Portal da TV / F5 (https://portaldatv.com.br/paulo-marinho-nega-crise-globo-plr-2027/)
+- SBT divulga carta aberta sobre cortes e mudanças estruturais — Poder360 (https://www.poder360.com.br/poder-midia/sbt-diz-que-cortes-nao-apagam-historia-e-defende-mudanca-na-estrutura/)
+- Streaming e outros vídeos passam a Globo pela primeira vez no Ibope nacional — Sopa Cultural (https://sopacultural.com/streaming-globo-ibope-novembro-2026/)
+- Google começa a exibir anúncios nas respostas de IA da Busca no Brasil — Estadão / Tecmundo (https://www.estadao.com.br/tecmundo/big-techs/google-comeca-a-exibir-anuncios-nas-respostas-de-ia-da-busca-no-brasil/)
+- AGU processa Meta e TikTok por lucros com anúncios de bets — Agência Brasil (https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets)
+- Publicada a Lei 15.588 que institui a Cide-Digital de 5% sobre big techs — Agência Brasil (https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs)
+- Senado aprova PL dos mercados digitais que cria superintendência no Cade — Cade (https://www.gov.br/cade/pt-br/assuntos/noticias/senado-aprova-pl-dos-mercados-digitais-que-cria-nova-superintendencia-no-cade-1)
+- Câmara e Senado pautam votação do Marco Legal da IA — Valor Econômico (https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml)
+- UE multa TikTok em € 1,91 bilhão por design viciante — g1 / Reuters (https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml)
+- Autoridade da Concorrência francesa multa Meta em € 275 milhões — Autorité de la concurrence (https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent)
+- AppLovin faz oferta vinculante de US$ 1,5 bilhão pela Criteo — SEC (https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843dex991.htm)
+- Nielsen Gauge: Skydance ultrapassa YouTube entre distribuidores de mídia — Sports Business Journal (https://www.sportsbusinessjournal.com/Articles/2026/12/15/nielsen-gauge-skydance-passes-youtube-as-media-distributor/)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>27:23</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — VC e IA: sexta-feira, 18 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
