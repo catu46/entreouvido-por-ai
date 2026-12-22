@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 08:10:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:46:57 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,71 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — VC e IA: terça-feira, 22 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-22:entreouvido-por-ai/ep-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Nesta edição curta de VC e IA, trazemos o aporte de US$ 40 milhões do fundo soberano do Catar na Tractian, os US$ 100 milhões em dívida da Clad Payments nos EUA e o seed da Galaxies com o Google. No exterior, o M&amp;A global de startups ultrapassa US$ 320 bilhões em 2026 e a LionsBot capta US$ 84,4 milhões. No bloco de IA, os dados da Endeavor sobre monetização e casos reais de Olist e Creator Ads, a parceria da Amazon com o agente Instinct e o programa Voyager da OpenAI após o incidente com agentes internos.
+
+## VC Brasil
+- **Tractian capta US$ 40 milhões com fundo soberano do Catar (QIA)** — Pipeline Valor (https://pipelinevalor.globo.com/startups/noticia/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar.ghtml) · PRNewswire (https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html)
+- **Clad Payments levanta US$ 100 milhões em dívida para escolas dos EUA** — Brazil Journal (https://braziljournal.com/clad-levanta-us-100-milhoes-para-ajudar-escolas-dos-eua-a-receber-em-dia)
+- **Galaxies capta US$ 4 milhões com Google AI Leaders Fund e Monashees** — Brazil Journal (https://braziljournal.com/essa-startup-cria-personas-sinteticas-com-ai-e-acaba-de-atrair-o-google)
+
+## VC global
+- **M&amp;A de startups passa de US$ 320 bilhões em 2026 puxado por IA** — Crunchbase News (https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/)
+- **LionsBot capta US$ 84,4 milhões em Série B2 do Freudenberg Group** — FinSMEs (https://www.finsmes.com/2026/12/lionsbot-raises-84-4m-in-series-b2-funding.html)
+
+## IA
+- **50% das scale-ups brasileiras têm IA no centro do produto, mas só 20 de 62 repensaram cobrança (estudo Endeavor; casos Olist e Creator Ads)** — CNN Brasil (https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar/)
+- **Amazon integra catálogo ao agente externo Instinct via iMessage e RCS** — About Amazon (https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)
+- **OpenAI lança programa Voyager com GPT-Ada dias após desligar agentes E1M1** — TechCrunch (Voyager) (https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) · TechCrunch (Agentes E1M1) (https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)</description>
+      <content:encoded>&lt;p&gt;Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Nesta edição curta de VC e IA, trazemos o aporte de US$ 40 milhões do fundo soberano do Catar na Tractian, os US$ 100 milhões em dívida da Clad Payments nos EUA e o seed da Galaxies com o Google. No exterior, o M&amp;amp;A global de startups ultrapassa US$ 320 bilhões em 2026 e a LionsBot capta US$ 84,4 milhões. No bloco de IA, os dados da Endeavor sobre monetização e casos reais de Olist e Creator Ads, a parceria da Amazon com o agente Instinct e o programa Voyager da OpenAI após o incidente com agentes internos.&lt;/p&gt;
+&lt;p&gt;## VC Brasil&lt;br/&gt;
+- &lt;strong&gt;Tractian capta US$ 40 milhões com fundo soberano do Catar (QIA)&lt;/strong&gt; — &lt;a href="https://pipelinevalor.globo.com/startups/noticia/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar.ghtml"&gt;Pipeline Valor&lt;/a&gt; · &lt;a href="https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"&gt;PRNewswire&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Clad Payments levanta US$ 100 milhões em dívida para escolas dos EUA&lt;/strong&gt; — &lt;a href="https://braziljournal.com/clad-levanta-us-100-milhoes-para-ajudar-escolas-dos-eua-a-receber-em-dia"&gt;Brazil Journal&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Galaxies capta US$ 4 milhões com Google AI Leaders Fund e Monashees&lt;/strong&gt; — &lt;a href="https://braziljournal.com/essa-startup-cria-personas-sinteticas-com-ai-e-acaba-de-atrair-o-google"&gt;Brazil Journal&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## VC global&lt;br/&gt;
+- &lt;strong&gt;M&amp;amp;A de startups passa de US$ 320 bilhões em 2026 puxado por IA&lt;/strong&gt; — &lt;a href="https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/"&gt;Crunchbase News&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;LionsBot capta US$ 84,4 milhões em Série B2 do Freudenberg Group&lt;/strong&gt; — &lt;a href="https://www.finsmes.com/2026/12/lionsbot-raises-84-4m-in-series-b2-funding.html"&gt;FinSMEs&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## IA&lt;br/&gt;
+- &lt;strong&gt;50% das scale-ups brasileiras têm IA no centro do produto, mas só 20 de 62 repensaram cobrança (estudo Endeavor; casos Olist e Creator Ads)&lt;/strong&gt; — &lt;a href="https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar/"&gt;CNN Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Amazon integra catálogo ao agente externo Instinct via iMessage e RCS&lt;/strong&gt; — &lt;a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"&gt;About Amazon&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;OpenAI lança programa Voyager com GPT-Ada dias após desligar agentes E1M1&lt;/strong&gt; — &lt;a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"&gt;TechCrunch (Voyager)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"&gt;TechCrunch (Agentes E1M1)&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-22/entreouvido-por-ai-2026-12-22.mp3" length="13013411" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — VC e IA: terça-feira, 22 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Nesta edição curta de VC e IA, trazemos o aporte de US$ 40 milhões do fundo soberano do Catar na Tractian, os US$ 100 milhões em dívida da Clad Payments nos EUA e o seed da Galaxies com o Google. No exterior, o M&amp;A global de startups ultrapassa US$ 320 bilhões em 2026 e a LionsBot capta US$ 84,4 milhões. No bloco de IA, os dados da Endeavor sobre monetização e casos reais de Olist e Creator Ads, a parceria da Amazon com o agente Instinct e o programa Voyager da OpenAI após o incidente com agentes internos.
+
+## VC Brasil
+- **Tractian capta US$ 40 milhões com fundo soberano do Catar (QIA)** — Pipeline Valor (https://pipelinevalor.globo.com/startups/noticia/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar.ghtml) · PRNewswire (https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html)
+- **Clad Payments levanta US$ 100 milhões em dívida para escolas dos EUA** — Brazil Journal (https://braziljournal.com/clad-levanta-us-100-milhoes-para-ajudar-escolas-dos-eua-a-receber-em-dia)
+- **Galaxies capta US$ 4 milhões com Google AI Leaders Fund e Monashees** — Brazil Journal (https://braziljournal.com/essa-startup-cria-personas-sinteticas-com-ai-e-acaba-de-atrair-o-google)
+
+## VC global
+- **M&amp;A de startups passa de US$ 320 bilhões em 2026 puxado por IA** — Crunchbase News (https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/)
+- **LionsBot capta US$ 84,4 milhões em Série B2 do Freudenberg Group** — FinSMEs (https://www.finsmes.com/2026/12/lionsbot-raises-84-4m-in-series-b2-funding.html)
+
+## IA
+- **50% das scale-ups brasileiras têm IA no centro do produto, mas só 20 de 62 repensaram cobrança (estudo Endeavor; casos Olist e Creator Ads)** — CNN Brasil (https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar/)
+- **Amazon integra catálogo ao agente externo Instinct via iMessage e RCS** — About Amazon (https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)
+- **OpenAI lança programa Voyager com GPT-Ada dias após desligar agentes E1M1** — TechCrunch (Voyager) (https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) · TechCrunch (Agentes E1M1) (https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>9:02</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — Resumo da semana: segunda-feira, 21 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
