@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</description>
     <atom:link href="https://catu46.github.io/entreouvido-por-ai/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 07:46:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:53:26 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Podcast em português. De terça a sexta, uma edição curta (5 a 10 minutos) sobre venture capital, startups e inteligência artificial. Às segundas, o resumo aprofundado da semana: política, geopolítica e economia, VC e startups, IA, e mídia, software e plataformas.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,74 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Entreouvido por AI — VC e IA: quarta-feira, 23 de dezembro de 2026</title>
+      <link>https://catu46.github.io/entreouvido-por-ai/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-23:entreouvido-por-ai/ep-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Nesta edição curta de VC e IA, trazemos o aporte da Canary na Norma para IA da reforma tributária, o primeiro cheque do fundo Early Stage 2 da Rural Ventures na agtech Cadoma e o acordo de media for equity da Integração Ventures com a Handzo. No exterior, a SAP entra em negociações exclusivas para comprar a Pigment por US$ 3 bilhões, enquanto Plaud e Pickle captam US$ 73 milhões cada. No bloco de IA, o Bradesco testa integração de contas com assistentes via MCP e Open Finance, a Anthropic atualiza sua constituição para equipes de agentes autônomos e a Figure AI coloca 400 robôs humanoides para aprender juntos a cada cinco minutos.
+
+## VC Brasil
+- **Canary e Norte Ventures aportam US$ 2 milhões (R$ 11,5 milhões) na Norma** — Pipeline Valor (https://pipelinevalor.globo.com/startups/noticia/canary-aposta-na-norma-para-ia-da-reforma-tributaria.ghtml)
+- **Rural Ventures aporta R$ 1 milhão na Cadoma e inaugura o fundo Early Stage 2** — Globo Rural (https://globorural.globo.com/tecnologia-e-inovacao/noticia/2026/12/rural-ventures-investe-em-agtech-para-monitorar-peixes.ghtml)
+- **Integração Ventures fecha 2º acordo de media for equity com a Handzo** — Startups.com.br (https://startups.com.br/media-for-equity/dona-de-afiliada-da-globo-em-mg-fecha-2o-investimento-em-startup/)
+
+## VC global
+- **SAP entra em negociações exclusivas para adquirir a francesa Pigment em negócio estimado em US$ 3 bilhões** — CNBC (https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) · SAP News Center (https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/)
+- **Plaud capta US$ 73 milhões em Série A e ultrapassa US$ 1 bilhão de valuation** — TechStartups (https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/)
+- **Pickle levanta US$ 73 milhões ao atingir 1 milhão de usuários mensais na Coreia do Sul** — ChosunBiz (https://biz.chosun.com/en/en-it/2026/12/22/ZWRNZWTUTVDSXDC55WRUQL52Z4/)
+
+## IA
+- **Bradesco testa integração de contas com assistentes de IA via MCP incluindo Open Finance** — Broadcast / Estadão (https://www.broadcast.com.br/news/bradesco-testa-tecnologia-para-integrar-informacao-de-contas-a-assistente-de-ia/)
+- **Anthropic atualiza constituição do Claude para controlar colaboração entre múltiplos agentes** — Valor Econômico (https://valor.globo.com/inovacao/noticia/2026/12/22/anthropic-altera-normas-para-controlar-agentes-de-ia-apos-rival-suspender-testes.ghtml)
+- **Figure AI lança The Loop com 400 robôs humanoides que trocam aprendizado a cada 5 minutos** — Valor Econômico (https://valor.globo.com/inovacao/noticia/2026/12/22/figure-reune-400-robos-humanoides-que-aprendem-uns-com-os-outros-a-cada-cinco-minutos.ghtml)</description>
+      <content:encoded>&lt;p&gt;Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Nesta edição curta de VC e IA, trazemos o aporte da Canary na Norma para IA da reforma tributária, o primeiro cheque do fundo Early Stage 2 da Rural Ventures na agtech Cadoma e o acordo de media for equity da Integração Ventures com a Handzo. No exterior, a SAP entra em negociações exclusivas para comprar a Pigment por US$ 3 bilhões, enquanto Plaud e Pickle captam US$ 73 milhões cada. No bloco de IA, o Bradesco testa integração de contas com assistentes via MCP e Open Finance, a Anthropic atualiza sua constituição para equipes de agentes autônomos e a Figure AI coloca 400 robôs humanoides para aprender juntos a cada cinco minutos.&lt;/p&gt;
+&lt;p&gt;## VC Brasil&lt;br/&gt;
+- &lt;strong&gt;Canary e Norte Ventures aportam US$ 2 milhões (R$ 11,5 milhões) na Norma&lt;/strong&gt; — &lt;a href="https://pipelinevalor.globo.com/startups/noticia/canary-aposta-na-norma-para-ia-da-reforma-tributaria.ghtml"&gt;Pipeline Valor&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Rural Ventures aporta R$ 1 milhão na Cadoma e inaugura o fundo Early Stage 2&lt;/strong&gt; — &lt;a href="https://globorural.globo.com/tecnologia-e-inovacao/noticia/2026/12/rural-ventures-investe-em-agtech-para-monitorar-peixes.ghtml"&gt;Globo Rural&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Integração Ventures fecha 2º acordo de media for equity com a Handzo&lt;/strong&gt; — &lt;a href="https://startups.com.br/media-for-equity/dona-de-afiliada-da-globo-em-mg-fecha-2o-investimento-em-startup/"&gt;Startups.com.br&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## VC global&lt;br/&gt;
+- &lt;strong&gt;SAP entra em negociações exclusivas para adquirir a francesa Pigment em negócio estimado em US$ 3 bilhões&lt;/strong&gt; — &lt;a href="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"&gt;CNBC&lt;/a&gt; · &lt;a href="https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"&gt;SAP News Center&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Plaud capta US$ 73 milhões em Série A e ultrapassa US$ 1 bilhão de valuation&lt;/strong&gt; — &lt;a href="https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/"&gt;TechStartups&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Pickle levanta US$ 73 milhões ao atingir 1 milhão de usuários mensais na Coreia do Sul&lt;/strong&gt; — &lt;a href="https://biz.chosun.com/en/en-it/2026/12/22/ZWRNZWTUTVDSXDC55WRUQL52Z4/"&gt;ChosunBiz&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## IA&lt;br/&gt;
+- &lt;strong&gt;Bradesco testa integração de contas com assistentes de IA via MCP incluindo Open Finance&lt;/strong&gt; — &lt;a href="https://www.broadcast.com.br/news/bradesco-testa-tecnologia-para-integrar-informacao-de-contas-a-assistente-de-ia/"&gt;Broadcast / Estadão&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Anthropic atualiza constituição do Claude para controlar colaboração entre múltiplos agentes&lt;/strong&gt; — &lt;a href="https://valor.globo.com/inovacao/noticia/2026/12/22/anthropic-altera-normas-para-controlar-agentes-de-ia-apos-rival-suspender-testes.ghtml"&gt;Valor Econômico&lt;/a&gt;&lt;br/&gt;
+- &lt;strong&gt;Figure AI lança The Loop com 400 robôs humanoides que trocam aprendizado a cada 5 minutos&lt;/strong&gt; — &lt;a href="https://valor.globo.com/inovacao/noticia/2026/12/22/figure-reune-400-robos-humanoides-que-aprendem-uns-com-os-outros-a-cada-cinco-minutos.ghtml"&gt;Valor Econômico&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/entreouvido-por-ai/releases/download/ep-2026-12-23/entreouvido-por-ai-2026-12-23.mp3" length="11706870" type="audio/mpeg" />
+      <itunes:title>Entreouvido por AI — VC e IA: quarta-feira, 23 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Edição curta de terça a sexta, só com venture capital, startups (com um segmento sobre o Brasil) e inteligência artificial. Política e mídia entram no resumo da semana, às segundas.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Nesta edição curta de VC e IA, trazemos o aporte da Canary na Norma para IA da reforma tributária, o primeiro cheque do fundo Early Stage 2 da Rural Ventures na agtech Cadoma e o acordo de media for equity da Integração Ventures com a Handzo. No exterior, a SAP entra em negociações exclusivas para comprar a Pigment por US$ 3 bilhões, enquanto Plaud e Pickle captam US$ 73 milhões cada. No bloco de IA, o Bradesco testa integração de contas com assistentes via MCP e Open Finance, a Anthropic atualiza sua constituição para equipes de agentes autônomos e a Figure AI coloca 400 robôs humanoides para aprender juntos a cada cinco minutos.
+
+## VC Brasil
+- **Canary e Norte Ventures aportam US$ 2 milhões (R$ 11,5 milhões) na Norma** — Pipeline Valor (https://pipelinevalor.globo.com/startups/noticia/canary-aposta-na-norma-para-ia-da-reforma-tributaria.ghtml)
+- **Rural Ventures aporta R$ 1 milhão na Cadoma e inaugura o fundo Early Stage 2** — Globo Rural (https://globorural.globo.com/tecnologia-e-inovacao/noticia/2026/12/rural-ventures-investe-em-agtech-para-monitorar-peixes.ghtml)
+- **Integração Ventures fecha 2º acordo de media for equity com a Handzo** — Startups.com.br (https://startups.com.br/media-for-equity/dona-de-afiliada-da-globo-em-mg-fecha-2o-investimento-em-startup/)
+
+## VC global
+- **SAP entra em negociações exclusivas para adquirir a francesa Pigment em negócio estimado em US$ 3 bilhões** — CNBC (https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) · SAP News Center (https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/)
+- **Plaud capta US$ 73 milhões em Série A e ultrapassa US$ 1 bilhão de valuation** — TechStartups (https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/)
+- **Pickle levanta US$ 73 milhões ao atingir 1 milhão de usuários mensais na Coreia do Sul** — ChosunBiz (https://biz.chosun.com/en/en-it/2026/12/22/ZWRNZWTUTVDSXDC55WRUQL52Z4/)
+
+## IA
+- **Bradesco testa integração de contas com assistentes de IA via MCP incluindo Open Finance** — Broadcast / Estadão (https://www.broadcast.com.br/news/bradesco-testa-tecnologia-para-integrar-informacao-de-contas-a-assistente-de-ia/)
+- **Anthropic atualiza constituição do Claude para controlar colaboração entre múltiplos agentes** — Valor Econômico (https://valor.globo.com/inovacao/noticia/2026/12/22/anthropic-altera-normas-para-controlar-agentes-de-ia-apos-rival-suspender-testes.ghtml)
+- **Figure AI lança The Loop com 400 robôs humanoides que trocam aprendizado a cada 5 minutos** — Valor Econômico (https://valor.globo.com/inovacao/noticia/2026/12/22/figure-reune-400-robos-humanoides-que-aprendem-uns-com-os-outros-a-cada-cinco-minutos.ghtml)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>8:08</itunes:duration>
+      <itunes:image href="https://catu46.github.io/entreouvido-por-ai/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Entreouvido por AI — VC e IA: terça-feira, 22 de dezembro de 2026</title>
       <link>https://catu46.github.io/entreouvido-por-ai/</link>
